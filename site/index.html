@@ -1,0 +1,1085 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Endopedia</title>
+<meta name="claude:search" content="Endopedia is a learning tool about period pain and endometriosis for ages 14 to 18. A reader takes a short signs quiz, builds a symptom card to show a doctor, and reads topic pages with medical pictures, patient quotes from published studies and source lists. Mobile-first pages in a soft pink and plum look. A health education prototype.">
+<meta name="description" content="Endopedia: learn the signs of endometriosis and when period pain is worth talking to a doctor about.">
+<meta name="theme-color" content="#9b3d6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239b3d6b'/%3E%3Ctext x='32' y='45' font-family='system-ui,sans-serif' font-size='38' font-weight='800' text-anchor='middle' fill='%23fff'%3EE%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#fbf6f4; --surface:#ffffff; --ink:#2a2230; --muted:#6b5f70;
+  --accent:#9b3d6b; --accent-ink:#ffffff; --accent-soft:#f6e3ec;
+  --line:#eadde3; --warn-bg:#fff4e0; --warn-ink:#6a4300; --urgent:#b3261e; --urgent-soft:#fdecea;
+  --t1:#f8e1ea; --t2:#dcf0ed; --t3:#fdebcb; --t4:#e7e5f8; --teal:#1f7a78; --sun:#e9a23b; --ok:#1e7a4d; --ok-soft:#e1f3e8;
+  --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1b1620; --surface:#251e2b; --ink:#f3ecf2; --muted:#b9abb9;
+    --accent:#e48ab4; --accent-ink:#2a1020; --accent-soft:#3a2433;
+    --line:#3a3040; --warn-bg:#3a2e14; --warn-ink:#f5d79a; --urgent:#ff8a80; --urgent-soft:#3d1f1f;
+  --t1:#3a2433; --t2:#1f3534; --t3:#3a2e14; --t4:#2b2a44; --teal:#7fd0cb; --sun:#f0c069; --ok:#7fd6a4; --ok-soft:#1c3327;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1b1620; --surface:#251e2b; --ink:#f3ecf2; --muted:#b9abb9;
+  --accent:#e48ab4; --accent-ink:#2a1020; --accent-soft:#3a2433;
+  --line:#3a3040; --warn-bg:#3a2e14; --warn-ink:#f5d79a; --urgent:#ff8a80; --urgent-soft:#3d1f1f;
+  --t1:#3a2433; --t2:#1f3534; --t3:#3a2e14; --t4:#2b2a44; --teal:#7fd0cb; --sun:#f0c069; --ok:#7fd6a4; --ok-soft:#1c3327;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:radial-gradient(90% 420px at 100% 0,var(--t2),transparent 70%),radial-gradient(80% 380px at 0 0,var(--t1),transparent 70%),var(--bg);background-repeat:no-repeat;color:var(--ink);font:18px/1.55 ui-rounded,"SF Pro Rounded","Nunito","Varela Round",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px calc(96px + env(safe-area-inset-bottom));min-height:100vh;display:flex;flex-direction:column}
+.draft{background:var(--warn-bg);color:var(--warn-ink);font-size:14px;padding:8px 12px;border-radius:10px;margin:12px 0 0;text-align:center}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 0 8px}
+.brand{appearance:none;background:none;border:0;padding:4px 6px 4px 0;font:inherit;font-weight:800;font-size:21px;letter-spacing:.2px;color:var(--accent);display:flex;align-items:center;gap:9px;cursor:pointer;border-radius:12px;min-height:44px}
+.brand svg{width:32px;height:32px;flex:none}
+.step{font-size:14px;color:var(--muted)}
+.bar{height:12px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:18px}
+.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--sun));border-radius:99px;width:0;transition:width .4s}
+main{flex:1}
+h1{font-size:28px;line-height:1.2;margin:8px 0 14px}
+h2{font-size:22px;margin:0 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:20px}
+.muted{color:var(--muted);font-size:15px}
+.src{color:var(--muted);font-size:13px;margin-top:6px}
+.btn{appearance:none;border:0;border-radius:14px;padding:14px 20px;font:inherit;font-weight:650;cursor:pointer;min-height:52px}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn:focus-visible,.opt:focus-visible,.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.choices{display:grid;gap:12px;margin-top:8px}
+.opt{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:14px 16px;font:inherit;color:inherit;cursor:pointer}
+.opt .box{flex:0 0 26px;height:26px;border-radius:8px;border:2px solid var(--muted);display:grid;place-items:center;margin-top:1px}
+.opt[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.opt[aria-pressed="true"] .box{background:var(--accent);border-color:var(--accent)}
+.opt[aria-pressed="true"] .box::after{content:"";width:8px;height:14px;border:solid var(--accent-ink);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:2px solid var(--line);background:var(--surface);color:inherit;border-radius:99px;padding:10px 16px;font:inherit;font-size:16px;cursor:pointer;min-height:46px}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.diagram{border:2px dashed var(--line);border-radius:var(--radius);padding:28px 16px;text-align:center;color:var(--muted);font-size:15px;margin:6px 0 14px}
+.placeholder{border:2px dashed var(--accent);background:var(--accent-soft);border-radius:var(--radius);padding:18px;font-size:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 6px 24px rgba(60,20,40,.07)}
+.card .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:99px;margin-bottom:12px}
+.card .line{font-size:21px;font-weight:700;line-height:1.35;margin-bottom:16px}
+.quotes{display:flex;flex-direction:column;gap:14px;margin-bottom:18px}
+.pq{margin:0;padding-left:14px;border-left:3px solid var(--accent-soft)}
+.pq blockquote{margin:0;font-size:19px;font-weight:600;line-height:1.4}
+.pq figcaption{margin-top:6px;font-size:14px;color:var(--muted)}
+.pq figcaption a{color:inherit}
+.card>.quotes:last-child{margin-bottom:0}
+.pq figcaption b{display:block;color:var(--ink)}
+.pq figcaption .from{display:block}
+.qfrom{background:var(--accent-soft);border-radius:14px;padding:12px 14px;margin:0 0 14px;font-size:15px}
+.qfrom p{margin:0 0 2px}
+.study .ttl{font-style:italic;margin:4px 0}
+.check .chk{border-top:1px solid var(--line);padding:14px 0 4px;margin-top:12px}
+.check .words{margin:0 0 10px}
+.card h3{font-size:14px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:14px 0 4px}
+.dots{display:flex;gap:6px;justify-content:center;margin:14px 0 4px;flex-wrap:wrap}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--accent)}
+.cardnav{display:flex;gap:10px;justify-content:space-between;margin-top:10px}
+.people{display:grid;gap:10px}
+.people .panel b{display:block}
+.urgent{background:var(--urgent-soft);border:2px solid var(--urgent);border-radius:var(--radius);padding:18px}
+.urgent ul{margin:0 0 12px;padding-left:20px}
+.urgent li{margin-bottom:6px}
+.urgent h2{color:var(--urgent)}
+.sym ul{padding-left:20px;margin:6px 0 12px}
+.sym .say{font-weight:700;font-size:19px;border-left:4px solid var(--accent);padding-left:12px;margin:0 0 14px}
+.sym label{display:block;font-weight:600;font-size:16px;margin:12px 0 6px}
+.sym input[type=number]{font:inherit;width:100px;padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.range{display:flex;align-items:center;gap:12px}
+.range input{flex:1;accent-color:var(--accent)}
+.range output{font-weight:800;font-size:22px;min-width:2ch;text-align:right}
+.topics{margin-bottom:16px}
+.res{display:grid;gap:12px}
+.res .panel{display:flex;flex-direction:column;gap:4px}
+.res .tag{align-self:flex-start;font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:99px;margin-bottom:4px}
+.res .name{font-weight:750;font-size:18px;line-height:1.3}
+.res .org{color:var(--muted);font-size:14px}
+.res .what{margin:4px 0 8px}
+.res a.btn{align-self:flex-start;text-decoration:none;display:inline-flex;align-items:center;min-height:46px;padding:10px 18px}
+.res-note{margin-top:16px}
+.res-note p{margin:0 0 6px}
+.stories{display:grid;gap:14px;margin-top:6px}
+.story .who{font-weight:750;font-size:19px}
+.story .where{color:var(--muted);font-size:15px}
+.story .words{border-left:4px solid var(--accent);padding-left:12px;margin:14px 0}
+.story .words p{margin:0 0 8px;font-size:18px}
+.story .ages{display:flex;flex-wrap:wrap;gap:8px}
+.story .ages span{font-size:14px;background:var(--accent-soft);border-radius:99px;padding:6px 12px}
+.story .consent{color:var(--muted);font-size:13px;margin:12px 0 0}
+.story.outline{background:transparent;box-shadow:none;border:2px dashed var(--line);color:var(--muted)}
+.story.outline .who,.story.outline .words p{font-style:italic;font-weight:500}
+.story.outline .ages span{background:transparent;border:1px dashed var(--line)}
+.footlinks{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;margin-bottom:6px}
+nav.foot{display:flex;gap:10px;justify-content:space-between;padding-top:22px}
+nav.foot .btn{flex:1}
+footer{color:var(--muted);font-size:13px;text-align:center;padding-top:18px}
+.theme{background:none;border:0;color:var(--muted);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline}
+.research{margin-top:16px;border-top:1px solid var(--line);padding-top:12px;font-size:15px}
+.research summary{cursor:pointer;font-weight:700;color:var(--accent)}
+.research ul{padding-left:18px;margin:8px 0 0}
+.research li{margin-bottom:8px}
+.research a{color:var(--ink)}
+.born p{margin:0 0 8px}
+.born section{margin-top:22px}
+.born section h3{font-size:19px;margin:0 0 8px}
+.born ol,.born section ul{margin:0;padding-left:22px}
+.born li{margin-bottom:6px}
+.born .fig{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:14px;aspect-ratio:4/3}
+.born .fig img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);object-fit:contain}
+.born .fig.none{display:grid;place-items:center;padding:10px;background:transparent;border-style:dashed;color:var(--muted);font-size:14px;text-align:center}
+.born .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:12px;margin-top:10px}
+.born .tile{appearance:none;background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:10px;font:inherit;color:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:8px}
+.born .tile:hover{border-color:var(--accent)}
+.born .tile:focus-visible,.born .lnk:focus-visible,.theme:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.born .tile b{line-height:1.25;font-size:17px}
+.born .tile .muted{font-size:14px;line-height:1.35}
+.born .kinds{font-size:13px;font-weight:700;color:var(--accent)}
+.born figure{margin:0}
+.born figcaption{font-size:15px;line-height:1.35;margin-top:6px}
+.born .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 4px}
+.born .pair figcaption{text-align:center;color:var(--muted)}
+.born .one{max-width:280px}
+.born .one .fig{aspect-ratio:1}
+.born .small{max-width:200px}
+.born .cardnav{margin-top:24px;flex-wrap:wrap}
+.born .answer{background:var(--accent-soft);border-radius:12px;padding:12px 14px;margin-top:12px}
+.born .answer p:last-child{margin:0}
+.born .tile .fig{display:block}
+.born .tile .fig.none{display:grid}
+.born details.test{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-top:10px}
+.born details.test summary{cursor:pointer;padding:12px 14px;display:grid;gap:4px;list-style:none}
+.born details.test summary::-webkit-details-marker{display:none}
+.born details.test summary b{font-size:17px}
+.born details.test summary b::after{content:" +";color:var(--accent)}
+.born details.test[open] summary b::after{content:" \2212"}
+.born details.test summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:14px}
+.born .tags{display:flex;gap:8px;flex-wrap:wrap}
+.born .tags i{font-style:normal;font-size:13px;background:var(--accent-soft);border-radius:99px;padding:3px 10px}
+.born dl{margin:0;padding:0 14px 14px}
+.born dt{font-weight:700;font-size:14px;color:var(--muted);margin-top:8px}
+.born dd{margin:2px 0 0}
+.born h4{font-size:17px;margin:14px 0 6px}
+.born .time{list-style:none;padding:0 0 0 18px;border-left:3px solid var(--line);margin-left:8px}
+.born .time li{position:relative;padding:4px 0 14px;margin:0;display:grid;gap:2px}
+.born .time li::before{content:"";position:absolute;left:-26px;top:10px;width:13px;height:13px;border-radius:50%;background:var(--surface);border:3px solid var(--muted)}
+.born .time li.flag::before{background:var(--accent);border-color:var(--accent)}
+.born .time b{font-size:19px}
+.born .fig.dark{background:#15121a;border-color:#15121a}
+.born .pics{display:grid;gap:14px;margin-top:12px}
+.born .pic h4{margin:2px 0 8px;font-size:18px}
+.born .pic .answer{margin:4px 0 8px}
+.born .pick select{width:100%;font:inherit;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--ink);min-height:52px;margin:12px 0}
+.born .two{display:grid;gap:14px;align-items:start}
+@media (min-width:560px){.born .two{grid-template-columns:1fr 1fr}}
+.born .one.tall{max-width:300px}
+.born .one.tall .fig{aspect-ratio:744/1222}
+.born .grp{font-weight:700;margin:14px 0 8px}
+.born .words{font-weight:650;font-size:19px}
+.born .read{display:grid;padding:4px 0 8px;border-bottom:1px solid var(--line)}
+.born dl.defs{padding:0}
+.born dl.defs dt{font-size:17px;color:var(--ink);margin-top:10px}
+.born ul.rates{list-style:none;padding:0}
+.born ul.rates li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px 0;margin:0;border-bottom:1px solid var(--line)}
+.born ul.rates b{white-space:nowrap;font-size:15px;text-align:right;border-radius:99px;padding:3px 12px;background:var(--surface);color:var(--ink)}
+.born ul.rates .r0{color:var(--muted);font-weight:500}
+.born ul.rates .r3{background:var(--warn-bg);color:var(--warn-ink)}
+.born ul.rates .r4{background:var(--urgent-soft);color:var(--urgent);outline:2px solid var(--urgent)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (min-width:700px){.born .pics{grid-template-columns:1fr 1fr}}
+.born .wide .fig{aspect-ratio:736/452}
+.born .wide .fig img{inset:4px;width:calc(100% - 8px);height:calc(100% - 8px)}
+.born .med{color:var(--muted);font-size:16px;margin-bottom:10px}
+.urgentline{background:var(--urgent-soft);border-left:4px solid var(--urgent);border-radius:10px;padding:10px 14px;margin:12px 0 0;font-weight:600}
+.born .credit{font-size:13px;color:var(--muted);margin-top:24px}
+.born .credit a{color:var(--ink)}
+.born .zoom{appearance:none;border:0;background:none;padding:0;width:100%;display:block;cursor:zoom-in;border-radius:14px}
+.born .zoom .fig{display:block}
+.born .kind{margin-top:12px}
+.born .kind h4{font-size:18px;margin:0 0 2px}
+.born .kind .fig.none{aspect-ratio:auto;margin-top:8px}
+.photos{margin-top:8px}
+.photos summary{cursor:pointer;font-weight:650;color:var(--accent);padding:10px 0;min-height:44px}
+.photos .phcap{font-weight:650;margin:10px 0 6px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.shots .fig{border-radius:10px}
+.born .shots .fig img{inset:0;width:100%;height:100%}
+.born ul.nums{list-style:none;padding:0}
+.born ul.nums li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding:8px 0;margin:0}
+.born ul.nums b{white-space:nowrap;color:var(--accent)}
+.src a{color:inherit}
+#zoom{border:0;border-radius:16px;padding:10px;background:#fff;width:min(96vw,1000px);max-width:none;max-height:92vh}
+#zoom::backdrop{background:rgba(20,10,20,.75)}
+#zoomClose{min-height:44px;padding:8px 18px;margin-bottom:8px;background:#9b3d6b;color:#fff}
+.zoomwrap{overflow:auto;max-height:calc(92vh - 80px)}
+.zoomwrap img{display:block;width:max(100%,760px);height:auto}
+.born .zoom:focus-visible,.photos summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.topicsgo{width:100%;margin:16px 0 8px;border-color:var(--accent);color:var(--accent)}
+.topicsgo:disabled{opacity:.45;cursor:default}
+.lnk{appearance:none;background:none;border:0;padding:6px 0;font:inherit;font-weight:650;color:var(--accent);cursor:pointer;text-decoration:underline;text-align:left;min-height:44px}
+.hidden{display:none!important}
+h1.h2{font-size:22px;margin:0 0 12px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:var(--accent-ink);padding:10px 16px;border-radius:0 0 10px 0;z-index:5;font-weight:650}
+.skip:focus{left:0}
+.helpnow{color:var(--urgent);font-weight:700}
+.about section h3{margin-top:0}
+.about .stat{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 0}
+.about .stat span{background:var(--accent-soft);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:650}
+.about .status{background:var(--warn-bg);color:var(--warn-ink);border-radius:12px;padding:12px 14px}
+.about .status p:last-child{margin:0}
+
+/* ---- 14 Dec 2026 look: logo, welcome picture, bottom bar, colour, motion ---- */
+.iconbtn{appearance:none;border:0;background:var(--surface);color:var(--muted);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 8px rgba(60,20,40,.08)}
+.iconbtn svg{width:22px;height:22px}
+.brand:focus-visible,.iconbtn:focus-visible,.tabs button:focus-visible,.term:focus-visible,.onpage button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.prog{display:flex;align-items:center;gap:12px;margin-bottom:18px;min-height:20px}
+.prog .bar{flex:1;margin:0}
+.prog .step{font-weight:700;white-space:nowrap}
+.btn{border-radius:16px;font-weight:750}
+.btn-primary{box-shadow:0 4px 0 color-mix(in srgb,var(--accent) 70%,#000)}
+.btn-primary:active{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--accent) 70%,#000)}
+body.stepping nav.foot{position:sticky;bottom:calc(72px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 26%);padding:22px 0 10px;z-index:2}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:3;background:var(--surface);border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px 6px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(60,20,40,.06)}
+.tabs button{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:12px;font-weight:700;flex:1;max-width:112px;min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border-radius:14px;cursor:pointer}
+.tabs svg{width:24px;height:24px}
+.tabs button[aria-current="page"]{color:var(--accent);background:var(--accent-soft)}
+.tabs button.help{color:var(--urgent)}
+.tabs button.help[aria-current="page"]{background:var(--urgent-soft)}
+.hero{display:block;width:100%;max-width:270px;height:auto;margin:-6px auto 4px}
+.hero .c1{fill:var(--t1)} .hero .c2{fill:var(--t2)} .hero .c3{fill:var(--t3)} .hero .c4{fill:var(--t4)}
+.hero .card{fill:var(--surface)} .hero .ln{fill:var(--line)} .hero .ac{fill:var(--accent)} .hero .tl{fill:var(--teal)} .hero .sn{fill:var(--sun)}
+.welcome h1{font-size:28px;text-align:center;margin:0 0 8px}
+.welcome .lead{font-size:18px;margin-bottom:10px}
+body.home .prog{display:none}
+.welcome .lead{text-align:center}
+.perks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:4px 0 6px;padding:0;list-style:none}
+.perks li{display:flex;align-items:center;gap:5px;font-size:14px;font-weight:700;border-radius:99px;padding:6px 11px}
+.perks li:nth-child(1){background:var(--t3)} .perks li:nth-child(2){background:var(--t2)} .perks li:nth-child(3){background:var(--t4)}
+.perks svg{width:17px;height:17px}
+.welcome .lnk{display:block;margin:10px auto 0;text-align:center}
+.topicgrid .tile{border-color:transparent;box-shadow:0 3px 12px rgba(60,20,40,.06);transition:transform .15s}
+.topicgrid .tile:hover{transform:translateY(-2px)}
+.topicgrid .tile:nth-child(4n+1){background:var(--t1)} .topicgrid .tile:nth-child(4n+2){background:var(--t2)}
+.topicgrid .tile:nth-child(4n+3){background:var(--t3)} .topicgrid .tile:nth-child(4n+4){background:var(--t4)}
+.topicgrid .tile .muted{color:var(--ink);opacity:.78}
+.card{border-radius:24px}
+.opt{transition:transform .12s,border-color .12s}
+.opt:active{transform:scale(.98)}
+.chip{font-weight:650;transition:transform .12s}
+.chip:active{transform:scale(.96)}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(.9)}60%{transform:scale(1.06)}100%{transform:scale(1)}}
+main.enter>*{animation:rise .28s ease both}
+.answer:not(.hidden){animation:rise .25s ease both}
+.chip[aria-pressed="true"],.opt[aria-pressed="true"] .box{animation:pop .25s ease}
+.check .answer.ok{background:var(--ok-soft);border-left:5px solid var(--ok)}
+.check .answer.no{background:var(--warn-bg);border-left:5px solid var(--sun)}
+.check .answer.ok b{color:var(--ok)}
+.onpage{position:sticky;top:0;z-index:2;display:flex;gap:8px;overflow-x:auto;padding:10px 0;margin:10px -16px 0;padding-left:16px;padding-right:16px;background:var(--bg);scrollbar-width:none;border-bottom:1px solid var(--line)}
+.onpage::-webkit-scrollbar{display:none}
+.onpage button{flex:none;appearance:none;border:0;background:var(--accent-soft);color:var(--ink);font:inherit;font-size:14px;font-weight:700;border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer;white-space:nowrap}
+.born section{scroll-margin-top:70px}
+.term{appearance:none;background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;cursor:help;border-bottom:2px dotted var(--teal)}
+.def{position:fixed;left:0;right:0;margin:0 auto;bottom:calc(76px + env(safe-area-inset-bottom));width:min(528px,calc(100vw - 24px));z-index:4;background:var(--surface);border:2px solid var(--teal);border-radius:18px;padding:14px 16px;box-shadow:0 10px 30px rgba(20,10,20,.25);animation:rise .2s ease both}
+.def b{display:block;color:var(--teal);font-size:17px;text-transform:capitalize}
+.def p{margin:2px 0 10px}
+.def .btn{min-height:40px;padding:6px 16px;font-size:15px}
+.finish{text-align:center}
+.finish .badge{width:120px;height:120px;margin:6px auto 4px;display:block}
+.finish ul{list-style:none;padding:0;margin:14px 0 18px;display:grid;gap:10px;text-align:left}
+.finish li{display:flex;gap:12px;align-items:center;background:var(--surface);border-radius:16px;padding:12px 14px;font-weight:650;box-shadow:0 3px 12px rgba(60,20,40,.06)}
+.finish li svg{width:26px;height:26px;flex:none;color:var(--ok)}
+.finish .btn{width:100%;margin-top:10px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{
+  body{background:#fff;color:#000;font-size:14px}
+  header,.prog,.tabs,.def,.onpage,nav.foot,footer,.draft,.noprint{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .panel{border:1px solid #999}
+  .sym input{border:1px solid #999}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#screen">Skip to the page</a>
+<noscript><p style="padding:16px">Endopedia needs JavaScript to run. Please turn it on in your browser and load the page again.</p></noscript>
+<div class="wrap">
+  <div class="draft" id="draft"></div>
+  <header>
+    <button class="brand" id="brand" type="button"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="var(--accent)"/><g fill="var(--accent-ink)"><circle cx="16" cy="9.5" r="4.2"/><circle cx="16" cy="22.5" r="4.2"/><circle cx="9.5" cy="16" r="4.2"/><circle cx="22.5" cy="16" r="4.2"/></g><circle cx="16" cy="16" r="3.4" fill="var(--sun)"/></svg><span>Endopedia</span></button>
+    <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch light or dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </header>
+  <div class="prog"><div class="step" id="step" aria-live="polite"></div><div class="bar" aria-hidden="true"><span id="bar"></span></div></div>
+  <main id="screen" tabindex="-1"></main>
+  <nav class="foot" id="nav">
+    <button class="btn btn-ghost" id="back" type="button">Back</button>
+    <button class="btn btn-primary" id="next" type="button">Next</button>
+  </nav>
+  <footer>
+    <div id="disclaimer"></div>
+  </footer>
+</div>
+<div class="def hidden" id="def" role="status" aria-live="polite"><b id="defWord"></b><p id="defText"></p><button class="btn btn-ghost" id="defClose" type="button"></button></div>
+<nav class="tabs" id="tabs" aria-label="Main">
+  <button id="homeBtn" type="button" data-tab="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span></span></button>
+  <button id="topicsBtn" type="button" data-tab="topics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span></span></button>
+  <button id="helpBtn" class="help" type="button" data-tab="help"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v9M7.5 12h9"/></svg><span></span></button>
+  <button id="resBtn" type="button" data-tab="links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg><span></span></button>
+  <button id="aboutBtn" type="button" data-tab="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span></span></button>
+</nav>
+<dialog id="zoom" aria-label="Bigger picture"><button class="btn btn-primary" id="zoomClose" type="button"></button><div class="zoomwrap"><img id="zoomImg" alt=""></div></dialog>
+<script src="content.js?v=2026-12-14b"></script>
+<script>
+(function(){
+  const C = window.CONTENT;
+  // State lives only in memory. Nothing is stored or sent anywhere.
+  // 6 Dec 2026: the age choice was removed. Everyone gets the 14 to 18 version.
+  // The 11 to 13 text is still in content.js (the "younger" fields) but is not shown.
+  const S = { age:"older", q:0, ans:{}, checked:new Set(), places:new Set(), card:0, days:"", pain:0, topic:null, side:null, cycle:null, pick:null, cond:null, exMode:"find", exFind:"endometrioma", exType:"us", exOpen:new Set(), say:{}, horm:null, bc:null, chk:{} };
+  const $ = id => document.getElementById(id);
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const research = (key) => {
+    const list = (C.sources||{})[key]; if(!list||!list.length) return "";
+    return `<details class="research"><summary>Read the research</summary><ul>${list.map(r=>
+      `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.cite)}</a><span class="muted"> ${esc(r.supports)}</span></li>`).join("")}</ul></details>`;
+  };
+  const ageList = (o) => S.age === "younger" ? o.younger : o.older;
+  // Patient quotes from published studies: words, who said them, and the study.
+  const quotes = (list) => (list && list.length) ? `<div class="quotes">${list.map(x=>
+    `<figure class="pq"><blockquote>“${x.pre?"…":""}${esc(x.q)}”</blockquote>
+      <figcaption><b>${esc(x.who)}</b><span class="from">${esc(qsrc(x).story?C.quoteSources.fromStory:C.quoteSources.fromStudy)} <a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.ref)}${qsrc(x).story?"":", "+esc(qsrc(x).journal||"")} ↗</a></span></figcaption></figure>`).join("")}</div>` : "";
+  const qsrc = x => (C.quoteSources.studies||{})[x.url] || {};
+  // Says plainly where the quotes come from, above them, with a link to the full list.
+  const qnote = () => `<div class="qfrom"><p>${esc(C.cards.note)}</p><button class="lnk" type="button" data-side="quotes:">${esc(C.quoteSources.all)} ›</button></div>`;
+
+  $("draft").textContent = C.meta.draftBanner;
+  $("disclaimer").textContent = C.meta.disclaimer;
+
+  const HERO = `<svg class="hero" viewBox="0 0 340 210" role="img" aria-label=""><circle class="c2" cx="250" cy="80" r="78"/><circle class="c1" cx="95" cy="120" r="86"/><circle class="c3" cx="285" cy="165" r="34"/>
+<g filter="drop-shadow(0 6px 10px rgba(60,20,40,.14))"><rect class="card" x="102" y="34" width="136" height="150" rx="18"/></g>
+<rect class="ac" x="102" y="34" width="136" height="32" rx="18"/><rect class="ac" x="102" y="50" width="136" height="16"/>
+<circle cx="126" cy="50" r="4" fill="#fff"/><circle cx="214" cy="50" r="4" fill="#fff"/>
+<g class="ln"><circle cx="126" cy="88" r="8"/><circle cx="148" cy="88" r="8"/><circle cx="170" cy="88" r="8"/><circle cx="192" cy="88" r="8"/><circle cx="214" cy="88" r="8"/><circle cx="126" cy="112" r="8"/><circle cx="214" cy="112" r="8"/><circle cx="126" cy="136" r="8"/><circle cx="148" cy="136" r="8"/><circle cx="170" cy="136" r="8"/><circle cx="192" cy="136" r="8"/><circle cx="214" cy="136" r="8"/><circle cx="126" cy="160" r="8"/><circle cx="148" cy="160" r="8"/></g>
+<g class="ac"><circle cx="148" cy="112" r="8"/><circle cx="170" cy="112" r="8"/><circle cx="192" cy="112" r="8"/></g>
+<g filter="drop-shadow(0 4px 8px rgba(60,20,40,.14))"><path class="card" d="M30 62a14 14 0 0 1 14-14h44a14 14 0 0 1 14 14v26a14 14 0 0 1-14 14H62l-14 12v-12h-4a14 14 0 0 1-14-14z"/></g>
+<path class="ac" d="M66 90c-9-6-14-11-14-17a7.5 7.5 0 0 1 14-3.5A7.5 7.5 0 0 1 80 73c0 6-5 11-14 17z"/>
+<g filter="drop-shadow(0 4px 8px rgba(60,20,40,.14))"><rect class="card" x="236" y="104" width="84" height="74" rx="14"/></g>
+<g class="tl"><circle cx="252" cy="124" r="6"/><circle cx="252" cy="142" r="6"/><circle cx="252" cy="160" r="6"/></g>
+<g class="ln"><rect x="266" y="120" width="40" height="8" rx="4"/><rect x="266" y="138" width="32" height="8" rx="4"/><rect x="266" y="156" width="38" height="8" rx="4"/></g>
+<g class="sn"><path d="M286 30l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><circle cx="40" cy="170" r="6"/></g><circle class="tl" cx="60" cy="24" r="5"/></svg>`;
+  const svgI = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const PERK = [svgI('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'), svgI('<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'), svgI('<rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/>')];
+  const TICK = svgI('<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>');
+  const screens = [
+    { id:"welcome", render(){
+      return `<div class="welcome">${HERO}<h1>${esc(C.welcome.heading)}</h1>
+        <p class="lead">${esc(C.welcome.lines[0])}</p>
+        <ul class="perks">${C.welcome.perks.map((t,i)=>`<li>${PERK[i]||""}${esc(t)}</li>`).join("")}</ul>
+        <button class="lnk" type="button" data-side="topics:">${esc(C.welcome.topicsSkip)} ›</button></div>`;
+    }, bind(){}, ready:()=>true },
+
+    { id:"checklist", render(){
+      const Q=C.checklist, items=Q.items, n=items.length;
+      if (S.q>=n){
+        return `<h2>${esc(Q.doneHeading)}</h2><p>${esc(Q.doneText)}</p>
+          <button class="btn btn-ghost" type="button" id="qRedo">${esc(Q.redo)}</button>`;
+      }
+      const it=items[S.q];
+      return `<h2>${esc(Q.heading)}</h2><p class="muted">${esc(Q.intro)}</p>
+        <div class="card" aria-live="polite">
+          <span class="tag">Question ${S.q+1} of ${n}</span>
+          <div class="line">${esc(it.text)}</div>
+          <div class="choices">${Q.answers.map(a=>
+            `<button class="opt" type="button" data-ans="${a.id}" aria-pressed="${S.ans[it.id]===a.id}"><span class="box"></span><span>${esc(a.label)}</span></button>`).join("")}</div>
+        </div>
+        <div class="dots" aria-hidden="true">${items.map((x,i)=>`<i class="${i<=S.q?'on':''}"></i>`).join("")}</div>
+        ${S.q>0?`<div class="cardnav"><button class="btn btn-ghost" type="button" id="qPrev">Previous question</button></div>`:""}`;
+    }, bind(el){
+      const items=C.checklist.items;
+      el.querySelectorAll("[data-ans]").forEach(b=>b.onclick=()=>{
+        const it=items[S.q]; S.ans[it.id]=b.dataset.ans;
+        if (b.dataset.ans==="no") S.checked.delete(it.id); else S.checked.add(it.id);
+        el.querySelectorAll("[data-ans]").forEach(x=>x.setAttribute("aria-pressed", x===b));
+        setTimeout(()=>{S.q++; go(0);}, 250);
+      });
+      const pv=el.querySelector("#qPrev"); if(pv) pv.onclick=()=>{S.q--; go(0);};
+      const rd=el.querySelector("#qRedo"); if(rd) rd.onclick=()=>{S.q=0; go(0);};
+    }, ready:()=>S.q>=C.checklist.items.length },
+
+    { id:"where", render(){
+      return `<h2>${esc(C.where.heading)}</h2><p class="muted">${esc(C.where.intro)}</p>
+        <div class="chips">${C.where.places.map(p=>
+          `<button class="chip" type="button" data-place="${esc(p)}" aria-pressed="${S.places.has(p)}">${esc(p)}</button>`).join("")}</div>`;
+    }, bind(el){
+      el.querySelectorAll("[data-place]").forEach(b=>b.onclick=()=>{
+        const p=b.dataset.place; S.places.has(p)?S.places.delete(p):S.places.add(p);
+        b.setAttribute("aria-pressed", S.places.has(p));
+      });
+    }},
+
+    { id:"result", render(){
+      const R=C.result, items=C.checklist.items, k=S.checked.size, n=items.length;
+      const tier = k===0 ? R.none : (k<=2 ? R.few : R.many);
+      const list = items.filter(i=>S.checked.has(i.id));
+      return `<h2>${esc(tier.heading)}</h2>
+        <div class="panel" style="text-align:center;margin-bottom:14px">
+          <div style="font-size:44px;font-weight:800;color:var(--accent);line-height:1">${k}<span style="font-size:22px;color:var(--muted)"> / ${n}</span></div>
+          <div class="muted">${esc(R.countLabel)}</div>
+        </div>
+        <p>${esc(tier.text)}</p>
+        ${S.ans.long==="yes"||S.ans.long==="some"?`<p class="urgentline" style="margin-bottom:14px">${esc(R.bleed)}</p>`:""}
+        ${list.length?`<div class="panel"><b>${esc(R.listLabel)}</b><ul style="margin:6px 0 0;padding-left:20px">${list.map(i=>`<li>${esc(i.text)}${S.ans[i.id]==="some"?' <span class="muted">(sometimes)</span>':''}</li>`).join("")}</ul></div>`:""}
+        <p class="src" style="margin-top:14px">${esc(R.caveat)}</p>`;
+    }},
+
+    { id:"whatIs", render(){
+      const D=C.whatIs.diagram;
+      return `<h2>${esc(C.whatIs.heading)}</h2>
+        ${ageList(C.whatIs).map(l=>`<p>${esc(l)}</p>`).join("")}
+        <figure class="born" style="margin:6px 0 14px">${zoom(D.img,D.alt,"endo","800/613")}<figcaption>${esc(S.age==="younger"?D.younger:D.older)}</figcaption></figure>
+        ${S.age==="younger"?"":`<p><button class="lnk" type="button" data-side="endo:">${esc(C.endoPics.link)}</button></p>`}
+        <div class="src">Picture: <a href="${esc(D.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(D.credit)}</a></div>
+        <div class="src">Source: ${esc(C.whatIs.source)}</div>${research("whatIs")}`;
+    }},
+
+    { id:"story", render(){
+      return `<h2>${esc(C.story.heading)}</h2><p>${esc(C.story.intro)}</p>
+        ${qnote()}
+        <div class="card">${quotes(C.story.quotes)}</div>`;
+    }},
+
+    { id:"why", render(){
+      return `<h2>${esc(C.why.heading)}</h2>${ageList(C.why).map(l=>`<p>${esc(l)}</p>`).join("")}
+        <div class="src">Source: ${esc(C.why.source)}</div>${research("why")}`;
+    }},
+
+    { id:"cards", render(){
+      const list = ageList(C.cards); const k = Math.min(S.card, list.length-1); const c = list[k];
+      return `<h2>${esc(C.cards.heading)}</h2><p class="muted">${esc(C.cards.intro)}</p>
+        ${qnote()}
+        <div class="card" aria-live="polite">
+          <span class="tag">${k+1} of ${list.length} · ${esc(c.title)}</span>
+          ${quotes(c.quotes)}
+          <h3>What it means</h3><p>${esc(c.means)}</p>
+          <h3>What you can do</h3><p style="margin:0">${esc(c.todo)}</p>
+          ${c.born?`<button class="lnk" type="button" data-side="born:${esc(c.born)}">${esc(C.born.cardLink)}</button>`:""}
+          ${research(c.src)}
+        </div>
+        <div class="dots" aria-hidden="true">${list.map((_,i)=>`<i class="${i===k?'on':''}"></i>`).join("")}</div>
+        <div class="cardnav">
+          <button class="btn btn-ghost" type="button" id="cPrev" ${k===0?'disabled':''}>Previous card</button>
+          <button class="btn btn-ghost" type="button" id="cNext" ${k===list.length-1?'disabled':''}>Next card</button>
+        </div>`;
+    }, bind(el){
+      const list = ageList(C.cards);
+      const p=el.querySelector("#cPrev"), n=el.querySelector("#cNext");
+      p.onclick=()=>{S.card=Math.max(0,S.card-1); go(0);};
+      n.onclick=()=>{S.card=Math.min(list.length-1,S.card+1); go(0);};
+      let x0=null;
+      const card=el.querySelector(".card");
+      card.addEventListener("touchstart",e=>x0=e.touches[0].clientX,{passive:true});
+      card.addEventListener("touchend",e=>{ if(x0===null)return; const dx=e.changedTouches[0].clientX-x0; x0=null;
+        if(dx<-50) n.click(); else if(dx>50) p.click(); });
+    }},
+
+    { id:"symptomCard", render(){
+      const sc = C.symptomCard;
+      const items = C.checklist.items.filter(i=>S.checked.has(i.id));
+      return `<h2>${esc(sc.heading)}</h2><p class="muted noprint">${esc(sc.intro)}</p>
+        <div class="panel sym">
+          <p class="say">“${esc(sc.say)}”</p>
+          <b>What I have noticed</b>
+          ${items.length ? `<ul>${items.map(i=>`<li>${esc(i.card)}${S.ans[i.id]==="some"?" (sometimes)":""}</li>`).join("")}</ul>` : `<p class="muted">${esc(sc.noneYet)}</p>`}
+          ${S.places.size ? `<b>Where it hurts</b><ul>${[...S.places].map(p=>`<li>${esc(p)}</li>`).join("")}</ul>` : ``}
+          <label for="days">${esc(sc.daysLabel)}</label>
+          <input id="days" type="number" min="0" max="60" inputmode="numeric" value="${esc(S.days)}">
+          <label for="pain">${esc(sc.painLabel)}</label>
+          <div class="range"><input id="pain" type="range" min="0" max="10" value="${S.pain}"><output id="painOut">${S.pain}</output></div>
+        </div>
+        <p style="margin-top:14px" class="noprint"><button class="btn btn-primary" type="button" id="print">${esc(sc.printLabel)}</button></p>`;
+    }, bind(el){
+      el.querySelector("#days").oninput=e=>S.days=e.target.value;
+      el.querySelector("#pain").oninput=e=>{S.pain=+e.target.value; el.querySelector("#painOut").textContent=S.pain;};
+      el.querySelector("#print").onclick=()=>window.print();
+    }},
+
+    { id:"whoToTell", render(){
+      const w=C.whoToTell;
+      return `<h2>${esc(w.heading)}</h2>
+        <div class="people">${w.people.map(p=>`<div class="panel"><b>${esc(p.who)}</b>${esc(p.how)}</div>`).join("")}</div>
+        <div class="panel" style="margin-top:14px;background:var(--accent-soft);border-color:transparent"><b>${esc(w.comfortHeading)}</b><ul style="margin:6px 0 0;padding-left:20px">${w.comfort.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>
+        <p style="margin-top:16px;font-weight:600">${esc(w.starterLabel)}</p><p class="lead">${esc(w.starter)}</p>`;
+    }},
+
+    { id:"urgent", render(){
+      const u=C.urgent;
+      return `<div class="urgent"><h2>${esc(u.heading)}</h2><ul>${u.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul><p style="margin:0;font-weight:600">${esc(u.action)}</p></div>
+        <p class="src">${esc(u.note)}</p>${research("urgent")}`;
+    }},
+
+    { id:"resources", render(){
+      const R=C.resources, t=R.topics.find(x=>x.id===S.topic)||R.topics[0];
+      return `<h2>${esc(R.heading)}</h2><p class="muted">${esc(R.intro)}</p>
+        <div class="chips topics" role="group" aria-label="Topics">${R.topics.map(x=>
+          `<button class="chip" type="button" data-topic="${esc(x.id)}" aria-pressed="${x.id===t.id}">${esc(x.label)}</button>`).join("")}</div>
+        ${t.side&&S.age!=="younger"?`<p><button class="lnk" type="button" data-side="born:">${esc(C.born.listHeading)}</button></p>`:""}
+        <div class="res" aria-live="polite">${t.items.map(r=>`<div class="panel">
+          <span class="tag">${esc(R.forLabels[r.for]||"")}</span>
+          <span class="name">${esc(r.name)}</span>
+          <span class="org">${esc(r.org)}</span>
+          <p class="what">${esc(r.line)}</p>
+          <a class="btn btn-ghost" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(R.open)} <span class="muted" style="margin-left:6px">${esc(new URL(r.url).hostname.replace(/^www\./,""))} ↗</span></a>
+        </div>`).join("")}</div>
+        <div class="res-note muted">${R.note.map(n=>`<p>${esc(n)}</p>`).join("")}<p>${esc(R.checked)}</p></div>`;
+    }, bind(el){
+      el.querySelectorAll("[data-topic]").forEach(b=>b.onclick=()=>{S.topic=b.dataset.topic; go(0);});
+    }},
+
+    { id:"voices", render(){
+      const v=C.voices, L=v.layout;
+      const list=(v.stories||[]).filter(s=>S.age==="older"||s.ages==="all");
+      const card=(s)=>`<div class="card story">
+          <div class="who">${esc(s.name)}</div>
+          ${(s.role||s.region)?`<div class="where">${esc([s.role,s.region].filter(Boolean).join(" · "))}</div>`:""}
+          <div class="words">${s.lines.map(l=>`<p>${esc(l)}</p>`).join("")}</div>
+          <div class="ages">${s.started!=null?`<span>${esc(v.startedLabel)} ${esc(s.started)}</span>`:""}${s.diagnosed!=null?`<span>${esc(v.diagnosedLabel)} ${esc(s.diagnosed)}</span>`:""}</div>
+          <p class="consent">${esc(v.consentLine)}</p>
+        </div>`;
+      const outline=`<div class="card story outline" aria-label="Empty layout, not a story">
+          <div class="who">${esc(L.name)}</div>
+          <div class="where">${esc(L.region)}</div>
+          <div class="words"><p>${esc(L.lines)}</p></div>
+          <div class="ages"><span>${esc(L.started)}</span><span>${esc(L.diagnosed)}</span></div>
+        </div>`;
+      return `<div class="voices"><h2>${esc(v.heading)}</h2><p>${esc(v.intro)}</p>
+        ${list.length
+          ? `<div class="stories">${list.map(card).join("")}</div>`
+          : `<div class="placeholder">${esc(v.placeholder)}</div>
+             <p class="muted" style="margin:16px 0 8px">${esc(v.howLabel)}</p>
+             <div class="stories">${outline}</div>`}
+        <p class="muted" style="margin-top:16px">${esc(v.notAdvice)}</p>
+        <p class="muted">${esc(v.howShared)}</p></div>`;
+    }},
+
+    { id:"end", render(){
+      return `<div class="finish"><svg class="badge" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="var(--ok-soft)"/><circle cx="60" cy="60" r="31" fill="var(--ok)"/><path d="M46 61l10 10 19-22" fill="none" stroke="var(--surface)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="34" r="5" fill="var(--sun)"/><circle cx="104" cy="30" r="4" fill="var(--accent)"/><circle cx="108" cy="88" r="6" fill="var(--teal)"/><circle cx="14" cy="92" r="4" fill="var(--accent)"/><path d="M92 8l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="var(--sun)"/></svg>
+        <h1>${esc(C.end.heading)}</h1><p>${esc(C.end.lines[0])}</p>
+        <ul aria-label="${esc(C.end.doneLabel)}">${C.end.done.map(t=>`<li>${TICK}<span>${esc(t)}</span></li>`).join("")}</ul>
+        <p class="muted">${esc(C.end.lines[1])}</p>
+        <button class="btn btn-primary" type="button" data-side="topics:">${esc(C.end.topics)}</button>
+        <button class="btn btn-ghost" type="button" id="restart">${esc(C.end.restart)}</button></div>`;
+    }, bind(el){
+      el.querySelector("#restart").onclick=()=>{S.age="older";S.q=0;S.ans={};S.checked.clear();S.places.clear();S.card=0;S.days="";S.pain=0;S.topic=null;S.side=null;S.cycle=null;S.cond=null;S.pick=null;S.exMode="find";S.exFind="endometrioma";S.exType="us";S.exOpen.clear();S.say={};S.horm=null;S.bc=null;S.chk={};idx=0;go(0);};
+    }}
+  ].filter(s=>s.id!=="voices" || (C.voices.stories||[]).length);
+
+  // Born with differences sits beside the steps: Back returns to where she was.
+  const pic = (img,alt,dir="born") => img
+    ? `<div class="fig"><img src="img/${dir}/${esc(img)}.webp" alt="${esc(alt)}" loading="lazy"></div>`
+    : `<div class="fig none">${esc(C.born.noImg)}</div>`;
+  const lines = a => a.map(l=>`<p>${esc(l)}</p>`).join("");
+  const bullets = a => `<ul>${a.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`;
+  const zoom = (img,alt,dir,ratio) => `<button class="zoom" type="button" data-zoom="img/${dir}/${esc(img)}.webp" data-alt="${esc(alt)}"><span class="fig" style="aspect-ratio:${ratio}"><img src="img/${dir}/${esc(img)}.webp" alt="${esc(alt)}" loading="lazy"></span></button>`;
+  const zoomP = (path,alt,ratio,dark) => `<button class="zoom" type="button" data-zoom="img/${esc(path)}.webp" data-alt="${esc(alt)}"><span class="fig${dark?' dark':''}" style="aspect-ratio:${ratio}"><img src="img/${esc(path)}.webp" alt="${esc(alt)}" loading="lazy"></span></button>`;
+  const credit = P => `<p class="credit">${esc(P.credit)}<br>${P.creditLinks.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join(" · ")}</p>`;
+  function bornList(){
+    const B=C.born;
+    return `<div class="born">${topicsBack()}<h2>${esc(B.heading)}</h2>${lines(B.intro)}
+      <section><h3>${esc(B.howHeading)}</h3><ol>${B.how.map(l=>`<li>${esc(l)}</li>`).join("")}</ol></section>
+      <section><figure class="small">${pic(B.typical.img,B.typical.alt)}<figcaption>${esc(B.typical.label)}</figcaption></figure><p class="muted" style="margin-top:8px">${esc(B.key)}</p></section>
+      <section><h3>${esc(B.listHeading)}</h3><p class="muted">${esc(B.listHint)}</p>
+        <div class="tiles">${B.types.map(t=>`<button class="tile" type="button" data-side="born:${esc(t.id)}">
+          ${pic((t.hero||t.variations[0]).img,"")}<b>${esc(t.name)}</b><span class="muted">${esc(t.med)}</span>
+          <span class="kinds">${t.variations.length===1?esc(B.varCount.one):t.variations.length+" "+esc(B.varCount.many)}</span></button>`).join("")}</div>
+        <p class="muted" style="margin-top:12px">${esc(B.mix)}</p></section>
+      <section class="panel"><h3>${esc(B.tell.heading)}</h3>${bullets(B.tell.items)}<p class="urgentline">${esc(B.tell.urgent)}</p></section>
+      <section><p>${esc(B.endo)}</p></section>
+      <section><h3>${esc(B.check.heading)}</h3>${lines(B.check.lines)}</section>
+      <section class="wide"><h3>${esc(B.scan.heading)}</h3><p class="muted">${esc(B.scan.text)}</p>${pic(B.scan.img,B.scan.alt)}</section>
+      ${trusted("born")}${research("born")}${credit(C.born)}</div>`;
+  }
+  function bornType(t){
+    const B=C.born, L=B.labels, i=B.types.indexOf(t), prev=B.types[i-1], next=B.types[i+1];
+    return `<div class="born"><button class="lnk" type="button" data-side="born:">‹ ${esc(B.back)}</button>
+      <h2>${esc(t.name)}</h2><p class="med">${esc(L.med)}: <b>${esc(t.med)}</b></p>
+      <div class="pair"><figure>${pic(B.typical.img,B.typical.alt)}<figcaption>${esc(B.typical.label)}</figcaption></figure>
+        <figure>${t.hero?pic(t.hero.img,t.hero.alt):pic(t.variations[0].img,"Drawing: "+t.name+". "+t.variations[0].cap)}<figcaption>${esc(t.hero?t.hero.cap:B.thisOne)}</figcaption></figure></div>
+      <section><h3>${esc(L.diff)}</h3>${lines(t.diff)}</section>
+      ${t.common?`<section><h3>${esc(L.common)}</h3><p>${esc(t.common)}.</p></section>`:""}
+      <section><h3>${esc(L.notice)}</h3>${bullets(t.notice)}</section>
+      ${t.blockedImg?`<section><h3>${esc(L.blocked)}</h3><figure class="one">${pic(t.blockedImg.img,t.blockedImg.alt)}<figcaption>${esc(t.blockedImg.cap)}</figcaption></figure></section>`:""}
+      <section><h3>${esc(L.todo)}</h3><p>${esc(t.todo)}</p></section>
+      ${t.variations.length>1?`<section><h3>${esc(L.variations)}</h3><div class="tiles">${t.variations.map(v=>
+        `<figure>${pic(v.img,"Drawing: "+t.name+". "+v.cap)}<figcaption>${esc(v.cap)}</figcaption></figure>`).join("")}</div></section>`:""}
+      <div class="cardnav">${prev?`<button class="btn btn-ghost" type="button" data-side="born:${esc(prev.id)}">‹ ${esc(prev.name)}</button>`:"<span></span>"}
+        ${next?`<button class="btn btn-ghost" type="button" data-side="born:${esc(next.id)}">${esc(next.name)} ›</button>`:"<span></span>"}</div>
+      ${trusted("born")}${research("born")}${credit(C.born)}</div>`;
+  }
+  function endoPage(){
+    const E=C.endoPics, W=E.where, A=E.adhesions;
+    const photos = k => S.age!=="older" && k.photos.length ? `<p class="muted">${esc(C.explore.camLocked)}</p>` : k.photos.length ? `<details class="photos"><summary>${esc(E.photosShow)}</summary><p class="muted">${esc(E.photosNote)}</p>
+      ${k.photos.map(g=>`<p class="phcap">${esc(g.cap)}</p><div class="shots">${g.imgs.map((m,i)=>zoom(m,"Surgery photo "+(i+1)+". "+g.cap+".","endo","345/194")).join("")}</div>`).join("")}</details>`
+      : `<div class="fig none">${esc(E.noPic)}</div>`;
+    return `<div class="born">${topicsBack()}<h2>${esc(E.heading)}</h2>${lines(E.intro)}
+      <section><figure>${zoom(E.organs.img,E.organs.alt,"endo","2340/2280")}<figcaption>${esc(E.organs.cap)}</figcaption></figure><p class="muted" style="margin-top:6px">${esc(E.zoomHint)}</p></section>
+      <section><h3>${esc(E.kindsHeading)}</h3>${E.kinds.map((k,i)=>`<div class="panel kind"><h4>${i+1}. ${esc(k.name)}</h4><p class="med">${esc(C.born.labels.med)}: <b>${esc(k.med)}</b></p>${bullets(k.lines)}${photos(k)}</div>`).join("")}</section>
+      <section><h3>${esc(A.heading)}</h3>${bullets(A.lines)}<div style="margin-top:10px">${zoom(A.img,A.alt,"endo","829/858")}</div></section>
+      <section><h3>${esc(W.heading)}</h3><p>${esc(W.intro)}</p><ul class="nums">${W.list.map(x=>`<li><span>${esc(x.place)}</span><b>${esc(x.n)}</b></li>`).join("")}</ul>
+        <div style="margin-top:12px">${zoom(W.img,W.alt,"endo","2195/1682")}</div><p class="muted" style="margin-top:6px">${esc(W.note)}</p></section>
+      <section class="panel"><h3>${esc(E.know.heading)}</h3>${bullets(E.know.lines)}</section>
+      ${trusted("endo")}${research("endoPics")}${credit(E)}</div>`;
+  }
+  const topicsBack = () => `<button class="lnk" type="button" data-side="topics:">‹ ${esc(C.topics.back)}</button>`;
+  const trusted = topic => `<p><button class="lnk" type="button" data-res="${esc(topic)}">${esc(C.topics.links)}</button></p>`;
+  function topicsPage(){
+    const T=C.topics;
+    return `<div class="born"><h2>${esc(T.heading)}</h2><p>${esc(T.intro)}</p>
+      <div class="tiles topicgrid">${T.items.filter(x=>(S.age!=="younger"||x.ages==="all")&&!(x.side==="bc:"&&C.bc.off)).map(x=>`<button class="tile" type="button" data-side="${esc(x.side)}">
+        ${x.img?`<span class="fig"><img src="img/${esc(x.img)}.webp" alt="" loading="lazy"></span>`:`<span class="fig none">${esc(T.noImg)}</span>`}<b>${esc(sidePages[x.side.split(":")[0]].label())}</b><span class="muted">${esc(x.line)}</span></button>`).join("")}</div></div>`;
+  }
+  function pmosPage(){
+    const P=C.pmos, N=P.name, Y=P.cycle, H=P.hormones, c=Y.choices.find(x=>x.id===S.cycle);
+    return `<div class="born">${topicsBack()}<h2>${esc(P.heading)}</h2>${lines(P.intro)}
+      <section><h3>${esc(N.heading)}</h3>${lines(N.lines)}<div class="pair stack">
+        <figure>${zoom(N.img,N.alt,"pmos","1.5")}<figcaption>${esc(N.cap)}</figcaption></figure>
+        <figure>${zoom(N.full.img,N.full.alt,"pmos","1.5")}<figcaption>${esc(N.full.cap)}</figcaption></figure></div></section>
+      <section><h3>${esc(P.signs.heading)}</h3>${bullets(P.signs.items)}<p class="muted" style="margin-top:8px">${esc(P.signs.note)}</p></section>
+      <section class="panel" id="cycle"><h3>${esc(Y.heading)}</h3><p>${esc(Y.ask)}</p>
+        <div class="chips" role="group" aria-label="${esc(Y.ask)}">${Y.choices.map(x=>`<button class="chip" type="button" data-cycle="${esc(x.id)}" aria-pressed="${S.cycle===x.id}">${esc(x.label)}</button>`).join("")}</div>
+        <div aria-live="polite" id="cycleOut" class="answer${c?'':' hidden'}">${c?lines(c.lines):""}</div>
+        <p class="muted" style="margin:12px 0 0">${esc(Y.note)}</p></section>
+      <section><h3>${esc(H.heading)}</h3><ol>${H.steps.map(l=>`<li>${esc(l)}</li>`).join("")}</ol>
+        <details class="photos"><summary>${esc(H.imgShow)}</summary>${zoom(H.img,H.alt,"pmos","782/469")}<ul style="margin-top:10px">${H.key.map(k=>`<li>${esc(k)}</li>`).join("")}</ul></details></section>
+      <section><h3>${esc(P.teens.heading)}</h3>${bullets(P.teens.lines)}</section>
+      <section class="panel"><h3>${esc(P.todo.heading)}</h3>${bullets(P.todo.items)}</section>
+      ${trusted("pmos")}${research("pmos")}${credit(P)}</div>`;
+  }
+  const numsList = a => `<ul class="nums">${a.map(x=>`<li><span>${esc(x.place)}</span><b>${esc(x.n)}</b></li>`).join("")}</ul>`;
+  const part = (p,list) => `<section><h3>${esc(p.heading)}</h3>${bullets(list||p.lines)}${p.urgent?`<p class="urgentline">${esc(p.urgent)}</p>`:""}</section>`;
+  function gutPage(){
+    const G=C.gut, D=G.diaphragm, A=C.endoPics.adhesions;
+    return `<div class="born">${topicsBack()}<h2>${esc(G.heading)}</h2>${lines(G.intro)}
+      <section><h3>${esc(G.gi.heading)}</h3>${bullets(G.gi.items)}${G.gi.lines.map(l=>`<p style="margin-top:8px">${esc(l)}</p>`).join("")}</section>
+      ${part(G.ibs)}${part(G.bowel)}${part(G.appendix)}
+      <section><h3>${esc(G.adhesions.heading)}</h3>${bullets(G.adhesions.lines)}<div style="margin-top:10px">${zoom(A.img,A.alt,"endo","829/858")}</div><p class="urgentline">${esc(G.adhesions.urgent)}</p></section>
+      <section><h3>${esc(D.heading)}</h3>${bullets(D.lines)}<p style="margin-top:12px">${esc(D.ask)}</p>${numsList(D.list)}${bullets(D.more)}<p class="urgentline">${esc(D.urgent)}</p></section>
+      <section class="panel"><h3>${esc(G.todo.heading)}</h3>${bullets(G.todo.items)}</section>
+      ${trusted("endo")}${research("gut")}<p class="credit">${esc("Adhesion drawing: Macpherson B et al. (2026), Human Reproduction Update, made in BioRender by E. Greaves, CC BY 4.0, cropped.")}</p></div>`;
+  }
+  function testAnswer(c){
+    const L=C.tests.pickLabels;
+    return `<p><b>${esc(L.first)}:</b> ${esc(c.first)}</p><p><b>${esc(L.next)}:</b> ${esc(c.next)}</p><p><b>${esc(L.miss)}:</b> ${esc(c.miss)}</p>`;
+  }
+  function testsPage(){
+    const T=C.tests, L=T.labels, c=T.conditions.find(x=>x.id===S.cond);
+    const row=(k,v)=>v?`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`:"";
+    return `<div class="born">${topicsBack()}<h2>${esc(T.heading)}</h2>${lines(T.intro)}
+      <section class="panel"><h3>${esc(T.pickHeading)}</h3><p>${esc(T.pickAsk)}</p>
+        <div class="chips" role="group" aria-label="${esc(T.pickHeading)}">${T.conditions.map(x=>`<button class="chip" type="button" data-cond="${esc(x.id)}" aria-pressed="${S.cond===x.id}">${esc(x.label)}</button>`).join("")}</div>
+        <div aria-live="polite" id="condOut" class="answer${c?'':' hidden'}">${c?testAnswer(c):""}</div></section>
+      ${T.groups.map(g=>`<section><h3>${esc(g.heading)}</h3>${g.intro?`<p>${esc(g.intro)}</p>`:""}${g.items.map(x=>`<details class="test"><summary><b>${esc(x.name)}</b>${x.med?`<span class="muted">${esc(x.med)}</span>`:""}<span class="tags"><i>${esc(L.xray)} ${esc(x.xray)}</i><i>${esc(L.asleep)} ${esc(x.asleep)}</i></span></summary>
+        ${x.img?`<div style="padding:0 14px">${zoomP(x.img,x.alt,"4/3")}</div>`:""}<dl>${row(L.how,x.how)}${row(L.feel,x.feel)}${row(L.good,x.good)}${row(L.miss,x.miss)}</dl></details>`).join("")}</section>`).join("")}
+      <section class="panel"><h3>${esc(T.ask.heading)}</h3>${bullets(T.ask.items)}</section>
+      ${research("tests")}${credit(T)}</div>`;
+  }
+  function explorePage(){
+    const X=C.explore, types=Object.fromEntries(X.types.map(y=>[y.id,y])), old=S.age==="older";
+    const pics = S.exMode==="type"
+      ? X.finds.flatMap(f=>f.pics.filter(p=>p.type===S.exType).map(p=>({...p,head:f.name})))
+      : (X.finds.find(f=>f.id===S.exFind)||X.finds[0]).pics.map(p=>({...p,head:p.title||types[p.type].label}));
+    const locked = pics.some(p=>p.type==="cam") && !old;
+    const shown = pics.filter(p=>p.type!=="cam"||old);
+    const f = X.finds.find(y=>y.id===S.exFind)||X.finds[0], ty = types[S.exType];
+    const card = (p,i) => { const s=X.src[p.src], open=S.exOpen.has(p.img), inside=zoomP(p.img, open?p.tell:types[p.type].label+" picture. "+X.ask, "4/3", p.type!=="draw"&&p.type!=="micro");
+      return `<article class="panel pic"><span class="kinds">${esc(types[p.type].label)}</span><h4>${esc(p.head)}</h4>
+        ${p.type==="cam"?`<details class="photos"><summary>${esc(X.camShow)}</summary><p class="muted">${esc(X.camNote)}</p>${inside}</details>`:inside}
+        <button class="lnk" type="button" data-tell="${esc(p.img)}" aria-expanded="${open}">${esc(open?X.hide:X.ask+" "+X.show)}</button>
+        <p class="answer${open?'':' hidden'}">${esc(p.tell)}</p>
+        <p class="src"><a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">${esc(s.c)}</a></p></article>`; };
+    return `<div class="born">${topicsBack()}<h2>${esc(X.heading)}</h2>${lines(X.intro)}<p class="muted">${esc(X.younger)}</p>
+      <div class="chips mode" role="group" aria-label="${esc(X.heading)}"><button class="chip" type="button" data-mode="find" aria-pressed="${S.exMode!=="type"}">${esc(X.byFind)}</button><button class="chip" type="button" data-mode="type" aria-pressed="${S.exMode==="type"}">${esc(X.byType)}</button></div>
+      <label class="pick">${S.exMode==="type"
+        ? `<span class="vh">${esc(X.byType)}</span><select id="exPick">${X.types.filter(y=>old||y.id!=="cam").map(y=>`<option value="${esc(y.id)}"${y.id===S.exType?" selected":""}>${esc(y.label)}</option>`).join("")}</select>`
+        : `<span class="vh">${esc(X.byFind)}</span><select id="exPick">${X.finds.map(y=>`<option value="${esc(y.id)}"${y.id===f.id?" selected":""}>${esc(y.name)}</option>`).join("")}</select>`}</label>
+      <p>${esc(S.exMode==="type"?ty.what:f.line)}</p>
+      <div class="pics">${shown.map(card).join("")}</div>
+      ${locked?`<p class="muted" style="margin-top:12px">${esc(X.camLocked)}</p>`:""}
+      <p class="credit">${esc(X.credit)}</p></div>`;
+  }
+  function periodsPage(){
+    const P=C.periods, y=S.age==="younger", g=o=>y?o.younger:o.older, c=P.picks.find(x=>x.id===S.pick), Y=C.pmos.cycle, cy=Y.choices.find(x=>x.id===S.cycle);
+    return `<div class="born">${topicsBack()}<h2>${esc(P.heading)}</h2>${lines(P.intro)}
+      <section><h3>${esc(P.timeHeading)}</h3><ol class="time">${P.time.map(x=>`<li class="${x.flag?'flag':''}"><b>${esc(x.age)}</b><span>${esc(x.text)}</span></li>`).join("")}</ol></section>
+      <section class="panel"><h3>${esc(P.pickHeading)}</h3><p>${esc(P.pickAsk)}</p><div class="chips" role="group" aria-label="${esc(P.pickHeading)}">${P.picks.map(x=>`<button class="chip" type="button" data-pick="${esc(x.id)}" aria-pressed="${S.pick===x.id}">${esc(x.label)}</button>`).join("")}</div>
+        <div aria-live="polite" id="pickOut" class="answer${c?'':' hidden'}">${c?lines(c.lines):""}</div></section>
+      <section><h3>${esc(P.early.heading)}</h3>${bullets(g(P.early))}${y?"":`<h4>${esc(P.early.kindsHeading)}</h4>${bullets(P.early.kinds)}`}<h4>${esc(P.early.testsHeading)}</h4>${bullets(P.early.tests)}</section>
+      <section><h3>${esc(P.late.heading)}</h3>${bullets(g(P.late))}${y?"":`<p><button class="lnk" type="button" data-side="born:">${esc(C.born.link)}</button></p>`}</section>
+      <section><h3>${esc(P.stop.heading)}</h3>${bullets(g(P.stop))}<p style="margin-top:10px">${esc(P.kind)}</p></section>
+      <section class="panel"><h3>${esc(Y.heading)}</h3><p>${esc(Y.ask)}</p><div class="chips" role="group" aria-label="${esc(Y.ask)}">${Y.choices.map(x=>`<button class="chip" type="button" data-cycle="${esc(x.id)}" aria-pressed="${S.cycle===x.id}">${esc(x.label)}</button>`).join("")}</div>
+        <div aria-live="polite" id="cycleOut" class="answer${cy?'':' hidden'}">${cy?lines(cy.lines):""}</div></section>
+      <section class="panel"><h3>${esc(P.todo.heading)}</h3>${bullets(P.todo.items)}</section>
+      ${trusted("pain")}${research("periods")}</div>`;
+  }
+  const picPair = a => `<div class="pair">${a.map(p=>`<figure>${zoomP(p.img,p.alt,"1",true)}<figcaption>${esc(p.label)}</figcaption></figure>`).join("")}</div>`;
+  const kindTiles = (a,dark) => `<div class="tiles">${a.map(k=>`<figure>${zoomP(k.img,k.name+". "+k.tell,dark?"1":"4/3",dark)}<figcaption><b>${esc(k.name)}</b>${k.med?`<br><span class="muted">${esc(k.med)}</span>`:""}<br>${esc(k.tell)}</figcaption></figure>`).join("")}</div>`;
+  const signsBlock = s => `<section><h3>${esc(s.heading)}</h3>${bullets(s.items)}<p class="muted" style="margin-top:8px">${esc(s.note)}</p></section>`;
+  const top = P => `${topicsBack()}<h2>${esc(P.heading)}</h2>${lines(P.intro)}<section><figure>${zoomP(P.drawing.img,P.drawing.alt,"4/3")}<figcaption>${esc(P.drawing.cap)}</figcaption></figure></section>`;
+  function fibroidsPage(){
+    const F=C.fibroids;
+    return `<div class="born">${top(F)}
+      <section><h3>${esc(F.kindsHeading)}</h3>${kindTiles(F.kinds,true)}<p class="muted" style="margin-top:8px">${esc(F.kindsNote)}</p></section>
+      ${signsBlock(F.signs)}
+      <section><h3>${esc(F.commonHeading)}</h3><p>${esc(F.commonAsk)}</p>${numsList(F.common)}<p style="margin-top:10px">${esc(F.commonNote)}</p></section>
+      ${part(F.why)}
+      <section><h3>${esc(F.teen.heading)}</h3>${bullets(F.teen.lines)}${picPair(F.teen.pics)}</section>
+      ${part(F.treat)}<section class="panel"><h3>${esc(F.todo.heading)}</h3>${bullets(F.todo.items)}</section>
+      ${trusted("heavy")}${research("fibroids")}${credit(F)}</div>`;
+  }
+  function adenoPage(){
+    const A=C.adeno;
+    return `<div class="born">${top(A)}
+      <section><h3>${esc(A.kindsHeading)}</h3>${kindTiles(A.kinds,false)}</section>
+      ${signsBlock(A.signs)}${part(A.teens)}
+      <section><h3>${esc(A.diff.heading)}</h3>${bullets(A.diff.lines)}${picPair(A.diff.pics)}</section>
+      ${part(A.tests)}${part(A.treat)}<section class="panel"><h3>${esc(A.todo.heading)}</h3>${bullets(A.todo.items)}</section>
+      ${trusted("heavy")}${research("adenoPage")}${credit(A)}</div>`;
+  }
+  const sideLink = key => `<button class="lnk" type="button" data-side="${esc(key)}">${esc(sidePages[key.split(":")[0]].label())} ›</button>`;
+  const linkList = a => a.map(x=>`<div class="read">${sideLink(x.side)}<span class="muted">${esc(x.line)}</span></div>`).join("");
+  const chipRow = (label,list,attr,on) => `<div class="chips" role="group" aria-label="${esc(label)}">${list.map(x=>`<button class="chip" type="button" data-${attr}="${esc(x.id)}" aria-pressed="${on===x.id}">${esc(x.label)}</button>`).join("")}</div>`;
+  // Builds the lines a girl can show a doctor. Nothing is stored.
+  function sayText(){
+    const Y=C.painPage.say, flags=new Set();
+    const out = Y.groups.map(g=>{
+      const on=g.opts.filter((o,i)=>(S.say[g.id]||[]).includes(i));
+      on.forEach(o=>o.flag&&flags.add(o.flag));
+      if(!on.length) return "";
+      const t=on.map(o=>o.t), last=t.pop();
+      return `${g.start} ${t.length?t.join(", ")+" "+Y.and+" ":""}${last}.`;
+    }).filter(Boolean);
+    if(!out.length) return `<p class="muted">${esc(Y.empty)}</p>`;
+    return `<p class="words">${out.map(esc).join(" ")}</p>${["life","cause"].filter(k=>flags.has(k)).map(k=>`<p>${esc(Y[k])}</p>`).join("")}`;
+  }
+  function painPage(){
+    const P=C.painPage, y=S.age==="younger", g=o=>y?o.younger:o.older, Y=P.say, N=P.nerves;
+    return `<div class="born">${topicsBack()}<h2>${esc(P.heading)}</h2>${lines(P.intro)}
+      <section><h3>${esc(P.commonHeading)}</h3>${numsList(P.common)}<p class="muted" style="margin-top:8px">${esc(P.commonNote)}</p></section>
+      <section><h3>${esc(P.kindsHeading)}</h3>${P.kinds.map(k=>`<div class="panel kind"><h4>${esc(k.name)}</h4>${y?"":`<p class="med">${esc(C.born.labels.med)}: <b>${esc(k.med)}</b></p>`}${bullets(k.lines)}</div>`).join("")}<p style="margin-top:10px">${esc(P.kindsNote)}</p></section>
+      <section class="panel"><h3>${esc(Y.heading)}</h3><p>${esc(Y.ask)}</p>${Y.groups.map(q=>`<p class="grp">${esc(q.label)}</p><div class="chips" role="group" aria-label="${esc(q.label)}">${q.opts.map((o,i)=>`<button class="chip" type="button" data-say="${esc(q.id)}:${i}" aria-pressed="${(S.say[q.id]||[]).includes(i)}">${esc(o.t)}</button>`).join("")}</div>`).join("")}
+        <div aria-live="polite" id="sayOut" class="answer">${sayText()}</div></section>
+      <section><h3>${esc(P.why.heading)}</h3>${bullets(g(P.why))}</section>
+      <section><h3>${esc(N.heading)}</h3><figure class="one tall">${zoomP(N.img,N.alt,"744/1222")}<figcaption>${esc(N.cap)}</figcaption></figure><div style="margin-top:10px">${bullets(g(N))}</div></section>
+      <section><h3>${esc(P.helps.heading)}</h3>${bullets(g(P.helps))}${y||C.bc.off?"":`<p>${sideLink("bc:")}</p>`}</section>
+      <section><h3>${esc(P.better.heading)}</h3>${bullets(g(P.better))}</section>
+      ${y?"":`<section><h3>${esc(P.causes.heading)}</h3>${linkList(P.causes.list)}</section>`}
+      <section><p class="urgentline">${esc(P.urgent)}</p></section>
+      <section class="panel"><h3>${esc(P.todo.heading)}</h3>${bullets(P.todo.items)}</section>
+      ${trusted("pain")}${research("painPage")}${credit(P)}</div>`;
+  }
+  const defList = a => `<dl class="defs">${a.map(x=>`<dt>${esc(x.name)}</dt><dd>${esc(x.line)}</dd>`).join("")}</dl>`;
+  function hormAnswer(c){
+    const H=C.hormones, L=H.labels;
+    return ["what","est","notice","check"].map(k=>`<p><b>${esc(L[k])}:</b> ${esc(c[k])}</p>`).join("")+(c.side?`<p>${sideLink(c.side)}</p>`:"");
+  }
+  function hormonesPage(){
+    const H=C.hormones, c=H.picks.find(x=>x.id===S.horm);
+    return `<div class="born">${topicsBack()}<h2>${esc(H.heading)}</h2>${lines(H.intro)}
+      <section><h3>${esc(H.mainHeading)}</h3>${defList(H.main)}</section>
+      <section><h3>${esc(H.month.heading)}</h3><ol>${H.month.steps.map(l=>`<li>${esc(l)}</li>`).join("")}</ol>
+        <figure style="margin-top:12px">${zoomP(H.month.img,H.month.alt,"644/270")}<figcaption>${esc(H.month.cap)}</figcaption></figure><ul style="margin-top:8px">${H.month.keys.map(k=>`<li>${esc(k)}</li>`).join("")}</ul><p class="muted" style="margin-top:6px">${esc(C.endoPics.zoomHint)}</p></section>
+      <section><h3>${esc(H.vary.heading)}</h3>${lines(H.vary.lines)}<div class="two">${H.vary.pics.map(p=>`<figure>${zoomP(p.img,p.alt,p.ratio)}<figcaption>${esc(p.cap)}</figcaption></figure>`).join("")}</div><p class="muted" style="margin-top:8px">${esc(H.vary.note)}</p><p>${sideLink("periods:")}</p></section>
+      <section class="panel"><h3>${esc(H.dom.heading)}</h3>${bullets(H.dom.lines)}</section>
+      <section class="panel"><h3>${esc(H.pickHeading)}</h3><p>${esc(H.pickAsk)}</p>${chipRow(H.pickHeading,H.picks,"horm",S.horm)}
+        <div aria-live="polite" id="hormOut" class="answer${c?'':' hidden'}">${c?hormAnswer(c):""}</div></section>
+      <section class="panel"><h3>${esc(H.todo.heading)}</h3>${bullets(H.todo.items)}</section>
+      ${trusted("pmos")}${research("hormones")}${credit(H)}</div>`;
+  }
+  function bcAnswer(c){
+    const B=C.bc, L=B.labels, one=n=>B.rates[n], rate=n=>Array.isArray(n)?n.map(one).join(" / "):one(n), worst=n=>Array.isArray(n)?Math.max(...n):n;
+    return ["can","limit","careful","ask"].filter(k=>c[k]).map(k=>`<p><b>${esc(L[k])}:</b> ${esc(c[k])}</p>`).join("")
+      +(c.side?`<p>${sideLink(c.side)}</p>`:"")
+      +(c.cdc?`<p class="grp">${esc(B.cdcLabel)}${c.cdcFor?` (${esc(c.cdcFor)})`:""}</p><ul class="rates">${c.cdc.map((n,i)=>`<li><span>${esc(B.kindNames[i])}</span><b class="r${worst(n)}">${esc(rate(n))}</b></li>`).join("")}</ul><p class="muted">${esc(B.cdcNote)}</p>`:`<p class="muted">${esc(B.cdcNone)}</p>`);
+  }
+  function bcPage(){
+    const B=C.bc, c=B.picks.find(x=>x.id===S.bc), R=B.rows;
+    const row=(k,v)=>v?`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`:"";
+    return `<div class="born">${topicsBack()}<h2>${esc(B.heading)}</h2>${lines(B.intro)}
+      <section><h3>${esc(B.famHeading)}</h3>${defList(B.fam)}</section>
+      <section class="panel"><h3>${esc(B.pickHeading)}</h3><p>${esc(B.pickAsk)}</p>${B.groups.map(g=>`<p class="grp">${esc(g.label)}</p>${chipRow(g.label,B.picks.filter(x=>x.group===g.id),"bc",S.bc)}`).join("")}
+        <div aria-live="polite" id="bcOut" class="answer${c?'':' hidden'}">${c?bcAnswer(c):""}</div></section>
+      <section><h3>${esc(B.kindsHeading)}</h3><p class="muted">${esc(B.kindsHint)}</p>${B.kinds.map(x=>`<details class="test"><summary><b>${esc(x.name)}</b><span class="muted">${esc(x.med)}</span></summary>${x.img?`<figure style="padding:0 14px">${zoomP(x.img,x.alt,"4/3")}<figcaption class="muted">${esc(x.cap)}</figcaption></figure>`:""}<dl>${row(R.has,x.has)}${row(R.help,x.help)}${row(R.harm,x.harm)}${row(R.serious,x.serious)}${row(R.preg,x.preg)}</dl></details>`).join("")}<p class="muted" style="margin-top:8px">${esc(B.pregNote)}</p><p>${esc(B.ec)}</p></section>
+      <section><h3>${esc(B.clot.heading)}</h3>${bullets(B.clot.lines)}<p class="urgentline">${esc(B.clot.urgent)}</p></section>
+      <section><h3>${esc(B.myths.heading)}</h3><dl class="defs">${B.myths.list.map(m=>`<dt>${esc(m.say)}</dt><dd>${esc(m.fact)}</dd>`).join("")}</dl></section>
+      ${part(B.privacy)}<section class="panel"><h3>${esc(B.todo.heading)}</h3>${bullets(B.todo.items)}</section>
+      ${research("bc")}${credit(B)}</div>`;
+  }
+  // About this tool: what it is, where the facts come from, review status, privacy.
+  function aboutPage(){
+    const A=C.about, src=C.sources||{};
+    const urls=new Set(); Object.values(src).forEach(l=>l.forEach(r=>urls.add(r.url)));
+    const links=C.resources.topics.reduce((n,t)=>n+t.items.length,0);
+    return `<div class="born about"><h2>${esc(A.heading)}</h2>${lines(A.intro)}
+      <section class="status"><h3>${esc(A.review.heading)}</h3>${lines(A.review.lines)}</section>
+      ${A.sections.map(x=>`<section><h3>${esc(x.heading)}</h3>${x.lines?lines(x.lines):""}${x.items?bullets(x.items):""}
+        ${x.id==="facts"?`<div class="stat"><span>${urls.size} ${esc(A.statSources)}</span><span>${links} ${esc(A.statLinks)}</span></div>`:""}</section>`).join("")}
+      <section><p><button class="lnk" type="button" data-step="urgent">${esc(C.meta.helpNow)} ›</button></p>
+        <p><button class="lnk" type="button" data-res="endo">${esc(A.linksBtn)} ›</button></p></section>
+      <p class="credit">${esc(A.updatedLabel)} ${esc(C.meta.updated)}</p></div>`;
+  }
+  function quotesPage(){
+    const Q=C.quoteSources, all=[...C.story.quotes, ...C.cards.older.flatMap(c=>c.quotes||[])];
+    const seen=new Map(); all.forEach(x=>{ const e=seen.get(x.url)||{ref:x.ref,url:x.url,n:0}; e.n++; seen.set(x.url,e); });
+    return `<div class="born about"><h2>${esc(Q.heading)}</h2>${lines(Q.intro)}${bullets(Q.facts)}
+      <section><h3>${esc(Q.listHeading)}</h3><div class="res">${[...seen.values()].map(e=>{ const m=Q.studies[e.url]||{};
+        return `<div class="panel study"><span class="name">${esc(e.ref)}</span>
+          <span class="ttl">${esc(m.story?Q.storyTitle:m.title||"")}</span>
+          <span class="org">${esc([m.journal,m.year].filter(Boolean).join(", "))}</span>
+          <span class="org">${e.n} ${esc(e.n===1?Q.one:Q.many)}</span>
+          <a class="btn btn-ghost" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(Q.open)} <span class="muted" style="margin-left:6px">${esc(new URL(e.url).hostname.replace(/^www\./,""))} ↗</span></a></div>`; }).join("")}</div></section></div>`;
+  }
+  // Myth or fact questions at the end of a topic page. Answers live in memory only.
+  function checkOne(page,i){
+    const K=C.check, q=K.topics[page][i], a=(S.chk[page]||{})[i];
+    return `<p class="words">${esc(q.say)}</p>
+      <div class="chips" role="group" aria-label="${esc(q.say)}">${["Fact","Myth"].map(v=>`<button class="chip" type="button" data-chk="${i}:${v}" aria-pressed="${a===v}">${esc(v==="Fact"?K.fact:K.myth)}</button>`).join("")}</div>
+      <div class="answer${a?(a===q.is?' ok':' no'):' hidden'}" aria-live="polite">${a?`<p><b>${esc(a===q.is?K.right:K.wrong)} ${esc(K.itIs[q.is])}</b></p><p>${esc(q.why)}</p>`:""}</div>`;
+  }
+  function checkBlock(page){
+    const K=C.check, list=K.topics[page]; if(!list) return "";
+    const a=S.chk[page]||{}, done=Object.keys(a).length, ok=list.filter((q,i)=>a[i]===q.is).length;
+    return `<section class="panel check" id="check"><h3>${esc(K.heading)}</h3><p class="muted">${esc(K.intro)}</p>
+      ${list.map((q,i)=>`<div class="chk" data-q="${i}">${checkOne(page,i)}</div>`).join("")}
+      <p class="muted" id="chkScore" aria-live="polite" style="margin:12px 0 0">${done?`${ok} / ${list.length} ${esc(K.score)}`:""}</p></section>`;
+  }
+  function addCheck(el){
+    const page=S.side.page; if(S.side.id || !C.check.topics[page]) return;
+    const host=el.querySelector(".born"); if(!host) return;
+    const t=host.querySelector(":scope > p > [data-res]"), at=t?t.parentNode:(host.querySelector(":scope > .research")||host.querySelector(":scope > .credit"));
+    const box=document.createElement("div"); box.innerHTML=checkBlock(page);
+    at ? host.insertBefore(box.firstElementChild, at) : host.appendChild(box.firstElementChild);
+    const bind=()=>host.querySelectorAll("[data-chk]").forEach(b=>b.onclick=()=>{
+      const [i,v]=b.dataset.chk.split(":"); (S.chk[page]=S.chk[page]||{})[i]=v;
+      b.closest(".chk").innerHTML=checkOne(page,+i);
+      const list=C.check.topics[page], a=S.chk[page];
+      $("chkScore").textContent=`${list.filter((q,k)=>a[k]===q.is).length} / ${list.length} ${C.check.score}`;
+      bind();
+    });
+    bind();
+  }
+  // Long topic pages get a row of jump buttons made from their own section headings.
+  function addMenu(el){
+    const host=el.querySelector(".born"); if(!host || S.side.id) return;
+    const secs=[...host.querySelectorAll(":scope > section")].filter(x=>x.querySelector(":scope > h3"));
+    if (secs.length<4) return;
+    const nav=document.createElement("nav"); nav.className="onpage"; nav.setAttribute("aria-label",C.meta.onPage);
+    secs.forEach((x,i)=>{ x.id=x.id||"sec"+i; const b=document.createElement("button"); b.type="button"; b.textContent=x.querySelector("h3").textContent;
+      b.onclick=()=>{ x.scrollIntoView({behavior:"smooth",block:"start"}); }; nav.appendChild(b); });
+    host.insertBefore(nav, secs[0]);
+  }
+  // Tap a hard word to see what it means. The first time each word shows on a page gets a dotted line.
+  function addTerms(el){
+    const G=C.glossary; if(!G) return;
+    const left=new Map(G.terms.map(t=>[t.word.toLowerCase(),t]));
+    const skip="button,a,summary,select,label,h1,h2,h3,h4,dt,blockquote,figcaption,.check,.urgent,.term";
+    const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT), nodes=[]; while(w.nextNode()) nodes.push(w.currentNode);
+    for (let node of nodes){
+      if (!node.parentElement || node.parentElement.closest(skip)) continue;
+      while (left.size){
+        const m=new RegExp("\\b("+[...left.keys()].join("|")+")\\b","i").exec(node.data); if(!m) break;
+        const hit=node.splitText(m.index), rest=hit.splitText(m[1].length), b=document.createElement("button");
+        b.type="button"; b.className="term"; b.dataset.term=m[1].toLowerCase(); b.textContent=hit.data; hit.replaceWith(b);
+        left.delete(m[1].toLowerCase()); node=rest;
+      }
+    }
+  }
+  const sidePages = {
+    quotes: { label:()=>C.quoteSources.link, render:()=>quotesPage() },
+    about: { label:()=>C.about.link, render:()=>aboutPage() },
+    pain: { label:()=>C.painPage.link, render:()=>painPage() },
+    hormones: { label:()=>C.hormones.link, render:()=>hormonesPage() },
+    bc: { label:()=>C.bc.link, render:()=>bcPage() },
+    periods: { label:()=>C.periods.link, render:()=>periodsPage() },
+    fibroids: { label:()=>C.fibroids.link, render:()=>fibroidsPage() },
+    adeno: { label:()=>C.adeno.link, render:()=>adenoPage() },
+    explore: { label:()=>C.explore.link, render:()=>explorePage() },
+    gut: { label:()=>C.gut.link, render:()=>gutPage() },
+    tests: { label:()=>C.tests.link, render:()=>testsPage() },
+    topics: { label:()=>C.topics.link, render:()=>topicsPage() },
+    pmos: { label:()=>C.pmos.link, render:()=>pmosPage() },
+    born: { label:()=>C.born.link, render:id=>{ const t=C.born.types.find(x=>x.id===id); return t?bornType(t):bornList(); } },
+    endo: { label:()=>C.endoPics.link, render:()=>endoPage() }
+  };
+  // "page:id" opens a side page, for example "born:didelphys" or "endo:".
+  function openSide(key){
+    const [page,id] = key.split(":");
+    S.side = {page,id}; go(0);
+    window.scrollTo(0,0); $("screen").focus({preventScroll:true});
+  }
+  function bindLinks(el){
+    el.querySelectorAll("[data-side]").forEach(b=>b.onclick=()=>openSide(b.dataset.side));
+    el.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{ S.exMode=b.dataset.mode; if(S.exMode==="type"&&S.exType==="cam"&&S.age!=="older") S.exType="us"; go(0); $("exPick").focus(); });
+    const pk=el.querySelector("#exPick"); if(pk) pk.onchange=()=>{ if(S.exMode==="type") S.exType=pk.value; else S.exFind=pk.value; go(0); $("exPick").focus(); };
+    el.querySelectorAll("[data-tell]").forEach(b=>b.onclick=()=>{
+      const k=b.dataset.tell, open=!S.exOpen.has(k); open?S.exOpen.add(k):S.exOpen.delete(k);
+      b.setAttribute("aria-expanded",open); b.textContent=open?C.explore.hide:C.explore.ask+" "+C.explore.show;
+      b.nextElementSibling.classList.toggle("hidden",!open);
+    });
+    el.querySelectorAll("[data-res]").forEach(b=>b.onclick=()=>{ S.topic=b.dataset.res; $("resBtn").onclick(); });
+    el.querySelectorAll("[data-step]").forEach(b=>b.onclick=()=>jump(b.dataset.step));
+    el.querySelectorAll("[data-cond]").forEach(b=>b.onclick=()=>{
+      S.cond=b.dataset.cond;
+      el.querySelectorAll("[data-cond]").forEach(x=>x.setAttribute("aria-pressed", x===b));
+      const out=$("condOut"); out.classList.remove("hidden");
+      out.innerHTML=testAnswer(C.tests.conditions.find(x=>x.id===S.cond));
+      out.scrollIntoView({block:"nearest",behavior:"smooth"});
+    });
+    el.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>{
+      const [id,n]=b.dataset.say.split(":"), i=+n, q=C.painPage.say.groups.find(g=>g.id===id), on=S.say[id]||[];
+      S.say[id] = on.includes(i) ? on.filter(x=>x!==i) : q.one ? [i] : [...on,i];
+      el.querySelectorAll(`[data-say^="${id}:"]`).forEach(x=>x.setAttribute("aria-pressed", S.say[id].includes(+x.dataset.say.split(":")[1])));
+      $("sayOut").innerHTML=sayText();
+    });
+    // Tap one chip, see its answer. Used on the hormones and birth control pages.
+    const pickOne = (attr,key,outId,list,answer) => el.querySelectorAll(`[data-${attr}]`).forEach(b=>b.onclick=()=>{
+      S[key]=b.dataset[attr];
+      el.querySelectorAll(`[data-${attr}]`).forEach(x=>x.setAttribute("aria-pressed", x===b));
+      const out=$(outId); out.classList.remove("hidden"); out.innerHTML=answer(list.find(x=>x.id===S[key]));
+      out.querySelectorAll("[data-side]").forEach(k=>k.onclick=()=>openSide(k.dataset.side));
+      out.scrollIntoView({block:"nearest",behavior:"smooth"});
+    });
+    pickOne("horm","horm","hormOut",C.hormones.picks,hormAnswer);
+    pickOne("bc","bc","bcOut",C.bc.picks,bcAnswer);
+    el.querySelectorAll("[data-pick]").forEach(b=>b.onclick=()=>{
+      S.pick=b.dataset.pick;
+      el.querySelectorAll("[data-pick]").forEach(x=>x.setAttribute("aria-pressed", x===b));
+      const out=$("pickOut"); out.classList.remove("hidden");
+      out.innerHTML=lines(C.periods.picks.find(x=>x.id===S.pick).lines);
+    });
+    el.querySelectorAll("[data-cycle]").forEach(b=>b.onclick=()=>{
+      S.cycle=b.dataset.cycle;
+      el.querySelectorAll("[data-cycle]").forEach(x=>x.setAttribute("aria-pressed", x===b));
+      const out=$("cycleOut"); out.classList.remove("hidden");
+      out.innerHTML=lines(C.pmos.cycle.choices.find(x=>x.id===S.cycle).lines);
+    });
+    el.querySelectorAll("[data-zoom]").forEach(b=>b.onclick=()=>{
+      $("zoomImg").src=b.dataset.zoom; $("zoomImg").alt=b.dataset.alt; $("zoom").showModal();
+    });
+  }
+
+  let idx = 0, popping = false;
+  // The address shows where you are, so the browser's Back button and shared
+  // links work. Only the page name goes in the address, never an answer.
+  // Plain names only (letters, digits, hyphens), for example #born-didelphys or #step-urgent.
+  const route = () => S.side ? "#"+S.side.page+(S.side.id?"-"+S.side.id:"") : (idx===0 ? "" : "#step-"+screens[idx].id);
+  // Steps that make sense without quiz answers. Others open at the start on a fresh load.
+  const openSteps = ["whatIs","why","whoToTell","urgent","resources"];
+  function readHash(fresh){
+    const h = (location.hash||"").replace(/^#/,""), cut = h.indexOf("-");
+    const m = cut<0 ? [h] : [h.slice(0,cut), h.slice(cut+1)];
+    if (m[0]==="step"){
+      const i = screens.findIndex(s=>s.id===m[1]);
+      S.side=null; idx = (i>0 && (!fresh || openSteps.includes(m[1]))) ? i : 0;
+    } else if (m[0] && sidePages[m[0]]) { S.side={page:m[0], id:m[1]||""}; }
+    else { S.side=null; idx=0; }
+  }
+  function after(el){
+    // One main heading per page for screen readers, and a page title for tabs and history.
+    const h = el.querySelector("h1,h2");
+    if (h && h.tagName==="H2"){ const n=document.createElement("h1"); n.className="h2"; n.innerHTML=h.innerHTML; h.replaceWith(n); }
+    const name = (el.querySelector("h1")||{}).textContent;
+    document.title = (name && (S.side||idx>0)) ? name+" | "+C.meta.title : C.meta.title+": "+C.meta.tagline;
+    if (popping) return;
+    const r = route();
+    if ((location.hash||"")!==r){ try{ history.pushState(null,"", r || location.pathname+location.search); }catch(e){} }
+  }
+  function tabs(){
+    const id = S.side ? ((S.side.page==="about"||S.side.page==="quotes") ? "about" : "topics") : ({urgent:"help",resources:"links"}[screens[idx].id] || "home");
+    document.querySelectorAll("#tabs button").forEach(b=> b.dataset.tab===id ? b.setAttribute("aria-current","page") : b.removeAttribute("aria-current"));
+    document.body.classList.toggle("stepping", !S.side);
+    document.body.classList.toggle("home", !S.side && idx===0);
+    $("def").classList.add("hidden");
+  }
+  function go(delta){
+    const el = $("screen");
+    if (S.side){
+      const P = sidePages[S.side.page];
+      el.innerHTML = P.render(S.side.id);
+      addCheck(el);
+      addMenu(el);
+      bindLinks(el);
+      addTerms(el); tabs();
+      $("step").textContent = P.label();
+      $("bar").parentNode.classList.add("hidden");
+      $("back").classList.remove("hidden"); $("next").classList.add("hidden");
+      after(el);
+      return;
+    }
+    $("bar").parentNode.classList.remove("hidden");
+    idx = Math.max(0, Math.min(screens.length-1, idx+delta));
+    const sc = screens[idx];
+    el.innerHTML = sc.render();
+    if (sc.bind) sc.bind(el);
+    bindLinks(el);
+    addTerms(el); tabs();
+    $("next").textContent = idx===0 ? C.welcome.start : C.meta.next;
+    if (delta!==0){ el.classList.remove("enter"); void el.offsetWidth; el.classList.add("enter"); }
+    $("step").textContent = idx===0 ? "" : `Step ${idx} of ${screens.length-1}`;
+    $("bar").style.width = (idx/(screens.length-1)*100)+"%";
+    $("back").classList.toggle("hidden", idx===0);
+    $("next").classList.toggle("hidden", idx===screens.length-1);
+    $("next").disabled = sc.ready ? !sc.ready() : false;
+    $("next").style.opacity = $("next").disabled ? .45 : 1;
+    after(el);
+    if (delta!==0){ window.scrollTo(0,0); el.focus({preventScroll:true}); }
+  }
+  const jump = id => { S.side=null; idx=Math.max(0,screens.findIndex(s=>s.id===id)); go(0); window.scrollTo(0,0); $("screen").focus({preventScroll:true}); };
+  const onAddr = () => { if ((location.hash||"")===route()) return; popping=true; readHash(false); go(0); popping=false; window.scrollTo(0,0); };
+  window.addEventListener("popstate", onAddr);
+  window.addEventListener("hashchange", onAddr);
+  $("next").onclick=()=>go(1);
+  $("back").onclick=()=>{
+    if (!S.side) return go(-1);
+    S.side=null; go(0); window.scrollTo(0,0); $("screen").focus({preventScroll:true});
+  };
+  const lab=(id,t)=>{ $(id).querySelector("span").textContent=t; };
+  lab("homeBtn",C.meta.tabs.home); lab("topicsBtn",C.topics.link); lab("helpBtn",C.meta.tabs.help); lab("resBtn",C.meta.tabs.links); lab("aboutBtn",C.about.link);
+  $("helpBtn").setAttribute("aria-label",C.meta.helpNow);
+  const home=()=>{ S.side=null; idx=0; go(0); window.scrollTo(0,0); };
+  $("homeBtn").onclick=home; $("brand").onclick=home;
+  $("defClose").textContent=C.glossary.close;
+  $("defClose").onclick=()=>$("def").classList.add("hidden");
+  $("screen").addEventListener("click",e=>{
+    const b=e.target.closest(".term"); if(!b) return;
+    const t=C.glossary.terms.find(x=>x.word.toLowerCase()===b.dataset.term);
+    $("defWord").textContent=t.word; $("defText").textContent=t.means; $("def").classList.remove("hidden");
+  });
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape") $("def").classList.add("hidden"); });
+  $("topicsBtn").onclick=()=>openSide("topics:");
+  $("zoomClose").textContent = C.endoPics.zoomClose;
+  $("zoomClose").onclick=()=>$("zoom").close();
+  $("zoom").onclick=e=>{ if(e.target===$("zoom")) $("zoom").close(); };
+  // Parents and teachers can jump straight to the links without taking the quiz.
+  $("resBtn").onclick=()=>jump("resources");
+  $("helpBtn").onclick=()=>jump("urgent");
+  $("aboutBtn").onclick=()=>openSide("about:");
+  $("themeBtn").onclick=()=>{
+    const r=document.documentElement;
+    const dark = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    r.dataset.theme = dark ? "light" : "dark";
+  };
+  popping=true; readHash(true); go(0); popping=false;
+  try{ history.replaceState(null,"", route() || location.pathname+location.search); }catch(e){}
+})();
+</script>
+</body>
+</html>
