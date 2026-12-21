@@ -5,6 +5,7 @@ window.CONTENT = {
     title: "Endopedia",
     tagline: "Is my period pain normal?",
     disclaimer: "This is education, not a diagnosis. Talk to a doctor about your symptoms.",
+    copyright: "© 2026 Ambrine Bellou",
     draftBanner: "Prototype. The medical wording has not been reviewed by a doctor yet.", helpNow: "Get help now", updated: "14 Dec 2026", next: "Next", onPage: "On this page",
     tabs: { home: "Home", help: "Get help", links: "Links" }
   },
