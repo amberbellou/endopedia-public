@@ -796,21 +796,23 @@ main.enter>*{animation:rise .28s ease both}
       <section class="panel"><h3>${esc(P.todo.heading)}</h3>${bullets(P.todo.items)}</section>
       ${trusted("pain")}${research("painPage")}${credit(P)}</div>`;
   }
+  // One picture with a caption, for the newer topic pages (P.pic).
+  const onePic = P => `<section><figure${P.pic.size?` class="${esc(P.pic.size)}"`:""}>${zoomP(P.pic.img,P.pic.alt,P.pic.ratio)}<figcaption>${esc(P.pic.cap)}</figcaption></figure></section>`;
   function tssPage(){
     const T=C.tss;
-    return `<div class="born">${topicsBack()}<h2>${esc(T.heading)}</h2>${lines(T.intro)}
+    return `<div class="born">${topicsBack()}<h2>${esc(T.heading)}</h2>${lines(T.intro)}${onePic(T)}
       ${part(T.who)}${part(T.safe)}${part(T.signs)}${part(T.after)}
       <section class="panel"><h3>${esc(T.todo.heading)}</h3>${bullets(T.todo.items)}</section>
-      ${trusted("tss")}${research("tss")}</div>`;
+      ${trusted("tss")}${research("tss")}${credit(T)}</div>`;
   }
   function vulvaPage(){
     const V=C.vulva, H=V.hormones;
-    return `<div class="born">${topicsBack()}<h2>${esc(V.heading)}</h2>${lines(V.intro)}
+    return `<div class="born">${topicsBack()}<h2>${esc(V.heading)}</h2>${lines(V.intro)}${onePic(V)}
       ${part(V.feel)}${part(V.common)}${part(V.cause)}
       <section><h3>${esc(H.heading)}</h3>${bullets(H.lines)}<p style="margin-top:10px">${esc(H.ask)}</p>${C.bc.off?"":`<p>${sideLink("bc:")}</p>`}</section>
       ${part(V.helps)}
       <section class="panel"><h3>${esc(V.todo.heading)}</h3>${bullets(V.todo.items)}</section>
-      ${trusted("vulva")}${research("vulva")}</div>`;
+      ${trusted("vulva")}${research("vulva")}${credit(V)}</div>`;
   }
   // Pages that talk about sex open only after a tap on a gentle note (S.sexOk).
   // The safety lines show both before and after the tap.
@@ -827,19 +829,19 @@ main.enter>*{animation:rise .28s ease both}
   }
   function sexpainPage(){
     const X=C.sexpain; if(!S.sexOk) return sexGate(X.heading);
-    return `<div class="born">${topicsBack()}<h2>${esc(X.heading)}</h2>${lines(X.intro)}
+    return `<div class="born">${topicsBack()}<h2>${esc(X.heading)}</h2>${lines(X.intro)}${onePic(X)}
       ${part(X.common)}${part(X.where)}${part(X.tight)}
       <section><h3>${esc(X.endo.heading)}</h3>${bullets(X.endo.lines)}<p>${sideLink("endo:")} ${sideLink("vulva:")} ${sideLink("sti:")}</p></section>
       <section class="panel"><h3>${esc(X.todo.heading)}</h3>${bullets(X.todo.items)}</section>
-      ${sexSafe()}${trusted("sex")}${research("sexpain")}</div>`;
+      ${sexSafe()}${trusted("sex")}${research("sexpain")}${credit(X)}</div>`;
   }
   function stiPage(){
     const X=C.sti; if(!S.sexOk) return sexGate(X.heading);
-    return `<div class="born">${topicsBack()}<h2>${esc(X.heading)}</h2>${lines(X.intro)}
+    return `<div class="born">${topicsBack()}<h2>${esc(X.heading)}</h2>${lines(X.intro)}${onePic(X)}
       ${part(X.signs)}${part(X.test)}${part(X.protect)}${part(X.pid)}
       <section class="panel"><h3>${esc(X.todo.heading)}</h3>${bullets(X.todo.items)}</section>
       <p>${sideLink("sexpain:")}</p>
-      ${sexSafe()}${trusted("sex")}${research("sti")}</div>`;
+      ${sexSafe()}${trusted("sex")}${research("sti")}${credit(X)}</div>`;
   }
   const defList = a => `<dl class="defs">${a.map(x=>`<dt>${esc(x.name)}</dt><dd>${esc(x.line)}</dd>`).join("")}</dl>`;
   function hormAnswer(c){

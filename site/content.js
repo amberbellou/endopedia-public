@@ -1520,6 +1520,9 @@ window.CONTENT = {
     link: "Toxic shock syndrome",
     heading: "Toxic shock syndrome (TSS)",
     intro: ["TSS is rare, but it is an emergency.", "It is caused by a poison (toxin) that some bacteria make. It can happen with tampons or menstrual cups."],
+    pic: { img: "tss/tampon-cup", ratio: "1/1", size: "one", alt: "Two tampons with their strings, and a clear menstrual cup, on a red background.", cap: "Tampons and a menstrual cup. TSS can happen with either." },
+    credit: "Photo: Jamin Mahmood of Vulvani, Wikimedia Commons, CC BY-SA 4.0.",
+    creditLinks: [{ label: "Photo", url: "https://commons.wikimedia.org/wiki/File:Tampon_and_cup_4.jpg" }, { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" }],
     who: {
       heading: "Who gets it",
       lines: [
@@ -1579,6 +1582,9 @@ window.CONTENT = {
       "The vulva is the outside part: the lips and the opening of the vagina.",
       "Vulvodynia is pain there that lasts 3 months or more, when doctors cannot find another cause, like an infection or a skin problem."
     ],
+    pic: { img: "vulva/diagram", ratio: "900/467", alt: "Drawing of the vulva from the front, with labels: clitoris, outer lips, inner lips, opening from the bladder, vagina, perineum and anus.", cap: "The vulva. The pain can be all over this area, or only at the opening of the vagina." },
+    credit: "Drawing: Cancer Research UK, Wikimedia Commons, CC BY-SA 4.0.",
+    creditLinks: [{ label: "Drawing", url: "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_anatomy_of_the_vulva_CRUK_285.svg" }, { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" }],
     feel: {
       heading: "What it can feel like",
       lines: [
@@ -1674,6 +1680,9 @@ window.CONTENT = {
       "Pain during or after sex is common, and it is not something you just have to live with.",
       "It often has a cause that can be treated."
     ],
+    pic: { img: "endo/side", ratio: "1600/1227", alt: "Side view drawing of the pelvis with labels, including the uterus, cervix, vagina, bladder, rectum and ovary.", cap: "A side view. Pain at the opening is near the outside. Deep pain is felt further in." },
+    credit: "Drawing: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, with labels added by Arnold Reinhold.",
+    creditLinks: [{ label: "Drawing", url: "https://commons.wikimedia.org/wiki/File:Blausen_0400_FemaleReproSystem_02b.png" }, { label: "CC BY 3.0", url: "https://creativecommons.org/licenses/by/3.0/" }],
     common: {
       heading: "How common",
       lines: [
@@ -1726,6 +1735,9 @@ window.CONTENT = {
       "STIs are infections passed on during sex: vaginal, anal or oral.",
       "Some STIs are most common in teens and young adults. Chlamydia, one of the most common, can be cured with the right medicine."
     ],
+    pic: { img: "sti/chlamydia", ratio: "800/527", alt: "Microscope photo of a layer of cells. Three of them hold a dark, round clump of chlamydia bacteria.", cap: "Chlamydia under a microscope, 200 times bigger. The dark spots are clumps of the bacteria inside cells." },
+    credit: "Microscope photo: CDC Public Health Image Library #3802, Dr. E. Arum and Dr. N. Jacobs, public domain.",
+    creditLinks: [{ label: "Photo", url: "https://commons.wikimedia.org/wiki/File:Chlamydia_trachomatis.tif" }],
     signs: {
       heading: "Signs to look for",
       lines: [
@@ -1799,10 +1811,10 @@ window.CONTENT = {
       { side: "hormones:", img: "hormones/cycle", line: "Who does what, and what \"estrogen dominance\" means" },
       { side: "bc:", img: "bc/pills", line: "What each kind can help, what it can cause, and what to ask" },
       { side: "tests:", img: "explore/laparoscopy", line: "Scans, cameras and blood tests, and what each one is for" },
-      { side: "tss:", line: "Tampons, cups, and the signs to know" },
-      { side: "vulva:", line: "Burning or stinging outside, and the birth control question" },
-      { side: "sexpain:", line: "Why it can hurt, and what helps. Opens after a short note" },
-      { side: "sti:", line: "Infections passed on during sex, and pelvic infection. Opens after a short note" }
+      { side: "tss:", img: "tss/tampon-cup", line: "Tampons, cups, and the signs to know" },
+      { side: "vulva:", img: "vulva/diagram", line: "Burning or stinging outside, and the birth control question" },
+      { side: "sexpain:", img: "endo/side", line: "Why it can hurt, and what helps. Opens after a short note" },
+      { side: "sti:", img: "sti/chlamydia", line: "Infections passed on during sex, and pelvic infection. Opens after a short note" }
     ]
   },
 
