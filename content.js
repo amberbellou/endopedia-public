@@ -1,0 +1,1802 @@
+// All the words in the tool live here, so the medical advisor can review text
+// without touching code. DRAFT: not medically reviewed yet.
+window.CONTENT = {
+  meta: {
+    title: "Endopedia",
+    tagline: "Is my period pain normal?",
+    disclaimer: "This is education, not a diagnosis. Talk to a doctor about your symptoms.",
+    draftBanner: "Prototype. The medical wording has not been reviewed by a doctor yet.", helpNow: "Get help now", updated: "14 Dec 2026", next: "Next", onPage: "On this page",
+    tabs: { home: "Home", help: "Get help", links: "Links" }
+  },
+
+  // Peer-reviewed sources, checked 19 Nov 2026. Shown under 'Read the research'.
+  sources: {
+    "urgent": [
+      { "cite": "NHS (UK). Ectopic pregnancy: symptoms.", "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/symptoms/", "supports": "Belly pain or bleeding with a missed period or possible pregnancy needs urgent care." },
+      { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden pain, often on one side, that can come and go, usually with nausea and vomiting." },
+      { "cite": "Centers for Disease Control and Prevention (US). About Heavy Menstrual Bleeding.", "url": "https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html", "supports": "Signs of heavy bleeding: soaking through pads or tampons every hour for several hours, periods longer than 7 days, and large clots." },
+      { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 785: Screening and Management of Bleeding Disorders in Adolescents With Heavy Menstrual Bleeding. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31441825/", "supports": "How heavy bleeding in teens is checked, and when it is an emergency." },
+      { "cite": "NHS (UK). Stroke: symptoms.", "url": "https://www.nhs.uk/conditions/stroke/symptoms/", "supports": "Weakness on one side, trouble speaking and sudden severe headache need an emergency call." }
+    ],
+    "painPage": [
+      { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden pain, often on one side, that can come and go, usually with nausea and vomiting." },
+      { "cite": "Sachedina A et al. (2020). Dysmenorrhea, Endometriosis and Chronic Pelvic Pain in Adolescents. J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053437/", "supports": "How common period pain is, the two kinds, prostaglandins, and what helps." },
+      { "cite": "ACOG Committee Opinion No. 760 (2018). Dysmenorrhea and Endometriosis in the Adolescent. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/30461694/", "supports": "Look for another cause if treatment has not helped in 3 to 6 months. Endo is the leading one in teens." },
+      { "cite": "Maddern J et al. (2020). Pain in Endometriosis. Front Cell Neurosci.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7573391/", "supports": "The bowel, bladder and uterus share nerve routes, and nerves can become more sensitive over time." },
+      { "cite": "Yuan D et al. (2025). Heat therapy for primary dysmenorrhea: a systematic review and meta-analysis. Front Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876241/", "supports": "Heat worked as well as pain medicines, or slightly better, with fewer side effects." }
+    ],
+    "hormones": [
+      { "cite": "Panay N et al. (2024). Evidence-based guideline: premature ovarian insufficiency (ESHRE, ASRM, CREWHIRL and IMS). Climacteric.", "url": "https://pubmed.ncbi.nlm.nih.gov/39647506/", "supports": "One raised FSH test is enough for diagnosis, repeated when the picture is unclear." },
+      { "cite": "NHS. Periods and fertility in the menstrual cycle.", "url": "https://www.nhs.uk/conditions/periods/fertility-in-the-menstrual-cycle/", "supports": "What estrogen and progesterone do during one cycle." },
+      { "cite": "D'Souza AC et al. (2023). Menstrual cycle hormones and oral contraceptives. J Appl Physiol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10979803/", "supports": "How the four main hormones rise and fall, and how much healthy cycles differ." },
+      { "cite": "Cleveland Clinic. High estrogen (reviewed 17 Apr 2026).", "url": "https://my.clevelandclinic.org/health/diseases/22363-high-estrogen", "supports": "What some doctors mean by estrogen dominance, and why a blood test may not be accurate with periods." },
+      { "cite": "Zhang P, Wang G (2023). Progesterone Resistance in Endometriosis. Int J Mol Sci.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138736/", "supports": "Endo depends on estrogen and can resist progesterone." },
+      { "cite": "Donnez J, Dolmans MM (2021). Endometriosis and Medical Therapy. J Clin Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7961981/", "supports": "Endo spots can keep estrogen active. Hormone treatment fails in about a third." },
+      { "cite": "Martire FG et al. (2024). Adenomyosis and Adolescence. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11544982/", "supports": "Local estrogen activity and less response to progestin in adenomyosis." },
+      { "cite": "Wang S et al. (2026). The estrogen-progestogen-oxidative stress network in uterine fibroids. Redox Rep.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12879505/", "supports": "Estrogen and progesterone both drive fibroids." },
+      { "cite": "Chan JL et al. (2026). PMOS/PCOS: current and future trends. J Clin Invest.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13262721/", "supports": "Androgens, insulin, LH, and low progesterone when no egg is released." },
+      { "cite": "Sophie Gibson ME et al. (2020). Where Have the Periods Gone? J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053439/", "supports": "Weaker brain signals, low LH and FSH, and the triggers." },
+      { "cite": "Güngör Semiz G, Hekimsoy Z (2024). Menstrual Cycle Characteristics in Women With and Without Thyroid Disease. Cureus.", "url": "https://pubmed.ncbi.nlm.nih.gov/39036195/", "supports": "Heavy periods in 33% with an underactive thyroid and 6% without thyroid disease." },
+      { "cite": "Eren E et al. (2019). Hyperprolactinemia in Children and Adolescents. J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6571533/", "supports": "Irregular or missing periods, headaches and milk in girls with high prolactin." },
+      { "cite": "Bakhsh H (2025). Management of Primary Ovarian Insufficiency in Adolescents and Young Women. Life.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12471269/", "supports": "How it is found, and low bone mass in nearly a third of those checked." },
+      { "cite": "Islas-Preciado D et al. (2024). Unveiling the burden of premenstrual dysphoric disorder. Front Psychiatry.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790554/", "supports": "When PMDD symptoms come and go, how common it is, and tracking over two cycles." }
+    ],
+    "bc": [
+      { "cite": "American College of Obstetricians and Gynecologists. Emergency Contraception (FAQ).", "url": "https://www.acog.org/womens-health/faqs/emergency-contraception", "supports": "Emergency birth control works best as soon as possible and can be used up to 3 to 5 days after sex, depending on the kind." },
+      { "cite": "NHS (UK). Stroke: symptoms.", "url": "https://www.nhs.uk/conditions/stroke/symptoms/", "supports": "Signs of a stroke need an emergency call straight away." },
+      { "cite": "CDC (2024). US Medical Eligibility Criteria for Contraceptive Use, summary table.", "url": "https://www.cdc.gov/contraception/hcp/usmec/summary-contraceptive.html", "supports": "Every safety rating on this page." },
+      { "cite": "CDC (2024). Contraception and birth control methods.", "url": "https://www.cdc.gov/contraception/about/index.html", "supports": "How many people get pregnant with each kind, and condoms and infections." },
+      { "cite": "Todd N, Black A (2020). Contraception for Adolescents. J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053440/", "supports": "What each kind helps and can cause, clot numbers, weight, mood, age and privacy." },
+      { "cite": "Becker CM et al. (2022). ESHRE guideline: endometriosis. Hum Reprod Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/", "supports": "First hormone treatments for teens with endo." },
+      { "cite": "As-Sanie S et al. (2025). Endometriosis: A Review. JAMA.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13498397/", "supports": "11% to 19% had no pain relief, and 25% to 34% had pain again within a year of stopping." },
+      { "cite": "Donnez J, Dolmans MM (2021). Endometriosis and Medical Therapy. J Clin Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7961981/", "supports": "Pills and progestins help about two-thirds. Progesterone resistance is a reason for the rest." },
+      { "cite": "Chan JL et al. (2026). PMOS/PCOS: current and future trends. J Clin Invest.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13262721/", "supports": "Combined kinds lower androgens and are a first choice for acne and extra hair." },
+      { "cite": "Yang S et al. (2026). Adolescent and Early-Onset Adenomyosis. Int J Med Sci.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685038/", "supports": "What is used for adenomyosis in teens, mostly based on adults." },
+      { "cite": "Diaz I et al. (2025). Medical treatment of fibroids: FIGO best practice guidance. Int J Gynaecol Obstet.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12553110/", "supports": "Which kinds make bleeding from fibroids lighter." },
+      { "cite": "Bachrach LK (2020). Hormonal Contraception and Bone Health in Adolescents. Front Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7472551/", "supports": "The bone warning on the shot." },
+      { "cite": "Reynolds LM et al. (2026). Depot Medroxyprogesterone Acetate and Cerebral Meningioma: systematic review. Cancers.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13114450/", "supports": "Meningioma was more common with the shot, mostly after 2 years or more." },
+      { "cite": "NHS. Side effects and risks of the combined pill.", "url": "https://www.nhs.uk/contraception/methods-of-contraception/combined-pill/side-effects/", "supports": "Common side effects in the first months, and clots." },
+      { "cite": "NHS. Blood clots.", "url": "https://www.nhs.uk/conditions/blood-clots/", "supports": "Warning signs of a clot." },
+      { "cite": "NHS. Symptoms of a stroke.", "url": "https://www.nhs.uk/conditions/stroke/symptoms/", "supports": "Warning signs of a stroke." }
+    ],
+    "periods": [
+      { "cite": "ACOG Committee Opinion 651 (2015). Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/26595586/", "supports": "The middle age for a first period is between 12 and 13." },
+      { "cite": "Srilanchakon K et al. (2025). Precocious puberty: a comprehensive review. Asian Biomed.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12189176/", "supports": "Early means breast growth before 8 or a period before 9.5. Most have no cause found. Tests and treatment." },
+      { "cite": "Smets AM et al. (2025). Abdominal imaging in precocious puberty in girls. Pediatr Radiol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11982095/", "supports": "The kinds of early puberty: central, peripheral and incomplete." },
+      { "cite": "Sophie Gibson ME et al. (2020). Where Have the Periods Gone? J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053439/", "supports": "What counts as late or stopped, and how stress, not eating enough and a lot of exercise can stop periods and weaken bones." },
+      { "cite": "Mörö S et al. (2024). Girls referred for amenorrhea: analysis of a patient series from a specialist center. Front Public Health.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10906086/", "supports": "In 423 girls at one specialist clinic in Finland, stress, exercise and low energy (functional hypothalamic amenorrhea) were behind 53% of late first periods and 72% of stopped periods. Late puberty can run in families." },
+      { "cite": "American College of Obstetricians and Gynecologists (2014). Committee Opinion No. 605: Primary Ovarian Insufficiency in Adolescents and Young Women. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/24945456/", "supports": "Ovaries that stop working early are rare, about 1 in 10,000 by age 20." },
+      { "cite": "Peña AS et al. (2022). Criteria for Diagnosis of Polycystic Ovary Syndrome during Adolescence. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9406411/", "supports": "What is usual for periods by years since the first one." }
+    ],
+    "fibroids": [
+      { "cite": "Diaz I et al. (2025). Medical treatment of fibroids: FIGO best practice guidance. Int J Gynaecol Obstet.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12553110/", "supports": "Most people with fibroids have no symptoms. About 30% do. Lists symptoms and medicines." },
+      { "cite": "Huang D et al. (2023). Presence of Fibroids on Transvaginal Ultrasonography in a Diverse Cohort of 996 Participants. JAMA Netw Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10173016/", "supports": "Fibroids in 20% overall, aged 25 to 45: Black 35.7%, Asian-Chinese 21.8%, Hispanic 12.7%, White 10.7%." },
+      { "cite": "Wang S et al. (2026). The estrogen-progestogen-oxidative stress network in uterine fibroids. Redox Rep.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12879505/", "supports": "Estrogen and progesterone both drive fibroids." },
+      { "cite": "Donnez J, Dolmans MM (2016). Uterine fibroid management: from the present to the future. Hum Reprod Update.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5853598/", "supports": "The kinds of fibroids by place, shown on MRI." },
+      { "cite": "Morita N et al. (2019). Uterine leiomyoma in a 13-year-old adolescent. Medicine.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6919386/", "supports": "Fibroids are extremely rare in teens. A 13-year-old with one was treated with keyhole surgery." },
+      { "cite": "Foti PV et al. (2019). Cross-sectional imaging of acute gynaecologic disorders, part II. Insights Imaging.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923316/", "supports": "MRI is the most accurate scan for fibroids." }
+    ],
+    "adenoPage": [
+      { "cite": "Martire FG et al. (2024). Adenomyosis and Adolescence. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11544982/", "supports": "Painful and heavy periods, no symptoms in about a third, and endo in about half of cases." },
+      { "cite": "Yang S et al. (2026). Adolescent and Early-Onset Adenomyosis. Int J Med Sci.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685038/", "supports": "In teens it is often mild, focal or cystic. Signs were found in 47 of 267 teens with severe period pain. Ultrasound first, MRI when unclear." },
+      { "cite": "Agostinho L et al. (2017). MRI for adenomyosis: a pictorial review. Insights Imaging.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5707223/", "supports": "What adenomyosis looks like on MRI, and how it differs from a fibroid." },
+      { "cite": "Exacoustos C et al. (2022). Ultrasound Findings of Adenomyosis in Adolescents. J Minim Invasive Gynecol.", "url": "https://doi.org/10.1016/j.jmig.2021.08.023", "supports": "Among 43 teens with adenomyosis, 44% also had endo." }
+    ],
+    "tests": [
+      { "cite": "NHS (UK). Colposcopy.", "url": "https://www.nhs.uk/tests-and-treatments/colposcopy/", "supports": "What happens at a colposcopy and how long it takes." },
+      { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "Signs of a twisted ovary in teens." },
+      { "cite": "NHS (2023 to 2026). Ultrasound scan, MRI scan, CT scan, laparoscopy, hysteroscopy, colonoscopy, gastroscopy, colposcopy.", "url": "https://www.nhs.uk/tests-and-treatments/", "supports": "What each test is, how long it takes, how it feels, and recovery times." },
+      { "cite": "Policriti MA et al. (2026). Ultrasound modalities and age-specific normative findings in pediatric and adolescent gynecology (2026). Front Reprod Health.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13682351/", "supports": "Ultrasound over the belly comes first at every age. Internal ultrasound in teens is only for some, and only with their agreement." },
+      { "cite": "Becker CM et al. (2022). ESHRE guideline: endometriosis. Hum Reprod Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/", "supports": "Use ultrasound or MRI, a normal scan does not rule out endo, no blood test finds endo, and laparoscopy is for when scans are normal or treatment has not worked." },
+      { "cite": "As-Sanie S et al. (2025). Endometriosis: A Review. JAMA.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13498397/", "supports": "Ultrasound finds endometriomas well, deep endo less well, and surface endo poorly." },
+      { "cite": "Condous G et al. (2024). Non-invasive imaging techniques for diagnosis of pelvic deep endometriosis. Hum Reprod Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11134890/", "supports": "Ultrasound and MRI are the main scans for deep endo. CT is used less." },
+      { "cite": "Dixit R et al. (2025). Mullerian anomalies: revisiting imaging and classification. Insights Imaging.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11832971/", "supports": "MRI is the best scan for differences you are born with." },
+      { "cite": "Foti PV et al. (2019). Cross-sectional imaging of acute gynaecologic disorders, part II. Insights Imaging.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923316/", "supports": "MRI is the most accurate scan for fibroids and does not use X-rays." },
+      { "cite": "RadiologyInfo (RSNA and ACR). Pelvic pain.", "url": "https://www.radiologyinfo.org/en/info/pelvic-pain", "supports": "CT helps find kidney stones and appendicitis." },
+      { "cite": "Yaşa C et al. (2020). Approach to Abnormal Uterine Bleeding in Adolescents. J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053441/", "supports": "Blood count first for heavy bleeding in teens, and checks for bleeding disorders." },
+      { "cite": "Charatsi D et al. (2018). Gastrointestinal and Urinary Tract Endometriosis. Adv Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6180923/", "supports": "What colonoscopy and cystoscopy can and cannot show." },
+      { "cite": "Nezhat C et al. (2024). Thoracic Endometriosis Syndrome: A Comprehensive Review. J Clin Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678721/", "supports": "Chest X-ray or CT for a collapsed lung, MRI before surgery, and chest keyhole surgery." },
+      { "cite": "Peña AS et al. (2022). Criteria for Diagnosis of Polycystic Ovary Syndrome during Adolescence. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9406411/", "supports": "PMOS in teens is found with period history and blood tests, not ultrasound." }
+    ],
+    "gut": [
+      { "cite": "Ek M et al. (2015). Gastrointestinal symptoms among endometriosis patients. BMC Womens Health.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4535676/", "supports": "Belly pain, constipation, bloating and gas, rushing to the toilet and not feeling finished were worse in women with endo. Symptoms did not match where the endo was, except nausea and vomiting." },
+      { "cite": "Nabi MY et al. (2022). Endometriosis and irritable bowel syndrome: A systematic review and meta-analyses. Front Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9357916/", "supports": "IBS was about 3 times more likely in people with endo. About 1 in 4 people with endo had IBS." },
+      { "cite": "Fruscalzo A et al. (2026). Comprehensive Approaches to Endometriosis Management and Targeted Strategies for Bowel Endometriosis. J Clin Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12898175/", "supports": "Bowel endo symptoms, that they may get worse with the cycle, and that blockage is rare." },
+      { "cite": "Charatsi D et al. (2018). Gastrointestinal and Urinary Tract Endometriosis. Adv Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6180923/", "supports": "Which parts of the bowel are affected, and why colonoscopy can look normal." },
+      { "cite": "Allahqoli L et al. (2023). Appendiceal Endometriosis: A Comprehensive Review of the Literature. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10253163/", "supports": "Endo was found on the appendix in about 3 in 100 women treated for appendicitis." },
+      { "cite": "Macpherson B et al. (2026). Endometriosis-related peritoneal adhesion formation. Hum Reprod Update.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13731758/", "supports": "Adhesions can pull on the bowel and can cause long-lasting pain and, sometimes, a blocked bowel." },
+      { "cite": "Naem A et al. (2023). Diaphragmatic Endometriosis: A Single-Center Retrospective Analysis. J Clin Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10607902/", "supports": "In 23 patients: upper belly pain 61%, chest pain 44%, shoulder pain 35%. MRI found it before surgery in 2. Found in 0.7 to 4.7% of endo cases." },
+      { "cite": "Naem A et al. (2024). A bird-eye view of diaphragmatic endometriosis. Front Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11604425/", "supports": "It is mostly on the right side and usually comes with endo in the pelvis." },
+      { "cite": "Nezhat C et al. (2024). Thoracic Endometriosis Syndrome: A Comprehensive Review. J Clin Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678721/", "supports": "Chest symptoms, collapsed lung around a period, right side in about 9 in 10, and which tests are used." }
+    ],
+    "pmos": [
+      {
+        "cite": "Endocrine Society (12 May 2026). Polyendocrine Metabolic Ovarian Syndrome: new name to improve diagnosis and care.",
+        "url": "https://www.endocrine.org/news-and-advocacy/news-room/2026/pcos-name-change",
+        "supports": "The new name, why it changed, that it affects 1 in 8 women, and that there is no increase in abnormal cysts on the ovary."
+      },
+      {
+        "cite": "Chan JL et al. (2026). PMOS/PCOS: current and future trends. J Clin Invest.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13262721/",
+        "supports": "How the hormones affect each other, that it runs in families, that treatment fits the person, and why going more than 3 months without a period matters."
+      },
+      {
+        "cite": "Peña AS et al. (2022). Criteria for Diagnosis of Polycystic Ovary Syndrome during Adolescence: Literature Review. Diagnostics.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9406411/",
+        "supports": "What counts as irregular by years since the first period, the two things doctors look for in teens, why ultrasound is not used, and what 'at risk' means."
+      },
+      {
+        "cite": "Barbagallo F et al. (2024). Body Image and Other Mood Vulnerabilities in Adolescents with Polycystic Ovary Syndrome and Metabolic Alterations. Children.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11119722/",
+        "supports": "Anxiety, low mood and worries about body and eating were common in teens with PMOS in this study."
+      },
+      {
+        "cite": "Sophie Gibson ME et al. (2020). Where Have the Periods Gone? J Clin Res Pediatr Endocrinol.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053439/",
+        "supports": "Stress and not eating enough can also stop periods. A first period that has not come by 15, or within 3 years of breast growth, needs a check."
+      }
+    ],
+    "endoPics": [
+      {
+        "cite": "As-Sanie S et al. (2025). Endometriosis: A Review. JAMA.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13498397/",
+        "supports": "Names the four kinds: superficial peritoneal, deep, ovarian and extrapelvic. Ultrasound finds endometriomas well but often misses surface endo."
+      },
+      {
+        "cite": "Dev H et al. (2026). Navigating complexity: review and updates of endometriosis and adenomyosis imaging. Br J Radiol.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070643/",
+        "supports": "Surface spots can be red, black, white or clear, and surface endo is the kind seen most in teens. Explains the name chocolate cyst."
+      },
+      {
+        "cite": "Khashchenko EP et al. (2023). Endometriosis in Adolescents: Diagnostics, Clinical and Laparoscopic Features. J Clin Med.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9962715/",
+        "supports": "In 90 teens, where endo was found at surgery and what color the spots were. Clear spots were the most common and were linked to pain."
+      },
+      {
+        "cite": "Chapron C et al. (2003). Anatomical distribution of deeply infiltrating endometriosis. Hum Reprod.",
+        "url": "https://doi.org/10.1093/humrep/deg009",
+        "supports": "Deep endo was found on the ligaments behind the uterus, the vagina and rectum area, the bowel and the bladder."
+      },
+      {
+        "cite": "Leibetseder A et al. (2022). Endometriosis detection and localization in laparoscopic gynecology. Multimed Tools Appl.",
+        "url": "https://link.springer.com/article/10.1007/s11042-021-11730-1",
+        "supports": "Source of the surgery photos, sorted by place."
+      },
+      {
+        "cite": "Macpherson B et al. (2026). Endometriosis-related peritoneal adhesion formation. Hum Reprod Update.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13731758/",
+        "supports": "Adhesions are bands of tissue, are common in endo, cause pain, and can form without any surgery."
+      },
+      {
+        "cite": "Becker CM et al. (2022). ESHRE guideline: endometriosis. Hum Reprod Open.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/",
+        "supports": "A normal scan does not rule out endo, especially on the surface."
+      }
+    ],
+    "born": [
+      {
+        "cite": "Dixit R et al. (2025). Mullerian anomalies: revisiting imaging and classification. Insights Imaging.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11832971/",
+        "supports": "Describes each type, how common it is, what people notice, and how doctors find it. About 5.5% of women have one."
+      },
+      {
+        "cite": "Tanitame K et al. (2021). Congenital anomalies causing hemato/hydrocolpos: imaging findings, treatments, and outcomes. Jpn J Radiol.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8338850/",
+        "supports": "Blocked periods usually show up at puberty, can be mistaken for appendicitis or a urine infection, and usually turn out well with early treatment."
+      },
+      {
+        "cite": "Kapczuk K et al. (2023). Endometriosis in Adolescents with Obstructive Anomalies of the Reproductive Tract. J Clin Med.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10003989/",
+        "supports": "23 of 50 teens treated for a blocked reproductive tract (46%) also had endo."
+      },
+      {
+        "cite": "Lee KH et al. (2019). Imperforate Hymen: A Comprehensive Systematic Review. J Clin Med.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6352236/",
+        "supports": "Teens with belly pain, lower back pain or trouble peeing should be checked for a closed hymen."
+      },
+      {
+        "cite": "Sophie Gibson ME et al. (2020). Where Have the Periods Gone? J Clin Res Pediatr Endocrinol.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053439/",
+        "supports": "A first period that has not come by 15, or within 3 years of breast growth starting, needs a check."
+      }
+    ],
+    "whatIs": [
+      {
+        "cite": "Hirsch M et al. (2020). The Prevalence of Endometriosis in Adolescents with Pelvic Pain: A Systematic Review. J Pediatr Adolesc Gynecol.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32736134/",
+        "supports": "Across 19 studies, 64% of teens with pelvic pain who had keyhole surgery had endometriosis."
+      },
+      {
+        "cite": "Janssen EB et al. (2013). Prevalence of endometriosis diagnosed by laparoscopy in adolescents with dysmenorrhea or chronic pelvic pain: a systematic review. Hum Reprod Update.",
+        "url": "https://doi.org/10.1093/humupd/dmt016",
+        "supports": "Endometriosis was found in about 7 in 10 girls with painful periods who had surgery; the true figure may be lower."
+      }
+    ],
+    "why": [
+      { "cite": "World Health Organization (2025). Endometriosis fact sheet.", "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis", "supports": "On average it takes between 4 and 12 years to be diagnosed." },
+      {
+        "cite": "De Corte P et al. (2025). Time to Diagnose Endometriosis: Current Status, Challenges and Regional Characteristics. A Systematic Literature Review. BJOG.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11625652/",
+        "supports": "Recent studies report diagnosis times of up to 12 years, mostly because of delays in care."
+      },
+      {
+        "cite": "As-Sanie S et al. (2025). Endometriosis: A Review. JAMA.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13498397/",
+        "supports": "Diagnosis takes 5 to 12 years on average, and most patients see 3 or more clinicians first."
+      }
+    ],
+    "bathroom": [
+      {
+        "cite": "Chiaffarino F et al. (2021). Endometriosis and irritable bowel syndrome: a systematic review and meta-analysis. Arch Gynecol Obstet.",
+        "url": "https://doi.org/10.1007/s00404-020-05797-8",
+        "supports": "Endo and IBS share symptoms; women with endo were about 3 times more likely to have an IBS diagnosis."
+      },
+      {
+        "cite": "Sherman AK, MacLachlan LS (2022). A Review of Urinary Tract Endometriosis. Curr Urol Rep.",
+        "url": "https://doi.org/10.1007/s11934-022-01107-8",
+        "supports": "Bladder endo is easily misdiagnosed because it looks like recurrent UTIs or bladder pain conditions."
+      }
+    ],
+    "deep": [
+      {
+        "cite": "Chapron C et al. (2003). Anatomical distribution of deeply infiltrating endometriosis. Hum Reprod.",
+        "url": "https://doi.org/10.1093/humrep/deg009",
+        "supports": "Deep endo was found on the ligaments behind the uterus, the vagina and rectum area, the bowel and the bladder."
+      },
+      {
+        "cite": "Martire FG et al. (2024). Deep Infiltrating Endometriosis in Adolescence. J Clin Med.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10816815/",
+        "supports": "Deep endo happens in teens too and is often missed because it is hard to see early on ultrasound."
+      }
+    ],
+    "adhesions": [
+      {
+        "cite": "Macpherson B et al. (2026). Endometriosis-related peritoneal adhesion formation. Hum Reprod Update.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13731758/",
+        "supports": "Endo is strongly linked to adhesions, which add to pelvic pain and infertility."
+      }
+    ],
+    "pelvicfloor": [
+      {
+        "cite": "Fraga MV et al. (2021). Pelvic floor muscle dysfunctions in women with deep infiltrative endometriosis. Int J Clin Pract.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33973308/",
+        "supports": "Women with deep endo had tighter pelvic floor muscles that relaxed less well, and this was linked to pain."
+      }
+    ],
+    "joints": [
+      {
+        "cite": "Silva de Barros A et al. (2024). Musculoskeletal evaluation of the lower pelvic complex in women with endometriosis. Eur J Obstet Gynecol Reprod Biol.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38959628/",
+        "supports": "Women with endo had more lower back and pelvic muscle and joint problems than women without it (small study)."
+      },
+      {
+        "cite": "Rahmioglu N et al. (2023). The genetic basis of endometriosis and comorbidity with other pain and inflammatory conditions. Nat Genet.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10042257/",
+        "supports": "Endo shares genetic risk with other pain conditions, including back pain, pain in many places, and osteoarthritis."
+      }
+    ],
+    "adeno": [
+      {
+        "cite": "Martire FG et al. (2024). Adenomyosis and Adolescence: A Challenging Diagnosis and Complex Management. Diagnostics.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11544982/",
+        "supports": "Adenomyosis can start in the teen years, causes painful and heavy periods, and often comes with endo."
+      },
+      {
+        "cite": "Exacoustos C et al. (2022). Ultrasound Findings of Adenomyosis in Adolescents. J Minim Invasive Gynecol.",
+        "url": "https://doi.org/10.1016/j.jmig.2021.08.023",
+        "supports": "Among 43 teens with adenomyosis, most had painful periods and 44% also had endo."
+      }
+    ],
+    "didelphys": [
+      {
+        "cite": "Kapczuk K et al. (2023). Endometriosis in Adolescents with Obstructive Anomalies of the Reproductive Tract. J Clin Med.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10003989/",
+        "supports": "Almost half of teens who had surgery for a blocked reproductive tract also had endo."
+      },
+      {
+        "cite": "Dayan D et al. (2024). Endometriosis Coinciding with Uterus Didelphys and Renal Agenesis: A Literature Review. J Clin Med.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11727832/",
+        "supports": "In 563 cases, the main symptoms were painful periods and belly pain, and endo risk was higher."
+      }
+    ],
+    "bleeding": [
+      {
+        "cite": "ACOG Committee Opinion No. 785 (2019). Screening and Management of Bleeding Disorders in Adolescents With Heavy Menstrual Bleeding. Obstet Gynecol.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31441825/",
+        "supports": "Teens with heavy bleeding should be checked for anemia, hormone problems and bleeding disorders."
+      },
+      {
+        "cite": "Hall EM et al. (2024). Systematic review and meta-analysis of the etiology of heavy menstrual bleeding in 2,770 adolescent females. BMC Womens Health.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10880246/",
+        "supports": "Heavy bleeding in teens has several possible causes, so a doctor needs to look into it."
+      }
+    ],
+    "shoulder": [
+      {
+        "cite": "Piccus R et al. (2021). Diagnosis and treatment of diaphragmatic endometriosis: results of an international patient survey. Eur J Obstet Gynecol Reprod Biol.",
+        "url": "https://doi.org/10.1016/j.ejogrb.2021.03.003",
+        "supports": "Over half of patients with diaphragm endo had shoulder pain, and many saw a doctor 5 times before being referred."
+      },
+      {
+        "cite": "Lukac S et al. (2022). Extragenital Endometriosis in the Differential Diagnosis of Non-Gynecological Diseases. Dtsch Arztebl Int.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9472266/",
+        "supports": "The diaphragm is the most common place for endo in the chest area and can cause period-linked shoulder pain."
+      }
+    ],
+    "imaging": [
+      {
+        "cite": "Becker CM et al. (2022). ESHRE guideline: endometriosis. Hum Reprod Open.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/",
+        "supports": "A normal ultrasound or MRI does not rule out endometriosis."
+      },
+      {
+        "cite": "As-Sanie S et al. (2025). Endometriosis: A Review. JAMA.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13498397/",
+        "supports": "Normal exams and normal scans do not rule out endometriosis."
+      }
+    ],
+    "stigma": [
+      {
+        "cite": "Davenport S et al. (2023). Barriers to a Timely Diagnosis of Endometriosis: A Qualitative Systematic Review. Obstet Gynecol.",
+        "url": "https://doi.org/10.1097/AOG.0000000000005255",
+        "supports": "Stigma, treating period pain as normal, and doctors' attitudes all delay diagnosis."
+      },
+      {
+        "cite": "Meagher S et al. (2026). The help-seeking experiences of adolescents and youth with endometriosis: a systematic review. BMC Womens Health.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13393719/",
+        "supports": "Young people found it hard to tell normal from abnormal periods and expected to be brushed off."
+      }
+    ],
+    "fertility": [
+      {
+        "cite": "Moradi Y et al. (2021). A systematic review on the prevalence of endometriosis in women. Indian J Med Res.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9131783/",
+        "supports": "About 3 in 10 women with infertility had endometriosis."
+      },
+      {
+        "cite": "Meuleman C et al. (2009). High prevalence of endometriosis in infertile women with normal ovulation and normospermic partners. Fertil Steril.",
+        "url": "https://doi.org/10.1016/j.fertnstert.2008.04.056",
+        "supports": "Almost half of women with unexplained infertility had endometriosis."
+      }
+    ],
+    "chronicpain": [
+      {
+        "cite": "Gallagher JS et al. (2018). The Impact of Endometriosis on Quality of Life in Adolescents. J Adolesc Health.",
+        "url": "https://doi.org/10.1016/j.jadohealth.2018.06.027",
+        "supports": "Young people with endo had worse physical and mental quality of life, and longer delays made it worse."
+      },
+      {
+        "cite": "DiVasta AD et al. (2018). Spectrum of symptoms in women diagnosed with endometriosis during adolescence vs adulthood. Am J Obstet Gynecol.",
+        "url": "https://doi.org/10.1016/j.ajog.2017.12.007",
+        "supports": "Pain got in the way of school, daily life, exercise and sleep for teens as much as adults."
+      }
+    ],
+    "mental": [
+      {
+        "cite": "van Barneveld E et al. (2022). Depression, Anxiety, and Correlating Factors in Endometriosis: A Systematic Review and Meta-Analysis. J Womens Health.",
+        "url": "https://doi.org/10.1089/jwh.2021.0021",
+        "supports": "People with endo had more depression and anxiety than people without it, linked to chronic pain."
+      },
+      {
+        "cite": "Delanerolle G et al. (2021). A systematic review and meta-analysis of the Endometriosis and Mental-Health Sequelae; The ELEMI Project. Womens Health.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8182632/",
+        "supports": "Anxiety and depression were the most common mental health effects reported in endometriosis."
+      }
+    ],
+    "treatment": [
+      {
+        "cite": "ACOG Committee Opinion No. 760 (2018). Dysmenorrhea and Endometriosis in the Adolescent. Obstet Gynecol.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30461694/",
+        "supports": "Treatment for teens should be chosen for each person, weighing choice, needs and side effects."
+      },
+      {
+        "cite": "Ebert AD et al. (2017). Dienogest 2 mg Daily in the Treatment of Adolescents with Clinically Suspected Endometriosis (VISADO). J Pediatr Adolesc Gynecol.",
+        "url": "https://doi.org/10.1016/j.jpag.2017.01.014",
+        "supports": "Dienogest greatly reduced pain in girls aged 12 to 17 over a year, with a small drop in bone density that partly recovered."
+      },
+      {
+        "cite": "Becker CM et al. (2022). ESHRE guideline: endometriosis. Hum Reprod Open.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/",
+        "supports": "For teens, hormonal contraceptives or progestogens are first-line hormone treatments."
+      }
+    ]
+  },
+
+  welcome: {
+    heading: "Is my period pain normal?",
+    lines: [
+      "Period pain that stops your life is not something you have to just put up with.",
+      "This takes about 5 minutes. It is private: no sign-up, and nothing you tap is saved."
+    ],
+    agePrompt: "Pick your age so the words fit you:",
+    ages: [
+      { id: "younger", label: "I'm 11 to 13" },
+      { id: "older", label: "I'm 14 to 18" }
+    ],
+    topicsBtn: "See all topics",
+    start: "Start",
+    perks: ["About 5 minutes", "Nothing is saved", "Medical pictures"],
+    topicsSkip: "Skip the quiz and see all topics",
+    topicsFirst: "Pick your age first.",
+    topicsNote: "Short pages with medical pictures. You can skip the quiz."
+  },
+
+  checklist: {
+    heading: "Quiz: could it be endo?",
+    intro: "Answer one question at a time. This is not a medical test. It counts signs that are worth showing a doctor. They can come from endometriosis or from other causes. Only a doctor can tell you which.",
+    answers: [
+      { id: "yes", label: "Yes" },
+      { id: "some", label: "Sometimes" },
+      { id: "no", label: "No" }
+    ],
+    doneHeading: "All done!",
+    doneText: "Tap Next to see your results.",
+    redo: "Change my answers",
+    items: [
+      { id: "miss", text: "My period pain makes me miss school, sports or plans.", card: "Period pain makes me miss school, sports or plans" },
+      { id: "meds", text: "Painkillers from the store do not really help.", card: "Over-the-counter painkillers do not relieve the pain" },
+      { id: "sick", text: "The pain is so bad I feel sick or throw up.", card: "Pain bad enough to cause nausea or vomiting" },
+      { id: "between", text: "I have pain in my lower belly or back even when I am not on my period.", card: "Pelvic or lower back pain between periods" },
+      { id: "heavy", text: "My periods are very heavy.", card: "Very heavy periods" },
+      { id: "bathroom", text: "It hurts to pee or poop, especially around my period.", card: "Pain when peeing or pooping, especially around my period" },
+      { id: "uti", text: "I keep being told I have a UTI or stomach problem, but treatment does not fix it or tests come back clear.", card: "Repeated UTI or stomach diagnoses that treatment does not fix, or clear tests" },
+      { id: "long", text: "My bleeding lasts much longer than a week, or it does not stop.", card: "Bleeding that lasts much longer than a week or does not stop" },
+      { id: "family", text: "Someone in my family has endometriosis.", card: "Family history of endometriosis" }
+    ]
+  },
+
+  where: {
+    heading: "Where does it hurt?",
+    intro: "Tap every place. This goes on your card so you can show a doctor exactly where.",
+    places: [
+      "Lower belly", "Lower back", "Bottom / rectum", "When I pee",
+      "When I poop", "Hips or legs", "Shoulder", "Chest"
+    ]
+  },
+
+  result: {
+    countLabel: "signs worth checking, from this quiz",
+    bleed: "Bleeding that lasts much longer than a week, or does not stop, should be checked by a doctor soon, even if it is your only sign.",
+    listLabel: "What you said yes or sometimes to:",
+    none: { heading: "None of the signs on this quiz.", text: "Mild cramps that get better with painkillers are common. If things change, come back and take the quiz again." },
+    few: { heading: "You have a few signs.", text: "These are worth mentioning to a doctor, especially if the pain gets in the way of your life. You do not need to be sure what is wrong; your job is just to tell someone." },
+    many: { heading: "You have several signs that should be checked.", text: "Please talk to a doctor about this. These are known signs of endometriosis. It does not mean you have endo, but you deserve to be checked. We will make a card you can show them." },
+    caveat: "This quiz cannot diagnose endometriosis. A low score does not rule it out, so if your pain worries you, see a doctor anyway."
+  },
+
+  whatIs: {
+    heading: "What is endometriosis?",
+    younger: [
+      "Inside the uterus there is a lining that leaves your body during your period.",
+      "With endometriosis, tissue like that lining grows in other places inside your body, where it should not be.",
+      "It can cause a lot of pain, and it can start from your very first period."
+    ],
+    older: [
+      "Endometriosis (endo) is when tissue similar to the lining of the uterus grows outside the uterus.",
+      "It causes inflammation and pain, and it can start from your first period.",
+      "It affects about 1 in 10 women and girls of reproductive age.",
+      "In studies of teens with bad pelvic pain who had keyhole surgery, about 2 in 3 had endometriosis."
+    ],
+    diagram: {
+      img: "areas",
+      alt: "Drawing of a uterus in the middle with a tube and an ovary on each side. Small dark pink spots of endometriosis are on the uterus and ovaries. Purple strings, called adhesions, stretch between the parts.",
+      younger: "The uterus is in the middle, with an ovary and a tube on each side. The dark pink spots are endo.",
+      older: "The uterus is in the middle, with an ovary and a tube on each side. The dark pink spots are endo. The purple strings are adhesions.",
+      credit: "Alimi Y et al. (2018), Cureus, drawn by David Fisher, CC BY 3.0",
+      creditUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6257623/"
+    },
+    source: "WHO endometriosis fact sheet, 2025"
+  },
+
+  // What endo looks like, ages 14 to 18. DRAFT: not medically reviewed.
+  // Facts were checked against sources.endoPics on 30 Nov 2026. Pictures are in
+  // site/img/endo/, made by tools/make_endo.py. Surgery photos stay behind a tap.
+  endoPics: {
+    link: "What endo looks like",
+    heading: "What endo looks like",
+    intro: [
+      "Endo does not look the same in everyone.",
+      "Doctors talk about four main kinds. Some people have more than one."
+    ],
+    organs: { img: "organs", alt: "Drawing of endometriosis patches on the ovaries, tubes, uterus and bowel.", cap: "Endo patches on the ovaries, tubes, uterus and bowel" },
+    zoomHint: "Tap the picture to make it bigger.",
+    zoomClose: "Close",
+    photosShow: "Tap to see real surgery photos",
+    photosNote: "These are real photos from inside the body during surgery. You do not have to look. Thin colored lines were drawn by the researchers to show the endo.",
+    noPic: "No picture yet",
+    kindsHeading: "The four kinds",
+    kinds: [
+      { name: "On the surface", med: "Superficial peritoneal endometriosis",
+        lines: ["Small spots on the thin lining inside your belly. The lining is called the peritoneum.", "The spots can be clear, red, black or white.", "This is the kind found most often in teens.", "Scans often miss it."],
+        photos: [
+          { cap: "On the lining of the belly", imgs: ["surg-peritoneum-1", "surg-peritoneum-2", "surg-peritoneum-3", "surg-peritoneum-4"] },
+          { cap: "On the outside of the uterus", imgs: ["surg-uterus-1", "surg-uterus-2", "surg-uterus-3", "surg-uterus-4"] }
+        ] },
+      { name: "On the ovary", med: "Ovarian endometriosis (endometrioma)",
+        lines: ["An endometrioma is a cyst in the ovary filled with old, dark blood.", "People also call it a chocolate cyst because of the color.", "An ultrasound often shows it."],
+        photos: [ { cap: "Endo on the ovary", imgs: ["surg-ovary-1", "surg-ovary-2", "surg-ovary-3", "surg-ovary-4"] } ] },
+      { name: "Deep endo", med: "Deep endometriosis",
+        lines: ["It grows into the tissue under the surface.", "It can be behind the uterus, or on the bowel, the bladder or the vagina."],
+        photos: [ { cap: "Deep endo", imgs: ["surg-deep-1", "surg-deep-2", "surg-deep-3", "surg-deep-4"] } ] },
+      { name: "Outside the pelvis", med: "Extrapelvic endometriosis",
+        lines: ["It can grow far from the uterus, like on the diaphragm, in the chest or in the belly wall.", "Symptoms show up in that place and often get worse around your period."],
+        photos: [] }
+    ],
+    adhesions: {
+      heading: "Adhesions", img: "adhesions",
+      alt: "Drawing of the belly from the front with pale bands between loops of bowel, and spots of endometriosis near the uterus and ovaries.",
+      lines: ["Adhesions are bands that join parts that should move freely.", "Endo can cause them even if you have never had surgery.", "They can cause pain."]
+    },
+    where: {
+      heading: "Where it can be in teens", img: "side",
+      alt: "Side view drawing of the pelvis with labels for the ovary, uterus, bladder, vagina, rectum, and the pouches in front of and behind the uterus.",
+      intro: "In one study, 90 teens with endo had keyhole surgery. Doctors found it:",
+      list: [
+        { place: "On the ligaments behind the uterus", n: "84 in 100" },
+        { place: "In the pouch between the uterus and the rectum", n: "67 in 100" },
+        { place: "Next to the ovaries", n: "39 in 100" },
+        { place: "In the fold between the bladder and the uterus", n: "27 in 100" }
+      ],
+      note: "On the picture, these are the rectouterine pouch, the ovary and the vesicouterine pouch. The ligaments are not drawn. This picture shows a typical body with no endo."
+    },
+    know: {
+      heading: "Good to know",
+      lines: [
+        "In the same study, clear spots were the most common, and they were the ones linked to pain. They are easy to miss.",
+        "The amount of endo does not tell you how much pain someone has.",
+        "A scan can look normal even when you have endo."
+      ]
+    },
+    credit: "Organ and side view drawings: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped or with labels added by Arnold Reinhold. Adhesion drawing: Macpherson B et al. (2026), Human Reproduction Update, made in BioRender by E. Greaves, CC BY 4.0, cropped. Surgery photos: Leibetseder A et al. (2022), Multimedia Tools and Applications, CC BY 4.0, cropped.",
+    creditLinks: [
+      { label: "Blausen 1", url: "https://commons.wikimedia.org/wiki/File:Blausen_0349_Endometriosis.png" },
+      { label: "Blausen 2", url: "https://commons.wikimedia.org/wiki/File:Blausen_0400_FemaleReproSystem_02b.png" },
+      { label: "Macpherson 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13731758/" },
+      { label: "Leibetseder 2022", url: "https://link.springer.com/article/10.1007/s11042-021-11730-1" },
+      { label: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/" },
+      { label: "CC BY 3.0", url: "https://creativecommons.org/licenses/by/3.0/" }
+    ]
+  },
+
+  // Patient quotes from published studies (checked word for word on 6 Dec 2026).
+  story: {
+    heading: "Told it was normal",
+    intro: "Many people with endometriosis were told for years that their pain was normal. Here is what some of them said.",
+    quotes: [
+      { q: "Even at school, my periods were so heavy and so painful. But the school nurse said they were fine. So then, I thought it was normal too.", who: "Woman with endometriosis", ref: "Karavadra et al. 2025", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232144/" },
+      { q: "I genuinely thought heavy periods were normal because everyone else around you makes you feel that. You don’t even think to see a doctor when you are told your symptoms are just normal", who: "Woman with endometriosis", ref: "Karavadra et al. 2025", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232144/" },
+      { q: "You go to the doctor when you're younger and they just say oh, you know pain is normal with periods….", who: "Person with endometriosis", ref: "Pickup et al. 2025", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11914864/" },
+      { q: "Take me seriously or educate yourself, but don’t dismiss it.", who: "Woman with endometriosis", ref: "Brauer et al. 2025", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12083814/" }
+    ]
+  },
+
+  why: {
+    heading: "Why does it take so long?",
+    younger: [
+      "Lots of people think bad period pain is normal, so girls are told to just deal with it.",
+      "That can mean waiting years to find out what is wrong."
+    ],
+    older: [
+      "On average it takes between 4 and 12 years to be diagnosed with endometriosis.",
+      "A big reason is that period pain gets brushed off as normal, by other people and sometimes by us.",
+      "Knowing the signs early is how that wait gets shorter."
+    ],
+    source: "WHO endometriosis fact sheet, 2025"
+  },
+
+  cards: {
+    heading: "In their own words",
+    intro: "Each card starts with real quotes from people with endometriosis or period problems. Then it explains what it means and what you can do.",
+    note: "The quotes come from published research studies, and on the two uteruses card from hospital patient stories. Names are not given. Some quotes were translated into English by the researchers.",
+    older: [
+      { src: "bathroom", title: "Bathroom pain", quotes: [
+          { q: "the more full my bladder was the more painful it was on emptying and for a while afterwards.", who: "Woman with endometriosis", ref: "Drabble et al. 2021", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8339952/", pre: true },
+          { q: "I then got investigated for all sorts, IBS, cysts etc by the GP…I thought I was going mad", who: "Woman with endometriosis", ref: "Karavadra et al. 2025", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232144/" }
+        ], means: "Endo causes inflammation, and it can grow on or near your bladder and bowel, so the pain can look like something else.", todo: "If you keep getting treated for a UTI or stomach issue and it keeps coming back, or your tests come back clear, ask your doctor about endometriosis." },
+      { src: "deep", title: "Not just the uterus", quotes: [
+          { q: "No one can say whether the lesion in my bowel will shrink or whether I will need surgery. That uncertainty tires me more than the pain.", who: "Woman with endometriosis", ref: "Aktaş Demir and Ölmez Yalazı 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13764372/" },
+          { q: "I can feel my ovaries and it feels as if someone’s got a pair of pliers that you would separate electric wires with.", who: "Woman with endometriosis", ref: "Drabble et al. 2021", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8339952/" }
+        ], means: "Sometimes it grows deep into the tissue around it. Doctors call this deep endometriosis.", todo: "If your pain is in your back, your bottom, or when you go to the bathroom, say exactly where it hurts. That information helps your doctor." },
+      { src: "adhesions", title: "Adhesions", quotes: [
+          { q: "my left ovary, that's where the majority of my pain is… I know that one is completely stuck to everything around it…", who: "Person with endometriosis", ref: "Pickup et al. 2025", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11914864/", pre: true },
+          { q: "I have pretty consistent lower back pain on my right‐hand side, my surgeon thinks that that's because of my ovary being stuck.", who: "Person with endometriosis", ref: "Pickup et al. 2025", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11914864/" }
+        ], means: "These are called adhesions. Inflamed tissue can join organs that should move freely, and that can cause pain.", todo: "Pain that is there even when you are not on your period is worth telling a doctor about." },
+      { src: "pelvicfloor", title: "Pelvic floor", quotes: [
+          { q: "Now that I’ve started seeing a physiotherapist, I’ve realised that chronic pain affects the whole body enormously.", who: "Person with endometriosis pain", ref: "Larsson et al. 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13195239/" },
+          { q: "I booked an appointment with a physiotherapist, but I only went once, because I felt she didn’t understand endometriosis pain at all.", who: "Person with endometriosis pain", ref: "Larsson et al. 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13195239/" }
+        ], means: "These are your pelvic floor muscles. After a lot of pain they can get tight and have trouble relaxing.", todo: "A pelvic floor physical therapist is a specialist who can help with this. You can ask your doctor about seeing one." },
+      { src: "joints", title: "Pain in other places", quotes: [
+          { q: "My pain starts from the middle of my stomach, then it spreads around my abdomen and my lower back and legs.", who: "Woman with endometriosis", ref: "Namazi et al. 2021", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8046092/" },
+          { q: "I developed this horrible back pain along my lower back that is now persistent with me and particularly during periods.", who: "Woman with endometriosis", ref: "Drabble et al. 2021", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8339952/" }
+        ], means: "Pain can spread beyond the pelvis, for example to the lower back, hips or legs. Doctors are still studying this.", todo: "Write down everywhere it hurts and when, even if it seems unrelated to your period." },
+      { src: "adeno", title: "Adenomyosis", quotes: [
+          { q: "my pain definitely started when I was a teenager, around fifteen or so, because my mother had to pick me up from school regularly back then, since it always got so bad for me that I couldn’t sit, stand, or lie down, and I would always end up vomiting.", who: "Person with adenomyosis", ref: "Weiss et al. 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573374/", pre: true },
+          { q: "it’s awful not knowing what’s wrong with you. So, when I finally got a proper diagnosis for the first time, it was like, okay, now at least I have something to go on", who: "Person with adenomyosis", ref: "Weiss et al. 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573374/", pre: true }
+        ], means: "It is a condition related to endo, where the tissue grows into the muscle wall of the uterus. Some people have both.", todo: "If your periods are very heavy as well as painful, tell your doctor about both." },
+      { src: "didelphys", born: "didelphys", title: "Two uteruses", quotes: [
+          { q: "I remember sitting in my math class and feeling the pain intensifying.", who: "Teen born with two uteruses, one side blocked", ref: "Yale Medicine patient story", url: "https://www.yalemedicine.org/news/mullerian-anomalies-ohvira" },
+          { q: "It wasn’t until I was a young adult that my doctor determined I had two uteruses", who: "Woman born with two uteruses", ref: "St. Vincent Children's Hospital patient story", url: "https://www.hshs.org/st-vincent-childrens/patient-stories/bethany-s-story" }
+        ], means: "It is called uterus didelphys. Bleeding can come from both sides. In some people one side is blocked, which can cause bad pain soon after periods start.", todo: "If your periods do not seem to work the way they are explained in class, a doctor can check with a scan." },
+      { src: "bleeding", title: "Bleeding that won't stop", quotes: [
+          { q: "Sometimes I was bleeding for 6–7 weeks in a row and then I wasn’t for 3 months, and then I was again for a day. I could not make any sense of it", who: "Woman with heavy periods", ref: "Oderkerk et al. 2024", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11295660/" },
+          { q: "It’s the bleeding, the constant bleeding that is the most frustrating part because I have to be stocked up with pads, have a spare of everything because I just don’t know when it’s going to happen", who: "Woman with endometriosis", ref: "Moradi et al. 2014", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4287196/" }
+        ], means: "Bleeding that lasts much longer than a usual period, or does not stop, is not normal and can have different causes.", todo: "Don't wait for it to stop on its own; see a doctor about it. If you soak a pad or tampon every hour for 2 hours or more, or feel dizzy or faint, get help right away." },
+      { src: "shoulder", title: "Shoulder pain", quotes: [
+          { q: "I've talked to people online, and they've had it grow up into their lungs and all sorts of things.", who: "Woman with endometriosis, age 28", ref: "Senyel et al. 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13548267/", pre: true }
+        ], means: "The diaphragm is the muscle under your lungs. Its nerve, the phrenic nerve, connects to your shoulder, so the pain shows up there, often around your period. It can take years to find because the pain is so far from your pelvis.", todo: "If your shoulder or chest hurts around your period, tell your doctor it follows your cycle. If you have chest pain or trouble breathing, get help right away." },
+      { src: "imaging", title: "Normal tests", quotes: [
+          { q: "Just because I'd had ultrasounds and MRIs and everything, and everything always came back clear so I thought I was a hypochondriac. I was told I was a hypochondriac.", who: "Woman with endometriosis", ref: "Ilschner et al. 2022", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8984272/" },
+          { q: "They thought originally that I might have had Crohn’s, so I’ve had 3 colonoscopies and 2 endoscopies.", who: "Woman with endometriosis", ref: "Lightbourne et al. 2024", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10905982/" }
+        ], means: "A colonoscopy looks at the inside of the bowel, but endo usually grows on the outside. Ultrasounds and MRIs can also miss it, especially small spots.", todo: "If your tests are clear but you still have pain, the pain is still real. Ask whether a doctor who specializes in endometriosis should see you." },
+      { src: "stigma", title: "It's OK to feel embarrassed", quotes: [
+          { q: "I guess when I was younger there was a lot of shame attached to the pain because I felt like I should just be able to get on with it even though it was really sore.", who: "Person with period pain", ref: "Gray and Durand 2023", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214564/" },
+          { q: "I did not ask for leave. I felt embarrassed. It was a girls’ matter—how could I tell a male teacher?", who: "Student with period pain", ref: "Zhu et al. 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693398/" }
+        ], means: "Lots of people feel embarrassed talking about periods and their body. Endo is also often missed, and doctors who are experts in it can be hard to find.", todo: "You can ask to see a woman doctor if that feels easier, bring someone with you, and ask for a second opinion or an endometriosis specialist if you feel brushed off." },
+      { src: "fertility", title: "Fertility", quotes: [
+          { q: "I was diagnosed through infertility, not through my pain. That felt very strange to me.", who: "Woman with endometriosis", ref: "Aktaş Demir and Ölmez Yalazı 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13764372/" },
+          { q: "If someone had explained earlier how this disease could affect my ovaries and that time mattered, perhaps I would have acted sooner.", who: "Woman with endometriosis", ref: "Aktaş Demir and Ölmez Yalazı 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13764372/" }
+        ], means: "Infertility means having trouble getting pregnant. Many people with endo do get pregnant, but endo can make it harder.", todo: "Finding out early means that one day, when it matters to you, you and your doctor can talk about your options in good time." },
+      { src: "chronicpain", title: "Living with pain", quotes: [
+          { q: "I cannot go out with my friends; I am always the person who cancels.", who: "Woman with endometriosis", ref: "Aktaş Demir and Ölmez Yalazı 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13764372/" },
+          { q: "I can’t do any of my activities at all on my period… I just stay in my bed.", who: "Person with period pain", ref: "Gray and Durand 2023", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214564/" }
+        ], means: "Chronic pain can make you tired, make it hard to sleep or focus, and make you feel anxious, sad or alone. You might miss school or time with friends. None of this means you are weak.", todo: "Tell your doctor how the pain affects your sleep, mood and school, not only where it hurts. A counselor can help too, and your school can make changes, like letting you rest or catch up on work." },
+      { src: "mental", title: "Mental health", quotes: [
+          { q: "Pain is a lonely thing", who: "Woman with endometriosis", ref: "Williams et al. 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12794361/" },
+          { q: "Having no one else that understands it is very, very isolating", who: "Person with endometriosis", ref: "Moore et al. 2023", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10571435/" }
+        ], means: "People with endo are more likely to feel depressed or anxious. Pain, being brushed off, and not knowing what is wrong can all weigh on you. Your feelings are real, and they are part of your health.", todo: "Tell someone you trust and your doctor how you are feeling, and ask for a counselor or therapist. If you ever feel hopeless or think about hurting yourself, call or text 988 in the US to talk to someone right now." },
+      { src: "treatment", title: "Treatment is personal", quotes: [
+          { q: "they changed my pill and stopped irregular bleeding but…I am still dealing with pain", who: "University student with gynecological pain", ref: "Paddock-Hall 2025", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229034/", pre: true },
+          { q: "Once I bled for over ten days. I was terrified and stopped the medication for several days before daring to ask the doctor", who: "Patient taking dienogest for endometriosis", ref: "Duan et al. 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12901324/" }
+        ], means: "Hormone treatments work in different ways. The one that helps one person can make things worse for someone else, which is why there is no single right answer.", todo: "If a treatment is not working, or your pain gets worse on it, tell your doctor. Do not stop a medicine on your own without asking. You can ask about other options until you find what works for your body." }
+    ]
+  },
+
+  // Born with differences (malformations), ages 14 to 18. DRAFT: not medically
+  // reviewed. Facts were checked against the papers in sources.born on 30 Nov 2026.
+  // Pictures are cropped from openly licensed papers (see born.credit and
+  // sources/SOURCES.md). img files live in site/img/born/ and are made by
+  // tools/crop_born.py. "blockedImg" is a second picture showing trapped blood.
+  born: {
+    link: "Born with differences",
+    heading: "Born with differences",
+    intro: [
+      "Not every uterus and vagina forms the same way.",
+      "Doctors call these differences Müllerian anomalies, or malformations. About 5 or 6 in every 100 women have one.",
+      "They happen before you are born."
+    ],
+    howHeading: "How they happen",
+    how: [
+      "Before birth, two small tubes grow. They are called the Müllerian ducts.",
+      "The two tubes join to make one uterus, the cervix and part of the vagina.",
+      "The wall between them goes away.",
+      "If one of these steps does not finish, the shape comes out different."
+    ],
+    typical: { img: "normal", label: "Typical shape", alt: "Drawing of a typical uterus with one space inside, one cervix and one vagina." },
+    key: "In the drawings, dark red is the space inside and pink is the muscle wall.",
+    thisOne: "This one",
+    listHeading: "See the types",
+    listHint: "Tap one to see what it looks like and the ways it can vary.",
+    labels: { med: "Doctors call it", diff: "What is different", notice: "What you might notice", todo: "What you can do", variations: "The variations", blocked: "When it is blocked", common: "How common" },
+    varCount: { one: "1 kind", many: "kinds" },
+    back: "All types",
+    noImg: "No picture yet",
+    scan: { heading: "On a real scan", img: "real-3d", alt: "Six 3D ultrasound pictures labeled normal, subseptate, septate, bicornuate, unicornuate and dysmorphic.", text: "These are 3D ultrasound pictures. The light part is the space inside the uterus." },
+    check: {
+      heading: "How doctors check",
+      lines: [
+        "Doctors often start with an ultrasound over your belly.",
+        "An MRI shows the shape best. It takes pictures from outside your body.",
+        "You can ask the doctor to explain each step first, and you can say stop."
+      ]
+    },
+    tell: {
+      heading: "Tell a doctor if...",
+      items: [
+        "You are 15 and have not had a period, or it has been 3 years since your breasts started to grow",
+        "Your belly hurts every month but no period comes",
+        "Your period pain was very bad from the start",
+        "The pain is mostly on one side",
+        "A tampon will not go in, or you still leak with one in",
+        "You were born with one kidney"
+      ],
+      urgent: "If you cannot pee, or the pain is sudden and very bad, get help right away."
+    },
+    endo: "Blocked periods and endo often go together. In one study of 50 teens treated for a blockage, almost half also had endo.",
+    mix: "Some people have a mix of more than one type, and a few do not fit any name.",
+    credit: "Uterus drawings: Dixit R et al. (2025), Insights into Imaging, CC BY 4.0, cropped. Trapped blood drawings: Tanitame K et al. (2021), Japanese Journal of Radiology, CC BY 4.0, cropped. Scan pictures: Jayaprakasan K and Ojha K (2022), Journal of Clinical Medicine, CC BY 4.0.",
+    creditLinks: [
+      { label: "Dixit 2025", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11832971/" },
+      { label: "Tanitame 2021", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8338850/" },
+      { label: "Jayaprakasan 2022", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8911320/" },
+      { label: "CC BY 4.0 license", url: "https://creativecommons.org/licenses/by/4.0/" }
+    ],
+    cardLink: "See the types of two uteruses",
+    types: [
+      { id: "didelphys", name: "Two uteruses", med: "Uterus didelphys", common: "1 to 5 in every 1,000 women",
+        diff: ["The two tubes never joined, so there are two uteruses.", "Each one has its own cervix.", "There is often a wall down the middle of the vagina too."],
+        notice: ["If nothing is blocked, you may not notice anything.", "With a wall in the vagina, you may leak even with a tampon in.", "If one side is blocked, you can have bad pain soon after your periods start, even though you still bleed."],
+        todo: "Ask for a scan that looks at your uterus, vagina and kidneys. About 1 in 5 people with two uteruses are missing a kidney.",
+        blockedImg: { img: "blocked-ohvira", alt: "Drawing of two uteruses with one side of the vagina blocked and full of blood, and the kidney on that side missing.", cap: "One side is blocked and fills with blood. The kidney on that side is missing. Doctors call this OHVIRA." },
+        variations: [
+          { img: "didelphys-1", cap: "Wall down the vagina" },
+          { img: "didelphys-2", cap: "Small opening between the two sides" },
+          { img: "didelphys-3", cap: "One side of the vagina blocked" },
+          { img: "didelphys-4", cap: "One side blocked, with a tiny hole" },
+          { img: "didelphys-5", cap: "One cervix not fully formed, one vagina" }
+        ] },
+      { id: "septate", name: "Wall inside the uterus", med: "Septate uterus", common: "About 2 in every 100 women. This is the most common type",
+        diff: ["The two tubes joined, but the wall between them did not go away.", "From the outside the uterus looks typical."],
+        notice: ["The problems doctors describe are mostly in pregnancy, so you may not notice anything as a teen.", "If one side is blocked, it can cause bad period pain."],
+        todo: "If a scan shows this, ask the doctor how far down the wall goes and if anything is blocked.",
+        variations: [
+          { img: "septate-1", cap: "Septate" },
+          { img: "septate-2", cap: "Arcuate: a small dip, usually counted as normal" },
+          { img: "septate-3", cap: "Robert's uterus: one side closed off" },
+          { img: "septate-4", cap: "Full wall, two cervixes, wall in the vagina" },
+          { img: "septate-5", cap: "Full wall through the cervix and vagina" },
+          { img: "septate-6", cap: "Full wall, two cervixes, one side of the vagina blocked" }
+        ] },
+      { id: "bicornuate", name: "Heart-shaped uterus", med: "Bicornuate uterus", common: "1 to 6 in every 1,000 women",
+        diff: ["The two tubes joined only part of the way.", "The top of the uterus has a dip, like a heart."],
+        notice: ["Some people have pain on one side every month.", "Some people leak even with a tampon in.", "Some people do not notice anything."],
+        todo: "Tell the doctor which side hurts and if it follows your period.",
+        variations: [
+          { img: "bicornuate-1", cap: "One cervix" },
+          { img: "bicornuate-2", cap: "Two cervixes" },
+          { img: "bicornuate-3", cap: "Both sides blocked" },
+          { img: "bicornuate-4", cap: "Opening between the two sides" },
+          { img: "bicornuate-5", cap: "Heart-shaped with a wall inside" }
+        ] },
+      { id: "unicornuate", name: "One-sided uterus", med: "Unicornuate uterus", common: "About 3 in every 1,000 women",
+        diff: ["One tube grew and the other did not, or only a small part of it did.", "The uterus is shaped a bit like a banana."],
+        notice: ["Many people do not notice anything.", "If the small side has a lining but no way out, blood gets trapped and you can have pain on one side every month."],
+        todo: "Ask if the small side has a lining, and ask for your kidneys to be checked. About 4 in 10 people with this have a kidney difference.",
+        variations: [
+          { img: "unicornuate-1", cap: "One side only" },
+          { img: "unicornuate-2", cap: "Small second side, no space inside" },
+          { img: "unicornuate-3", cap: "Small second side with lining and no way out" },
+          { img: "unicornuate-4", cap: "Small second side that connects near the cervix" },
+          { img: "unicornuate-5", cap: "Second side with adenomyosis" }
+        ] },
+      { id: "dysmorphic", name: "T-shaped or small uterus", med: "Dysmorphic uterus", common: "",
+        diff: ["There is one uterus, but the space inside is narrow or the body of the uterus is small.", "In these two drawings, white is the space inside."],
+        notice: ["It is found on a scan."],
+        todo: "If a doctor says you have this, ask them to show you on the scan.",
+        variations: [
+          { img: "dysmorphic-1", cap: "T-shaped: thick side walls" },
+          { img: "dysmorphic-2", cap: "Infantilis: small body" }
+        ] },
+      { id: "agenesis", name: "Missing or very small uterus", med: "Müllerian agenesis, or MRKH", common: "About 1 in every 4,500 women",
+        diff: ["The uterus and the upper vagina did not form, or only small parts did.", "The ovaries are separate, so breasts and body hair usually grow as expected."],
+        notice: ["Your period does not come.", "If a small part has a lining, you can have pain every month."],
+        todo: "See a doctor who treats teens. They may also check your kidneys, heart, back and hearing. The MRKH guide under Trusted links is written for you.",
+        variations: [
+          { img: "agenesis-1", cap: "No uterus (dotted lines show where it would be)" },
+          { img: "agenesis-2", cap: "Two small parts, no working lining" },
+          { img: "agenesis-3", cap: "One small part with a working lining" }
+        ] },
+      { id: "cervix", name: "Missing or closed cervix", med: "Cervical agenesis", common: "Very rare",
+        diff: ["The cervix is the opening at the bottom of the uterus.", "Here it is missing or closed, so blood cannot leave the uterus."],
+        notice: ["Your period does not come.", "You have pain, because blood builds up inside."],
+        todo: "See a doctor soon. An MRI is the best way to see the cervix.",
+        variations: [
+          { img: "cervix-1", cap: "No cervix (dotted lines)" },
+          { img: "cervix-2", cap: "Closed at the lower end" },
+          { img: null, cap: "Cervical dysgenesis: the cervix is there but not fully formed" }
+        ] },
+      { id: "transverse", name: "Wall across the vagina", med: "Transverse vaginal septum, or distal vaginal agenesis", common: "1 in 30,000 to 1 in 84,000 women for a wall across",
+        diff: ["A wall goes across the vagina, or the lower part did not form.", "Blood cannot get past it, unless there is a tiny hole."],
+        notice: ["Your period does not come, but your belly hurts every month.", "You may feel sick, be constipated, or have trouble peeing.", "It can be mistaken for appendicitis or a bladder infection."],
+        todo: "Tell the doctor that your period has not started and that the pain comes every month.",
+        blockedImg: { img: "blocked-transverse", alt: "Drawing of a uterus and vagina with a wall across the vagina and red trapped blood above it.", cap: "Bright red is trapped period blood above the wall." },
+        variations: [
+          { img: "transverse-1", cap: "High wall" },
+          { img: "transverse-2", cap: "Middle wall" },
+          { img: "transverse-3", cap: "Middle wall with a tiny hole" },
+          { img: "transverse-4", cap: "Low wall" },
+          { img: "transverse-5", cap: "Lower vagina did not form" }
+        ] },
+      { id: "hymen", name: "Closed hymen", med: "Imperforate hymen", common: "1 in 1,000 to 1 in 2,000 girls",
+        diff: ["The hymen is thin tissue at the opening of the vagina. It usually has an opening.", "Here it has none, so blood cannot come out."],
+        notice: ["Your period does not come, but your belly hurts every month.", "Some girls have back pain or cannot pee."],
+        todo: "A doctor can often find this with a quick look at the outside. A small operation opens it, and girls usually do well afterwards.",
+        hero: { img: "blocked-hymen", alt: "Drawing of a uterus and vagina closed at the bottom, with the vagina full of red trapped blood.", cap: "This one. Bright red is trapped period blood" },
+        variations: [ { img: "hymen-1", cap: "Imperforate hymen" } ] },
+      { id: "longitudinal", name: "Wall down the vagina", med: "Longitudinal vaginal septum", common: "",
+        diff: ["A wall runs down the vagina and makes two passages.", "It is often seen with two uteruses or a wall inside the uterus."],
+        notice: ["Many people do not notice anything.", "A tampon may be hard to put in, or you may leak with one in.", "If one passage is blocked, you can have bad period pain."],
+        todo: "If tampons never work for you, tell a doctor and ask if there could be a wall.",
+        variations: [
+          { img: "longitudinal-1", cap: "The whole way down" },
+          { img: "longitudinal-2", cap: "Part of the way down" }
+        ] }
+    ]
+  },
+
+  // PMOS (called PCOS until May 2026), ages 14 to 18. DRAFT: not medically
+  // reviewed. Facts checked against sources.pmos on 30 Nov 2026. No weight or
+  // diet advice on purpose: disordered eating is common in teens with PMOS.
+  // Pictures are in site/img/pmos/, made by tools/make_pmos.py.
+  pmos: {
+    link: "PMOS (PCOS)",
+    heading: "PMOS (PCOS)",
+    intro: [
+      "PMOS stands for polyendocrine metabolic ovarian syndrome. It was called PCOS until May 2026, so you will still hear both names.",
+      "It is a hormone condition. It affects about 1 in 8 women."
+    ],
+    name: {
+      heading: "It is not about cysts",
+      img: "ovary-close", alt: "Close-up drawing of an ovary cut open, with many small round follicles inside.",
+      cap: "An ovary cut open. The round spaces are follicles.",
+      lines: [
+        "The old name made people think it was about cysts.",
+        "The small round spaces are follicles. Follicles are where eggs grow, and every ovary has them.",
+        "People with PMOS can have more small follicles than usual, and not everyone with PMOS does."
+      ],
+      full: { img: "ovary", alt: "Drawing of a uterus and two ovaries. One ovary is shown from the outside and one is cut open to show many small follicles.", cap: "Where the ovaries are. One is cut open to show the follicles." }
+    },
+    signs: {
+      heading: "What you might notice",
+      items: [
+        "Periods that are far apart, hard to predict, or stop",
+        "Thick, dark hair on your face, chest, belly or back",
+        "Acne that is bad, or that does not get better with creams",
+        "Feeling anxious or down, or worrying a lot about your body"
+      ],
+      note: "Some hair and some acne are part of growing up. Not everyone with PMOS has the same signs."
+    },
+    cycle: {
+      heading: "What is usual for periods?",
+      ask: "How long ago was your first period? Nothing you tap is saved.",
+      choices: [
+        { id: "none", label: "Not yet", lines: ["Tell a doctor if you are 15, or if it has been 3 years since your breasts started to grow.", "Also tell a doctor if you are 13 and your breasts have not started to grow."] },
+        { id: "y1", label: "Less than 1 year", lines: ["Irregular periods are normal in the first year.", "Your body is still setting up its rhythm."] },
+        { id: "y3", label: "1 to 3 years", lines: ["Usual: 21 to 45 days from the start of one period to the start of the next.", "Tell a doctor if yours are often shorter or longer than that, or if you ever go more than 90 days."] },
+        { id: "y4", label: "More than 3 years", lines: ["Usual: 21 to 35 days from the start of one period to the start of the next, and at least 8 periods a year.", "Tell a doctor if yours are often shorter or longer than that, or if you ever go more than 90 days."] }
+      ],
+      note: "Other things can change your periods too, like stress, not eating enough, or a thyroid problem. Pregnancy can stop them."
+    },
+    hormones: {
+      heading: "What is happening with hormones",
+      steps: [
+        "The pituitary is a small gland in the brain. It sends a stronger LH signal to the ovaries.",
+        "The ovaries make more androgens. Everyone has androgens, and here there is more than usual.",
+        "In many people the body also makes extra insulin. Extra insulin tells the ovaries to make even more androgens.",
+        "Too much androgen can stop an egg from being released, so periods come late or not at all. It can also cause acne and extra hair."
+      ],
+      img: "hormones", alt: "Diagram with arrows between the pituitary, ovary, liver and pancreas, showing how androgens and insulin raise each other.",
+      imgShow: "See the doctor's version of this picture",
+      key: ["LH and FSH: signals from the pituitary", "Androgens: hormones like testosterone", "SHBG: a protein that holds on to hormones in the blood", "Hyperinsulinemia: high insulin", "Anovulation: no egg is released", "PCOM: many small follicles in the ovary"]
+    },
+    teens: {
+      heading: "Why it is tricky in teens",
+      lines: [
+        "Irregular periods, acne and many follicles can all be part of growing up.",
+        "So doctors look for two things together: periods that are irregular for your stage, and signs of high androgens. They also rule out other causes.",
+        "Blood tests can help. An ultrasound is not recommended for finding PMOS until 8 years after your first period, because many teens without it have ovaries that look the same.",
+        "A doctor may say you are \"at risk.\" That means you should be checked again later, because it is too early to be sure."
+      ]
+    },
+    todo: {
+      heading: "What you can do",
+      items: [
+        "Write down the first day of each period.",
+        "Tell a doctor if you go more than 3 months without one. The lining of the uterus needs to shed now and then.",
+        "Tell them if your mother or sister has it. It runs in families.",
+        "Ask: \"Could this be PMOS? What else could it be?\"",
+        "Say what bothers you most. There are treatments for periods, skin and hair, and they are different for each person.",
+        "If worries about your body or food take up a lot of your day, tell a doctor, a counselor or an adult you trust."
+      ]
+    },
+    credit: "Ovary drawings: Database Center for Life Science (DBCLS), Togo Picture Gallery, doi 10.7875/togopic.2025.084, CC BY 4.0, cropped. Hormone picture: Chan JL et al. (2026), Journal of Clinical Investigation, CC BY 4.0.",
+    creditLinks: [
+      { label: "DBCLS", url: "https://commons.wikimedia.org/wiki/File:202503_Polycystic_Ovary_Syndrome.svg" },
+      { label: "Chan 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13262721/" },
+      { label: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/" }
+    ]
+  },
+
+  // Tests and procedures, ages 14 to 18. DRAFT: not medically reviewed. Facts
+  // checked against sources.tests on 30 Nov 2026.
+  tests: {
+    link: "Tests and procedures",
+    heading: "Tests and procedures",
+    intro: [
+      "There are many ways to look inside the body. Each one sees different things.",
+      "No single test finds everything, and a normal result does not mean your pain is not real."
+    ],
+    pickHeading: "What is being checked?",
+    pickAsk: "Tap one. Nothing you tap is saved.",
+    pickLabels: { first: "Often first", next: "Sometimes next", miss: "Good to know" },
+    conditions: [
+      { id: "endo", label: "Endo", first: "Talking about your symptoms, then an ultrasound.", next: "MRI if deep endo is possible or the ultrasound is not clear. Laparoscopy if scans are normal or treatment has not worked.", miss: "Scans often miss surface endo. No blood test can find endo." },
+      { id: "adeno", label: "Adenomyosis", first: "Ultrasound.", next: "MRI.", miss: "It can be there along with endo." },
+      { id: "fibroids", label: "Fibroids", first: "Ultrasound.", next: "MRI is the most accurate scan. Hysteroscopy for ones inside the uterus.", miss: "Fibroids are growths of muscle in the uterus." },
+      { id: "pmos", label: "PMOS (PCOS)", first: "Your period dates, a look at skin and hair, and blood tests.", next: "More blood tests to rule out other causes.", miss: "Ultrasound is not recommended for finding PMOS until 8 years after your first period." },
+      { id: "born", label: "Born with differences", first: "Ultrasound over your belly. For a closed hymen, a quick look at the outside.", next: "MRI, which shows the shape best. A scan of the kidneys.", miss: "3D ultrasound can help too." },
+      { id: "cyst", label: "Ovarian cyst or twisted ovary", first: "Ultrasound over your belly.", next: "Laparoscopy if surgery is needed.", miss: "Sudden pain on one side needs help right away, especially if you feel sick or throw up, and even if it comes and goes. It can be a twisted ovary." },
+      { id: "heavy", label: "Heavy bleeding", first: "A pregnancy test and a blood count to check for anemia.", next: "Blood tests for bleeding disorders. Ultrasound. Hysteroscopy for some people.", miss: "Bleeding disorders are one cause of heavy periods in teens." },
+      { id: "bladder", label: "Bladder pain", first: "A urine test for infection.", next: "Ultrasound or MRI. Cystoscopy for some people.", miss: "Blood in pee with your period is a clue, but only about 1 in 5 people with bladder endo have it." },
+      { id: "gut", label: "Gut and bowel symptoms", first: "Talking about your symptoms and when they happen.", next: "Ultrasound or MRI if bowel endo is possible. Colonoscopy to check for other problems, like if you have bleeding.", miss: "A colonoscopy can look normal with bowel endo, because endo usually grows on the outside." },
+      { id: "chest", label: "Shoulder or chest pain with periods", first: "A chest X-ray or CT if a collapsed lung is possible.", next: "MRI of the chest and belly. Keyhole surgery to look.", miss: "Chest pain or trouble breathing is an emergency." }
+    ],
+    labels: { how: "How it works", feel: "What it is like", good: "Good for", miss: "Can miss or does not show", xray: "X-rays?", asleep: "Asleep?" },
+    groups: [
+      { heading: "Scans", intro: "Pictures taken from outside, or with a small probe.", items: [
+        { name: "Ultrasound", how: "Sound waves make a live picture.", feel: "Gel and a probe on your belly. You may need a full bladder. It takes 10 to 45 minutes. An internal one uses a thin probe in the vagina, only if it is right for you and only if you agree.", xray: "No", asleep: "No", good: "Ovarian cysts, endometriomas, fibroids, adenomyosis, blocked periods, a twisted ovary.", miss: "Surface endo, and often deep endo if the person scanning is not trained to look for it." },
+        { name: "MRI", img: "explore/mri-machine", alt: "Photo of a person going into an MRI machine with a technician beside it.", how: "A strong magnet and radio waves make detailed pictures.", feel: "You lie still in a tunnel for 15 minutes to 1 hour. It is loud, and you get ear protection. Tell them about any metal in your body, or if small spaces scare you.", xray: "No", asleep: "No", good: "Differences you are born with, deep endo, adenomyosis, fibroids, planning surgery.", miss: "Small spots of surface endo." },
+        { name: "CT scan", how: "X-rays from many angles make a picture.", feel: "You lie still on a bed while a ring moves around you. It takes 10 to 20 minutes.", xray: "Yes", asleep: "No", good: "Emergencies, like appendicitis, kidney stones or a collapsed lung.", miss: "Most endo. It is not usually the scan used to look for it." },
+        { name: "X-ray", how: "One quick flat picture.", feel: "You stand or lie still for a few seconds.", xray: "Yes", asleep: "No", good: "A collapsed lung.", miss: "Endo, cysts and fibroids." }
+      ]},
+      { heading: "Cameras inside", intro: "Endoscopy means looking inside with a thin tube and a camera. The name changes with where the camera goes.", items: [
+        { name: "Laparoscopy", img: "explore/laparoscopy", alt: "Drawing of a thin camera going through the belly, which is filled with gas, to look at the uterus.", med: "Keyhole surgery in the belly", how: "The belly is filled with gas, and a camera goes in through a small cut near the belly button.", feel: "You are asleep. If it is only to look, it takes 30 to 60 minutes and recovery is usually up to 10 days. Your shoulder can hurt after.", xray: "No", asleep: "Yes", good: "Seeing and removing endo, adhesions, some cysts, and checking the appendix.", miss: "Deep endo can be hidden under the surface or under adhesions." },
+        { name: "Hysteroscopy", img: "explore/hysteroscopy", alt: "Drawing of a thin camera going through the vagina and cervix into the uterus.", med: "Inside the uterus", how: "A thin camera goes through the vagina and cervix into the uterus.", feel: "It takes 10 to 15 minutes. It can hurt, so ask about pain relief before. You can ask to stop.", xray: "No", asleep: "Sometimes", good: "Heavy bleeding, polyps, fibroids inside the uterus.", miss: "Endo, because endo is outside the uterus." },
+        { name: "Colonoscopy", img: "explore/colonoscopy", alt: "Drawing of a person lying on their side while a doctor guides a thin camera into the bowel.", med: "Inside the bowel, from below", how: "A thin camera goes in through the bottom.", feel: "You take medicine first to empty your bowel. It takes 30 to 45 minutes. You can ask for medicine to relax.", xray: "No", asleep: "Sometimes", good: "Bleeding, Crohn's disease, polyps.", miss: "Most bowel endo, because it usually grows on the outside." },
+        { name: "Gastroscopy", med: "Upper endoscopy: food pipe and stomach", how: "A thin camera goes in through the mouth.", feel: "You can have a numbing spray or medicine to relax.", xray: "No", asleep: "Sometimes", good: "Stomach pain, trouble swallowing, throwing up blood.", miss: "Endo, and everything below the top of the gut." },
+        { name: "Cystoscopy", med: "Inside the bladder", how: "A thin camera goes in through the opening you pee from.", feel: "Ask about numbing gel or being asleep.", xray: "No", asleep: "Sometimes", good: "Bladder endo that has reached the inside.", miss: "Endo on the outside of the bladder." },
+        { name: "Colposcopy", med: "A closer look at the cervix", how: "A speculum gently opens the vagina, like in a Pap test. The doctor then looks at the cervix through a magnifier that stays outside the body. It takes 15 to 20 minutes.", feel: "Like a Pap test, and a bit longer.", xray: "No", asleep: "No", good: "Checking the cervix after an abnormal screening test.", miss: "Endo. It is not a test for period pain." }
+      ]},
+      { heading: "Other tests", intro: "", items: [
+        { name: "Blood tests", how: "A small sample from your arm.", feel: "A quick pinch.", xray: "No", asleep: "No", good: "Anemia, bleeding disorders, hormones, thyroid.", miss: "Endo. No blood test can find it." },
+        { name: "Urine test", how: "You pee in a cup.", feel: "Nothing hurts.", xray: "No", asleep: "No", good: "Infection, pregnancy.", miss: "Endo." },
+        { name: "Pelvic exam", how: "A doctor looks at and may feel inside the vagina.", feel: "You can say no, ask for a woman doctor, or bring someone. Many teens do not need one.", xray: "No", asleep: "No", good: "Sometimes finds tender spots or lumps.", miss: "A normal exam does not rule out endo." },
+        { name: "Biopsy", how: "A tiny piece of tissue is looked at under a microscope.", feel: "Usually done during another procedure.", xray: "No", asleep: "Depends", good: "Saying for sure what a spot is.", miss: "Places that were not sampled." }
+      ]}
+    ],
+    credit: "Laparoscopy drawing: Blausen.com staff (2014), CC BY 3.0. Hysteroscopy drawing: Blausen Medical, CC BY-SA 4.0. Colonoscopy drawing: Cancer Research UK, CC BY-SA 4.0. MRI photo: National Institute of Mental Health, public domain.",
+    creditLinks: [
+      { label: "Laparoscopy", url: "https://commons.wikimedia.org/wiki/File:Blausen_0602_Laparoscopy_02.png" },
+      { label: "Hysteroscopy", url: "https://commons.wikimedia.org/wiki/File:Hysteroscopy.png" },
+      { label: "Colonoscopy", url: "https://commons.wikimedia.org/wiki/File:Diagram_showing_a_colonoscopy_CRUK_060.svg" },
+      { label: "MRI", url: "https://commons.wikimedia.org/wiki/File:MRI_machine_with_patient_(23423505123).jpg" }
+    ],
+    ask: { heading: "Questions you can ask", items: ["What are you looking for?", "What can this test miss?", "Who reads it, and do they know endo well?", "Will it hurt, and what can help?", "What happens if it is normal and I still have pain?"] }
+  },
+
+  // Gut, bowel and diaphragm, ages 14 to 18. DRAFT: not medically reviewed.
+  gut: {
+    link: "Gut, bowel and diaphragm",
+    heading: "Gut, bowel and diaphragm",
+    intro: ["Endo can affect your gut and your breathing muscle, not only your period."],
+    gi: {
+      heading: "Gut symptoms",
+      items: ["Belly pain", "Bloating and gas", "Constipation", "Diarrhea, or needing to rush to the bathroom", "Pain when you poop", "Feeling like you are not finished", "Feeling sick or throwing up", "Blood in your poop around your period"],
+      lines: ["These can get worse around your period.", "You can have them even when there is no endo on your bowel. In one study, only feeling sick and throwing up were tied to endo on or near the bowel.", "Blood in your poop always needs a doctor."]
+    },
+    ibs: {
+      heading: "Endo or IBS?",
+      lines: ["IBS is irritable bowel syndrome. It has many of the same symptoms.", "People with endo are about 3 times more likely to have IBS, and you can have both.", "Clues that point to endo: it follows your period, your periods hurt a lot, or IBS treatment does not help."]
+    },
+    bowel: {
+      heading: "Endo on the bowel",
+      lines: ["It is most often on the rectum and the sigmoid colon, which are the last parts of the bowel.", "It can also be on the small bowel, the appendix or the cecum.", "It usually starts on the outside of the bowel, so a colonoscopy can look normal.", "Many people with bowel endo do not notice anything."]
+    },
+    appendix: {
+      heading: "The appendix",
+      lines: ["Endo can grow on the appendix and feel like appendicitis.", "Endo was found on the appendix in about 3 in 100 women treated for appendicitis."]
+    },
+    adhesions: {
+      heading: "Bowel adhesions",
+      lines: ["Adhesions are bands that can join loops of bowel to each other or to the uterus and ovaries.", "They can cause pain that lasts.", "Sometimes they block the bowel. That is rare."],
+      urgent: "Get help right away if you have very bad belly pain, keep throwing up, and cannot poop or pass gas."
+    },
+    diaphragm: {
+      heading: "Endo on the diaphragm",
+      lines: ["The diaphragm is the muscle under your lungs that helps you breathe.", "Endo there is rare. It is mostly on the right side, and most people who have it also have endo in the pelvis.", "Its nerve, the phrenic nerve, connects to the shoulder, so pain can show up there."],
+      ask: "In one study of 23 people with it, around their period they had:",
+      list: [{ place: "Upper belly pain", n: "61 in 100" }, { place: "Chest pain", n: "44 in 100" }, { place: "Shoulder pain", n: "35 in 100" }],
+      more: ["An MRI found it before surgery in only 2 of the 23, so a normal scan does not rule it out.", "Surgeons can look at the diaphragm during a laparoscopy, so you can ask if they will.", "Endo can also affect the lungs or the space around them. Sometimes a lung collapses around a period."],
+      urgent: "Sudden chest pain or trouble breathing is an emergency. Call 911 in the US."
+    },
+    todo: {
+      heading: "What you can do",
+      items: ["Write down gut, chest and shoulder symptoms next to the dates of your period.", "Say: \"It follows my cycle.\"", "Tell both doctors if you see one for your gut and one for your periods, so they can talk to each other.", "Ask if your bowel, appendix and diaphragm will be checked if you have a laparoscopy."]
+    }
+  },
+
+  // Look inside: the image explorer, both age groups. DRAFT: not medically
+  // reviewed. Every picture comes from a peer-reviewed medical paper or a medical
+  // publisher, all openly licensed (see src). Pictures are in site/img/, cut by
+  // tools/make_explore.py. type "cam" (inside the body) shows only for 14 to 18.
+  explore: {
+    link: "Look inside",
+    heading: "Look inside",
+    intro: ["The same problem can look very different in different pictures.", "Pick something, then look at each kind of picture. Try to spot it before you tap."],
+    younger: "Scans are hard to read. Doctors train for years to do it.",
+    byFind: "By what it is", byType: "By kind of picture",
+    ask: "Can you spot it?", show: "Show me", hide: "Hide",
+    camNote: "This is a photo from inside the body. You do not have to look.", camShow: "Tap to see it",
+    camLocked: "There are also photos from inside the body. Those are for ages 14 to 18.",
+    credit: "Every picture here comes from a peer-reviewed medical paper or a medical publisher and is openly licensed. Some are cropped. Nobody can be recognized in them.",
+    types: [
+      { id: "draw", label: "Drawing", what: "Made by a medical illustrator." },
+      { id: "us", label: "Ultrasound", what: "Sound waves. Fluid looks black, and solid parts look gray or white." },
+      { id: "mri", label: "MRI", what: "A magnet. The same thing can be black or bright white, depending on the setting." },
+      { id: "ct", label: "CT", what: "X-rays from many angles. Bone looks white and air looks black." },
+      { id: "xray", label: "X-ray", what: "One flat picture. Bone looks white and air looks black." },
+      { id: "micro", label: "Microscope", what: "A tiny slice of tissue, colored pink and purple so cells show up." },
+      { id: "cam", label: "Camera inside", what: "A real photo from a thin camera." }
+    ],
+    src: {
+      lampl: { c: "Lampl BS et al. 2025, Abdominal Radiology, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12454459/" },
+      ped: { c: "Pedrassani M et al. 2023, Diagnostics, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10252330/" },
+      khash: { c: "Khashchenko EP et al. 2023, J Clin Med, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9962715/" },
+      takada: { c: "Takada L et al. 2024, Surgical Case Reports, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187045/" },
+      doro: { c: "Doroftei B et al. 2021, Diagnostics, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8002182/" },
+      keith: { c: "Keith JJ et al. 2020, J Med Case Reports, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251904/" },
+      rana: { c: "Rana R et al. 2016, SpringerPlus, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4870527/" },
+      char: { c: "Charatsi D et al. 2018, Advances in Medicine, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6180923/" },
+      dev: { c: "Dev H et al. 2026, Br J Radiology, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070643/" },
+      chen: { c: "Chen J et al. 2025, Frontiers in Medicine, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12074918/" },
+      naem: { c: "Naem A et al. 2023, J Clin Med, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10607902/" },
+      rang: { c: "Rangunwala J et al. 2020, Cureus, CC BY 3.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7051114/" },
+      hirata: { c: "Hirata T et al. 2020, Reprod Med Biol, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7542014/" },
+      agos: { c: "Agostinho L et al. 2017, Insights into Imaging, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5707223/" },
+      wilde: { c: "Wilde S, Scott-Barrett S 2009, Indian J Radiol Imaging, CC BY 2.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2766886/" },
+      pmos: { c: "Di Michele S et al. 2025, Biomedicines, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11853298/" },
+      morita: { c: "Morita N et al. 2019, Medicine, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6919386/" },
+      smets: { c: "Smets AM et al. 2025, Pediatric Radiology, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11982095/" },
+      frei: { c: "Freitas I et al. 2025, Eur J Radiology Open, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11978341/" },
+      tani: { c: "Tanitame K et al. 2021, Japanese J Radiology, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8338850/" },
+      jay: { c: "Jayaprakasan K, Ojha K 2022, J Clin Med, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8911320/" },
+      dixit: { c: "Dixit R et al. 2025, Insights into Imaging, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11832971/" },
+      leib: { c: "Leibetseder A et al. 2022, Multimed Tools Appl, CC BY 4.0", u: "https://link.springer.com/article/10.1007/s11042-021-11730-1" },
+      mac: { c: "Macpherson B et al. 2026, Hum Reprod Update, made in BioRender, CC BY 4.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13731758/" },
+      alimi: { c: "Alimi Y et al. 2018, Cureus, CC BY 3.0", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6257623/" },
+      dbcls: { c: "DBCLS Togo Picture Gallery, CC BY 4.0", u: "https://commons.wikimedia.org/wiki/File:202503_Adenomyosis.svg" }
+    },
+    finds: [
+      { id: "typical", name: "Typical", line: "What healthy parts look like, from a 13-year-old.", pics: [
+        { img: "explore/typical-uterus", type: "us", src: "smets", tell: "A typical uterus, shaped like a pear on its side. The black arrowheads mark the wide top and the white ones mark the cervix. The black area above it is the bladder." },
+        { img: "explore/typical-ovary", type: "us", src: "smets", tell: "A typical ovary. The small black circles are follicles, and having several is normal." } ] },
+      { id: "endometrioma", name: "Endometrioma", line: "A cyst on the ovary with old blood inside. All four scans are the same 18-year-old.", pics: [
+        { img: "explore/omma-us-belly", type: "us", src: "lampl", title: "Ultrasound over the belly", tell: "This one could not see the ovary at all. That is why a normal scan does not always mean nothing is there." },
+        { img: "explore/omma-us", type: "us", src: "lampl", title: "Ultrasound from inside", tell: "Now the cyst shows as a round, even gray circle. Doctors call the gray look ground glass." },
+        { img: "explore/omma-mri-t2", type: "mri", src: "lampl", title: "MRI, setting 1", tell: "The white arrow points to the cyst, which looks gray here." },
+        { img: "explore/omma-mri-t1", type: "mri", src: "lampl", title: "MRI, setting 2", tell: "Same cyst, different setting. Old blood shines bright white." },
+        { img: "endo/surg-ovary-4", type: "cam", src: "leib", tell: "A different person. An ovary seen during surgery, with a dark spot of endo." } ] },
+      { id: "girl", name: "Before a first period", line: "Very rare. A 6-year-old girl had an endometrioma before any period.", pics: [
+        { img: "explore/girl-us", type: "us", src: "takada", tell: "Several black, fluid-filled spaces next to each other. The dotted lines measure them." },
+        { img: "explore/girl-mri", type: "mri", src: "takada", tell: "The same spaces look bright white inside the red circle." },
+        { img: "explore/girl-ct", type: "ct", src: "takada", tell: "The same cyst, inside the red circle. CT showed hard white bits in it too." },
+        { img: "explore/girl-micro", type: "micro", src: "takada", tell: "A slice of the cyst wall. The white holes are the spaces inside the cyst." } ] },
+      { id: "surface", name: "Surface endo", line: "Tiny spots on the lining of the belly. Easy to miss.", pics: [
+        { img: "explore/surface-us-1", type: "us", src: "ped", title: "Spot 1, ultrasound", tell: "The arrow points to a tiny bump. The black area is fluid." },
+        { img: "explore/surface-cam-1", type: "cam", src: "ped", title: "Spot 1, camera", tell: "The same bump in the red circle. It is clear, so it is very hard to see." },
+        { img: "explore/surface-us-2", type: "us", src: "ped", title: "Spot 2, ultrasound", tell: "The yellow circle shows a group of spots." },
+        { img: "explore/surface-cam-2", type: "cam", src: "ped", title: "Spot 2, camera", tell: "The same group in the red circle, with small red and brown spots." },
+        { img: "explore/surface-mri", type: "mri", src: "khash", tell: "From a study of teens. The arrow points to one dark spot about 3 millimeters wide." } ] },
+      { id: "deep", name: "Deep endo", line: "Endo that grows into the tissue. Both MRI pictures are the same 15-year-old.", pics: [
+        { img: "explore/deep-mri", type: "mri", src: "lampl", title: "Right side", tell: "The arrow points to a ligament behind the uterus that is thick and uneven from endo." },
+        { img: "explore/deep-mri-typical", type: "mri", src: "lampl", title: "Left side, for comparison", tell: "The arrows point to the same ligament on the other side. It is thin and smooth." },
+        { img: "endo/surg-deep-2", type: "cam", src: "leib", tell: "A different person. Dark spots of deep endo seen during surgery." } ] },
+      { id: "bowel", name: "Bowel endo", line: "Endo on the last part of the bowel. Pictures are from different people.", pics: [
+        { img: "explore/bowel-us", type: "us", src: "doro", tell: "The + marks a dark lump of endo. The arrow points to its thin end, which doctors call a comet tail." },
+        { img: "explore/bowel-mri", type: "mri", src: "keith", tell: "The red arrow points to endo on the bowel behind the uterus." },
+        { img: "explore/bowel-ct", type: "ct", src: "rana", tell: "Endo blocked this bowel, so it filled up and got wide. This is rare and is an emergency." },
+        { img: "explore/bowel-micro", type: "micro", src: "rana", tell: "The round purple island in the middle is endo inside the bowel wall." },
+        { img: "explore/bowel-colonoscopy", type: "cam", src: "keith", tell: "Here the endo had reached the inside, so the lining looks red where the arrows point. Most bowel endo stays on the outside, and a colonoscopy looks normal." },
+        { img: "explore/bowel-cam", type: "cam", src: "char", tell: "Seen during surgery. The yellow circle marks endo between the uterus and the bowel." } ] },
+      { id: "adhesions", name: "Adhesions", line: "Bands that stick parts together.", pics: [
+        { img: "endo/adhesions", type: "draw", src: "mac", tell: "The pale bands between the loops of bowel are adhesions." },
+        { img: "explore/adhesion-cam", type: "cam", src: "char", tell: "Thick bands join the small bowel to the uterus." } ] },
+      { id: "bladder", name: "Bladder endo", line: "Endo in the bladder wall. The MRI, camera and microscope are the same person.", pics: [
+        { img: "explore/bladder-us", type: "us", src: "dev", tell: "A different person. The gray lump sticking into the black bladder is endo." },
+        { img: "explore/bladder-mri", type: "mri", src: "chen", tell: "The bright area is pee in the bladder. The dark lump on its edge is endo." },
+        { img: "explore/bladder-micro", type: "micro", src: "chen", tell: "The big open space with a purple rim is an endo gland inside the bladder wall." },
+        { img: "explore/bladder-cam", type: "cam", src: "chen", tell: "Blue and gray lumps seen from inside the bladder." } ] },
+      { id: "diaphragm", name: "Diaphragm and chest", line: "Endo on the breathing muscle or around the lungs.", pics: [
+        { img: "explore/chest-drawing", type: "draw", src: "hirata", tell: "One idea of how it gets there: fluid in the belly moves up the right side to the diaphragm. The yellow burst marks the spot." },
+        { img: "explore/diaphragm-mri", type: "mri", src: "naem", tell: "A slice through the liver. The small white dot in the red circle is endo on the diaphragm." },
+        { img: "explore/chest-xray", type: "xray", src: "rang", tell: "A 29-year-old with endo in the chest. The whole white side is fluid around the lung. The dark side is a lung full of air." },
+        { img: "explore/diaphragm-cam-1", type: "cam", src: "naem", tell: "Dark, puckered spots of endo on the right side of the diaphragm, above the liver." },
+        { img: "explore/diaphragm-cam-2", type: "cam", src: "naem", tell: "The yellow circle marks a spot on the left side, which is less common." } ] },
+      { id: "adeno", name: "Adenomyosis", line: "Lining that grows into the muscle of the uterus.", pics: [
+        { img: "explore/adeno-drawing", type: "draw", src: "dbcls", tell: "The dark spots are lining inside the muscle wall." },
+        { img: "explore/adeno-us", type: "us", src: "doro", tell: "The uterus is big and the muscle looks streaky, with dark stripes like a fan." },
+        { img: "explore/adeno-mri", type: "mri", src: "agos", tell: "The arrow marks the thick, dark inner layer of the uterus. It has tiny bright dots in it." } ] },
+      { id: "fibroids", name: "Fibroids", line: "Growths of muscle in the uterus. The first two pictures are the same 13-year-old, which is extremely rare. The others are adults.", pics: [
+        { img: "uterus/fibroid-teen-us", type: "us", src: "morita", title: "Age 13, ultrasound", tell: "The two + marks show the edges of one large fibroid, almost 10 centimeters wide." },
+        { img: "uterus/fibroid-teen-mri", type: "mri", src: "morita", title: "Age 13, MRI", tell: "From the side. The big round gray shape is the fibroid." },
+        { img: "explore/fibroid-us", type: "us", src: "wilde", tell: "One large fibroid fills most of the picture. It is 10 centimeters wide." },
+        { img: "explore/fibroid-mri", type: "mri", src: "wilde", tell: "Fibroids look dark here. The arrows and arrowhead point to several." },
+        { img: "explore/fibroid-ct", type: "ct", src: "wilde", tell: "The arrows point to fibroids with hard white edges, 18 months after treatment." } ] },
+      { id: "pmos", name: "PMOS ovary", line: "An adult ovary with many follicles. This is not how PMOS is found in teens.", pics: [
+        { img: "explore/pmos-us", type: "us", src: "pmos", title: "PMOS, adult", tell: "Many small black circles. Each one is a follicle." },
+        { img: "explore/typical-ovary", type: "us", src: "smets", title: "Typical, age 13", tell: "A typical teen ovary has several follicles too. That is one reason ultrasound is not used to find PMOS in teens." } ] },
+      { id: "torsion", name: "Twisted ovary", line: "An emergency. All three pictures are the same 13-year-old.", pics: [
+        { img: "explore/torsion-us", type: "us", src: "frei", title: "Twisted side", tell: "The star marks an ovary that is swollen, with its follicles gone." },
+        { img: "explore/torsion-typical", type: "us", src: "frei", title: "Other side", tell: "Her other ovary is a typical size." },
+        { img: "explore/torsion-ct", type: "ct", src: "frei", tell: "The star marks the swollen ovary, out of its usual place." } ] },
+      { id: "blocked", name: "Blocked period", line: "A closed hymen. Both scans are the same 13-year-old.", pics: [
+        { img: "born/blocked-hymen", type: "draw", src: "tani", tell: "Red is trapped period blood in the vagina." },
+        { img: "explore/blocked-us", type: "us", src: "tani", tell: "The big arrows mark the uterus. The small arrows mark the vagina, which is wide and full of blood." },
+        { img: "explore/blocked-mri", type: "mri", src: "tani", tell: "From the side. The large white and gray shape is the vagina full of blood." } ] },
+      { id: "born", name: "Born with differences", line: "Different shapes of the uterus.", pics: [
+        { img: "born/real-3d", type: "us", src: "jay", title: "3D ultrasound", tell: "Six shapes, with names on each one. The light part is the space inside." },
+        { img: "explore/didelphys-mri", type: "mri", src: "dixit", title: "Two uteruses", tell: "Each side has its own uterus, seen as two gray ovals below the bladder." },
+        { img: "explore/hsg-bicornuate", type: "xray", src: "jay", title: "Dye X-ray, heart-shaped", tell: "White dye fills the inside. The two sides spread wide apart." },
+        { img: "explore/hsg-septate", type: "xray", src: "jay", title: "Dye X-ray, wall inside", tell: "The two sides are close together, like a narrow V." } ] }
+    ]
+  },
+
+  // Early and late periods, both age groups. DRAFT: not medically reviewed.
+  // Facts checked against sources.periods on 30 Nov 2026. No weight or diet advice.
+  periods: {
+    link: "Early and late periods",
+    heading: "Early and late periods",
+    intro: ["Bodies start at different times.", "The middle age for a first period is between 12 and 13. Earlier or later can still be healthy."],
+    timeHeading: "Ages to know",
+    time: [
+      { age: "Before 8", text: "Breasts growing this early needs a check.", flag: true },
+      { age: "Before 9½", text: "A period this early needs a check.", flag: true },
+      { age: "12 to 13", text: "The middle age for a first period." },
+      { age: "13", text: "No breast growth yet needs a check.", flag: true },
+      { age: "15", text: "No period yet needs a check, or 3 years after breasts start to grow, whichever comes first.", flag: true }
+    ],
+    pickHeading: "Which one is you?",
+    pickAsk: "Tap one. Nothing you tap is saved.",
+    picks: [
+      { id: "early", label: "It started early", lines: ["If it came before 9½, ask an adult to take you to a doctor.", "In most girls doctors find no cause."] },
+      { id: "late", label: "It has not started", lines: ["Under 15 is usually fine if your breasts have started to grow.", "See a doctor if you are 13 and your breasts have not started to grow.", "See a doctor if you are 15, or if it has been 3 years since your breasts started to grow.", "See a doctor sooner if your belly hurts every month."] },
+      { id: "stop", label: "It started, then stopped", lines: ["In the first year, gaps are common.", "Tell a doctor if you go more than 3 months without one."] }
+    ],
+    early: {
+      heading: "When it comes early",
+      younger: ["Doctors call it early puberty, or precocious puberty.", "In most girls with it, doctors find no cause.", "It can make you grow fast at first and stop growing sooner.", "There is medicine that can pause it. Not everyone needs it.", "It can feel lonely to be the first one. You did not cause it."],
+      older: ["Doctors call it precocious puberty. It means breasts before 8 or a period before 9½.", "In most girls doctors find no cause. Sometimes it comes from an ovarian cyst, hormones from outside the body, or something in the brain, so doctors check.", "Bones can finish growing sooner, so some girls end up shorter.", "There is medicine that can pause it. Not everyone needs it."],
+      kindsHeading: "Kinds",
+      kinds: ["Central: the brain's signals start early. This is the more common kind.", "Peripheral: hormones come from somewhere else, like an ovary.", "Incomplete: only breasts or only body hair start early."],
+      testsHeading: "What a doctor may do",
+      tests: ["Look at how you are growing", "An X-ray of your hand to see how your bones are growing", "Blood tests", "Sometimes an ultrasound over the belly or an MRI of the head"]
+    },
+    late: {
+      heading: "When it comes late",
+      younger: ["Sometimes being late runs in the family.", "Stress, a lot of sport, or not eating enough can hold periods back.", "Sometimes there is a blockage, so the blood cannot come out. A clue is belly pain every month with no period."],
+      older: ["Running late can be a family pattern.", "Stress, a lot of exercise, or not eating enough is a common reason. In one specialist clinic it was behind about half of late first periods.", "A hormone condition, like PMOS or a thyroid problem.", "A difference you were born with, like no uterus or a blockage. Belly pain every month with no period is a clue.", "Ovaries that stop working early. This is rare, about 1 in 10,000 by age 20.", "Doctors check for pregnancy too."]
+    },
+    stop: {
+      heading: "When it stops",
+      younger: ["Gaps are common in the first year.", "Stress, a lot of sport, or not eating enough can stop periods.", "If there are more than 3 months between periods, tell an adult and see a doctor."],
+      older: ["In the same specialist clinic, stress, a lot of exercise, or not eating enough was behind about 7 in 10 stopped periods.", "It can happen even if you look healthy. You do not have to have an eating disorder.", "If it goes on for long, it can weaken your bones.", "PMOS and pregnancy are other common reasons."]
+    },
+    kind: "If food, exercise or your body take up a lot of your thoughts, tell a doctor, a counselor or an adult you trust.",
+    todo: {
+      heading: "What you can do",
+      items: ["Write down the first day of each period.", "Ask when periods started for your mother or sisters.", "Tell a doctor about big changes in stress, sport or eating.", "Ask: \"Is this still in the usual range for me?\""]
+    }
+  },
+
+  // Fibroids, ages 14 to 18. DRAFT: not medically reviewed.
+  fibroids: {
+    link: "Fibroids",
+    heading: "Fibroids",
+    intro: ["Fibroids are growths of muscle in the uterus. They are not cancer.", "They are very rare in teens, and common in adult women. You may know someone who has them."],
+    drawing: { img: "uterus/fibroid-drawing", alt: "Drawing of a uterus cut open with several round fibroids in different places: in the wall, bulging inside, and on the outer edge.", cap: "Fibroids can grow in different places, and there can be more than one." },
+    kindsHeading: "Where they grow",
+    kinds: [
+      { name: "Bulging inward", med: "Submucosal", img: "uterus/fibroid-in", tell: "The arrow points to a dark, round fibroid pushing into the space inside the uterus." },
+      { name: "Inside the space", med: "Pedunculated, on a stalk", img: "uterus/fibroid-inside", tell: "The arrows point to three fibroids in the space inside the uterus. There are many others around them." },
+      { name: "In the wall, and bulging outward", med: "Intramural and subserosal", img: "uterus/fibroid-wall", tell: "The arrowhead marks one in the wall. The black arrow marks a small one on the outer side. The white arrow marks one bulging inward." }
+    ],
+    kindsNote: "These are MRI pictures of adult women.",
+    commonHeading: "How common",
+    commonAsk: "In a US study of 996 women aged 25 to 45, fibroids were found in:",
+    common: [{ place: "All women", n: "20 in 100" }, { place: "Black women", n: "36 in 100" }, { place: "Chinese women", n: "22 in 100" }, { place: "Hispanic women", n: "13 in 100" }, { place: "White women", n: "11 in 100" }],
+    commonNote: "If fibroids run in your family, tell your doctor.",
+    signs: { heading: "What you might notice", items: ["Heavy or long periods", "Feeling very tired, from losing blood (anemia)", "Pain or pressure in the belly or back", "Needing to pee often", "Constipation"], note: "Most people with fibroids notice nothing. About 3 in 10 have symptoms." },
+    why: { heading: "Why they grow", lines: ["Estrogen and progesterone both make fibroids grow.", "Doctors are still learning why some people get them."] },
+    teen: { heading: "A teen with a fibroid", lines: ["A 13-year-old felt bloated. An ultrasound and an MRI found one large fibroid.", "Doctors took it out with keyhole surgery. Cases like this are extremely rare."],
+      pics: [{ img: "uterus/fibroid-teen-us", label: "Ultrasound", alt: "Ultrasound of a large gray fibroid, about 10 centimeters wide." }, { img: "uterus/fibroid-teen-mri", label: "MRI", alt: "MRI from the side showing a very large round fibroid that fills the lower belly." }] },
+    treat: { heading: "What doctors can do", lines: ["Many fibroids only need to be watched.", "There are medicines for heavy bleeding and pain, and some that shrink fibroids.", "There are also procedures and surgery. The choice depends on size, place, symptoms and what the person wants."] },
+    todo: { heading: "What you can do", items: ["Tell a doctor if you need a new pad or tampon more often than every 2 hours, pass clots bigger than a quarter, or bleed for more than 7 days.", "If you soak one every hour for 2 hours or more, or feel dizzy or faint, get help right away.", "Ask if you should be checked for anemia.", "Ask: \"Could it be fibroids, adenomyosis, or both?\""] },
+    credit: "Drawing: Blausen Medical, CC BY-SA 4.0, cropped. MRI of the kinds: Donnez J and Dolmans MM (2016), Human Reproduction Update, CC BY 4.0, cropped. Teen scans: Morita N et al. (2019), Medicine, CC BY 4.0, cropped.",
+    creditLinks: [
+      { label: "Blausen", url: "https://commons.wikimedia.org/wiki/File:Uterine_Fibroids.png" },
+      { label: "Donnez 2016", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5853598/" },
+      { label: "Morita 2019", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6919386/" }
+    ]
+  },
+
+  // Adenomyosis, ages 14 to 18. DRAFT: not medically reviewed.
+  adeno: {
+    link: "Adenomyosis",
+    heading: "Adenomyosis",
+    intro: ["Adenomyosis is when the lining of the uterus grows into the muscle wall.", "Doctors used to think only older women had it. Scans now show it in some teens too."],
+    drawing: { img: "explore/adeno-drawing", alt: "Drawing of a uterus cut open with dark spots of lining inside the muscle wall.", cap: "The dark spots are lining inside the muscle." },
+    kindsHeading: "Kinds seen in teens",
+    kinds: [
+      { name: "Diffuse", img: "uterus/adeno-diffuse", tell: "Spread out along the inner wall." },
+      { name: "Focal", img: "uterus/adeno-focal", tell: "In one spot." },
+      { name: "Cystic", img: "uterus/adeno-cystic", tell: "A small cyst in the wall. It can hurt a lot even when it is small." }
+    ],
+    signs: { heading: "What you might notice", items: ["Very painful periods", "Heavy periods", "Pain in the pelvis at other times"], note: "About a third of people with it notice nothing." },
+    teens: { heading: "In teens", lines: ["In a study of 267 teens with severe period pain, 47 had signs of it. That is about 18 in 100.", "Those were teens who already had bad pain, so it is less common in teens overall.", "About half of people with adenomyosis also have endo."] },
+    diff: { heading: "Adenomyosis or a fibroid?", lines: ["A fibroid is a lump with a clear edge.", "Adenomyosis is mixed into the wall, so its edges are hard to see."],
+      pics: [{ img: "explore/adeno-mri", label: "Adenomyosis: no clear edge", alt: "MRI from the side of a uterus with a thick, dark wall with blurry edges." }, { img: "uterus/fibroid-in", label: "Fibroid: clear edge", alt: "MRI from the side of a uterus with one dark, round fibroid with a clear edge." }] },
+    tests: { heading: "How doctors look for it", lines: ["Ultrasound comes first.", "MRI helps when the ultrasound is not clear, or when endo or a difference you were born with might be there too."] },
+    treat: { heading: "What doctors can do", lines: ["There are pain medicines and hormone treatments. What helps is different for each person.", "Doctors try to avoid surgery on the uterus in teens."] },
+    todo: { heading: "What you can do", items: ["Tell a doctor about both the pain and the bleeding.", "Ask: \"Could this be adenomyosis as well as endo?\"", "Ask to be checked for anemia if your periods are heavy."] },
+    credit: "Drawing: DBCLS Togo Picture Gallery, CC BY 4.0. Kinds: Yang S et al. (2026), Int J Med Sci, made in BioRender, CC BY 4.0, cropped. MRI: Agostinho L et al. (2017), Insights into Imaging, CC BY 4.0, and Donnez J and Dolmans MM (2016), Human Reproduction Update, CC BY 4.0.",
+    creditLinks: [
+      { label: "DBCLS", url: "https://commons.wikimedia.org/wiki/File:202503_Adenomyosis.svg" },
+      { label: "Yang 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685038/" },
+      { label: "Agostinho 2017", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5707223/" },
+      { label: "Donnez 2016", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5853598/" }
+    ]
+  },
+
+  // Period pain, both age groups. DRAFT: not medically reviewed. Facts were
+  // checked against sources.painPage on 30 Nov 2026. No doses on purpose.
+  // "flag" on a pick: "cause" = can mean another cause, "life" = it gets in the way.
+  painPage: {
+    link: "Period pain",
+    heading: "Period pain",
+    intro: ["Some cramping is common.", "Pain that keeps you from school, sleep or things you enjoy should be checked."],
+    commonHeading: "How common",
+    common: [{ place: "Teens with some period pain", n: "70 to 93 in 100" }, { place: "Teens who miss school because of it", n: "20 to 40 in 100" }],
+    commonNote: "A lot of people have it, and doctors are told not to brush it off as normal.",
+    kindsHeading: "Two kinds",
+    kinds: [
+      { name: "Pain from the period itself", med: "Primary dysmenorrhea", lines: ["There is no other cause.", "It often starts 6 to 12 months after your first period.", "It comes just before or with the bleeding, and is worst in the first day or two."] },
+      { name: "Pain with another cause", med: "Secondary dysmenorrhea", lines: ["Something else is behind it, like endo or a blockage.", "It often shows up a year or more after your first period, and gets worse.", "It can come in the middle of your cycle, or on any day.", "Bleeding may be heavy, or come at odd times."] }
+    ],
+    kindsNote: "Some causes hurt from the very first period. If it is bad, you do not have to wait.",
+    say: {
+      heading: "Put your pain into words",
+      ask: "Tap all that fit. It writes a few lines you can show a doctor. Nothing you tap is saved.",
+      groups: [
+        { id: "feels", label: "It feels", start: "My pain feels", opts: [{ t: "cramping" }, { t: "sharp" }, { t: "burning" }, { t: "pulling" }, { t: "aching" }, { t: "like pressure" }] },
+        { id: "when", label: "It comes", start: "It comes", opts: [{ t: "just before my period" }, { t: "in the first 2 days" }, { t: "all through my period" }, { t: "in the middle of my cycle", flag: "cause" }, { t: "on other days too", flag: "cause" }] },
+        { id: "does", label: "It makes me", start: "It makes me", opts: [{ t: "miss school", flag: "life" }, { t: "stop sports or plans", flag: "life" }, { t: "wake up at night", flag: "life" }, { t: "feel sick or throw up", flag: "life" }] },
+        { id: "meds", label: "Pain medicine", start: "Pain medicine", one: true, opts: [{ t: "helps a lot" }, { t: "helps a little", flag: "cause" }, { t: "does not help", flag: "cause" }, { t: "is something I have not tried" }] },
+        { id: "time", label: "Over time", start: "Over time it is", one: true, opts: [{ t: "about the same" }, { t: "getting worse", flag: "cause" }, { t: "getting better" }] }
+      ],
+      and: "and",
+      empty: "Your lines will show up here.",
+      life: "This gets in the way of your life, so it is worth a doctor's visit.",
+      cause: "Pain like this can have another cause. Ask a doctor to look for one."
+    },
+    why: {
+      heading: "Why it hurts",
+      younger: ["Your body makes chemicals called prostaglandins. They tell the uterus to squeeze.", "Squeezing pushes the lining out. Strong squeezing hurts.", "The same chemicals can give you a headache or upset your stomach."],
+      older: ["The lining makes chemicals called prostaglandins. They make the uterus squeeze.", "They also narrow the blood vessels, so for a moment the muscle gets less blood.", "They can also cause headaches, nausea, bloating, throwing up and diarrhea."]
+    },
+    nerves: {
+      heading: "Why other places hurt too",
+      img: "pain/nerves",
+      alt: "Drawing of a colon, a bladder and a uterus with ovaries. Colored lines, which are nerves, run from each one and meet at the same small hubs.",
+      cap: "The colored lines are nerves. They meet at the same hubs.",
+      younger: ["Your uterus, bladder and bowel (colon) share nerve routes.", "So pain from one can feel like it comes from another.", "Your pain is real, even when it moves around."],
+      older: ["Your uterus, bladder and bowel (colon) share nerve routes.", "So pain from one can feel like it comes from another. This may be one reason many people with endo also have bladder or gut trouble.", "After a long time, nerves can get extra sensitive. Pain can then stay even after endo has been removed."]
+    },
+    helps: {
+      heading: "What can help",
+      younger: ["Heat on your belly or back.", "Moving your body, if you can.", "Pain medicine. Ask an adult first, and never take it on your own.", "Telling someone, so you can rest when you need to."],
+      older: ["Heat. In two trials it worked about as well as ibuprofen.", "Regular movement, if you can do it.", "Pain medicines like ibuprofen. Studies have not found one of this kind that works better than another. They work best when started 1 to 2 days before a period you can predict. Follow the label and take them with food. Check with a doctor first if your periods are very heavy, or if you have asthma, kidney or stomach problems, or a bleeding problem.", "Hormone medicines. The Birth control page explains them.", "TENS (small pulses through pads on your skin) and acupuncture need more research."]
+    },
+    better: {
+      heading: "If it does not get better",
+      younger: ["Go back to the doctor.", "If treatment has not helped in 3 to 6 months, they should look for another cause.", "You can say: \"It still hurts. What else could it be?\""],
+      older: ["If treatment has not helped in 3 to 6 months, doctors should look for another cause.", "In teens, the one they find most is endo.", "You usually do not need an exam inside your body to start treatment for cramps.", "You can say: \"I have tried this for 3 months and it still hurts. What else could it be?\""]
+    },
+    causes: {
+      heading: "Where else it can come from",
+      list: [
+        { side: "endo:", line: "The cause found most in teens" },
+        { side: "adeno:", line: "When periods are heavy as well as painful" },
+        { side: "born:", line: "A blockage, or a uterus that formed differently" },
+        { side: "gut:", line: "When it hurts to poop, or your shoulder hurts" },
+        { side: "explore:", line: "Cysts and a twisted ovary are in here" },
+        { side: "fibroids:", line: "Very rare in teens" }
+      ]
+    },
+    urgent: "Get help right away for sudden, very bad pain, pain with a fever, or if you faint. Also get help right away for sudden pain low on one side of your belly, especially if you feel sick or throw up. Go even if the pain comes and goes. It can be a twisted ovary.",
+    todo: {
+      heading: "What you can do",
+      items: ["Keep a calendar: the day, how bad it is from 0 to 10, and what it stopped you doing.", "Write down what you took and if it helped.", "Tell them where it hurts, not only that it hurts.", "Ask: \"When should I come back if this does not work?\""]
+    },
+    credit: "Drawing: Maddern J et al. (2020), Frontiers in Cellular Neuroscience, CC BY 4.0. Cropped, with the spine and nerve names left out.",
+    creditLinks: [{ label: "Maddern 2020", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7573391/" }]
+  },
+
+  // Hormones, ages 14 to 18. DRAFT: not medically reviewed. Facts were checked
+  // against sources.hormones on 30 Nov 2026.
+  hormones: {
+    link: "Hormones",
+    heading: "Hormones",
+    intro: ["Hormones are messages that travel in your blood.", "\"It's hormonal\" can mean many things, because different problems come from different hormones."],
+    mainHeading: "Who does what",
+    main: [
+      { name: "Estrogen", line: "Builds up the lining of the uterus and helps keep bones strong." },
+      { name: "Progesterone", line: "Rises after an egg is released and gets the lining ready. When it falls, a period starts." },
+      { name: "LH and FSH", line: "Signals from the brain to the ovaries. They help an egg grow and be released." },
+      { name: "Androgens", line: "Hormones like testosterone. Everyone has some." },
+      { name: "Insulin", line: "Controls the sugar in your blood. Extra insulin can make the ovaries make more androgens." },
+      { name: "Thyroid hormone", line: "Sets how fast your body works." },
+      { name: "Prolactin", line: "Helps the body make milk. Too much can stop periods." }
+    ],
+    month: {
+      heading: "One cycle, step by step",
+      steps: ["Your period comes. Estrogen and progesterone are low.", "Estrogen rises. An egg grows and the lining gets thicker.", "LH jumps, and the ovary lets the egg go.", "Progesterone rises and gets the lining ready.", "If there is no pregnancy, both fall, and the next period comes."],
+      img: "hormones/cycle",
+      alt: "Line chart of one 28-day cycle. Estrogen rises to a peak near day 14, dips, and rises again. LH and FSH peak near day 15. Progesterone is low, then rises after day 14 and falls at the end.",
+      cap: "A textbook 28-day cycle.",
+      keys: ["Follicular: the days before an egg is released", "Ovulation: the egg is released", "Luteal: the days after"]
+    },
+    vary: {
+      heading: "Healthy cycles can look different",
+      lines: ["Solid lines are estrogen. Dashed lines are progesterone."],
+      pics: [
+        { img: "hormones/lengths", ratio: "540/850", alt: "Three line charts: a shorter cycle of about 3 weeks, a 28-day cycle, and a longer cycle of about 5 weeks. In each one, estrogen peaks first and progesterone rises later.", cap: "Three healthy lengths, from about 3 to 5 weeks." },
+        { img: "hormones/levels", ratio: "534/382", alt: "Line chart of three cycles with the same shape but lower, middle and higher levels of estrogen and progesterone.", cap: "Three healthy cycles with lower, middle and higher levels." }
+      ],
+      note: "These are adult cycles. In the first years after a first period, cycles can be even less regular."
+    },
+    dom: {
+      heading: "What people mean by \"estrogen dominance\"",
+      lines: ["You may see these words online. They mean there is too much estrogen, or not enough progesterone to balance it.", "Some doctors use the words too. Others say \"unopposed estrogen.\"", "The words do not say why it is happening, so the next question is what is causing it.", "One blood test may not show it if you have periods, because estrogen goes up and down all month.", "Endo, adenomyosis and fibroids react to estrogen. In endo, the spots themselves can keep estrogen active, and they may not listen well to progesterone. Doctors call that progesterone resistance.", "Many other hormone problems have nothing to do with too much estrogen. In some, estrogen is too low.", "Ask a doctor before you buy a hormone test, cream or supplement."]
+    },
+    pickHeading: "Which hormone is it?",
+    pickAsk: "Tap one to compare.",
+    labels: { what: "Hormones", est: "Estrogen's part", notice: "What you might notice", check: "How doctors check" },
+    picks: [
+      { id: "endo", label: "Endo", side: "endo:", what: "Estrogen and progesterone.", est: "Endo needs estrogen to grow. The spots may not listen well to progesterone.", notice: "Pain with your period or at other times, and gut or bladder pain.", check: "Your story, a scan, and sometimes keyhole surgery. A hormone blood test cannot show it." },
+      { id: "adeno", label: "Adenomyosis", side: "adeno:", what: "Estrogen and progesterone.", est: "The tissue has a lot of estrogen activity and listens less to progesterone.", notice: "Heavy, painful periods.", check: "Ultrasound first, and MRI if it is not clear." },
+      { id: "fibroids", label: "Fibroids", side: "fibroids:", what: "Estrogen and progesterone.", est: "Both make fibroids grow. They are very rare in teens.", notice: "Heavy or long periods, or pressure in the belly.", check: "Ultrasound first." },
+      { id: "pmos", label: "PMOS (PCOS)", side: "pmos:", what: "Androgens, insulin and LH.", est: "Too much estrogen is not the main problem. When no egg is released, progesterone stays low.", notice: "Periods that are far apart, acne, or extra hair.", check: "Your periods, signs of androgens, and a blood test. In teens, ultrasound is not used to find it." },
+      { id: "energy", label: "Not enough energy", side: "periods:", what: "The brain sends weaker LH and FSH signals.", est: "Estrogen is low, which can weaken bones.", notice: "Periods stop or do not start. Stress, a lot of sport or not eating enough can be behind it. You can look healthy.", check: "Your story and blood tests." },
+      { id: "thyroid", label: "Thyroid", what: "Thyroid hormone.", est: "The problem starts in the thyroid, a gland in your neck.", notice: "Changes in your period. In one study of adult women, 33 in 100 with a clearly underactive thyroid had heavy periods, compared with 6 in 100 without thyroid disease.", check: "A blood test." },
+      { id: "prolactin", label: "High prolactin", what: "Prolactin.", est: "The problem starts in the pituitary, a small gland in the brain.", notice: "Irregular or missing periods, headaches, or milk from your nipples.", check: "A blood test, and sometimes a scan of the head." },
+      { id: "poi", label: "Ovaries that stop early", what: "Estrogen and FSH.", est: "Estrogen is low, and FSH from the brain is high.", notice: "Periods change or stop for 4 months or more. It is rare in teens.", check: "An FSH blood test. Doctors sometimes repeat it a month later to be sure." },
+      { id: "pmdd", label: "PMDD", what: "The rise and fall of hormones before a period.", est: "It is found by tracking mood, not by an estrogen test.", notice: "Feeling very low, anxious or angry before a period, and better within the first week after it starts. It affects about 2 to 3 in 100 people. If you feel hopeless, call or text 988 in the US.", check: "Writing down your mood every day for two cycles." }
+    ],
+    readMore: "Read more",
+    todo: {
+      heading: "What you can do",
+      items: ["Write down your symptoms next to the dates of your period.", "Ask: \"Which hormone do you think it is, and how can we check?\"", "Ask: \"Does it matter which day of my cycle the blood test is on?\"", "Tell them about every medicine, cream and supplement you use."]
+    },
+    credit: "Charts: D'Souza AC et al. (2023), Journal of Applied Physiology, CC BY 4.0. Cropped, with our own labels.",
+    creditLinks: [{ label: "D'Souza 2023", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10979803/" }]
+  },
+
+  // Birth control, ages 14 to 18. DRAFT: not medically reviewed. Facts were
+  // checked against sources.bc on 30 Nov 2026. No doses and no "take this one."
+  // "cdc" holds the CDC 2024 category for each kind, in the order of "kindNames":
+  // 1 no limits, 2 usually OK, 3 usually not, 4 do not use, 0 not rated.
+  // To hide this page (some schools limit contraception content), set "off" to true.
+  bc: {
+    off: false,
+    link: "Birth control",
+    heading: "Birth control",
+    intro: ["Birth control can prevent pregnancy. Doctors also use it for pain, heavy bleeding, acne and more, so people who are not having sex use it too.", "The kinds are very different. One kind can help a problem that another kind makes worse.", "No kind works for everyone. This page helps you ask, and a doctor helps you choose."],
+    famHeading: "Three groups",
+    fam: [
+      { name: "Estrogen and progestin", line: "The combined pill, the patch and the ring." },
+      { name: "Progestin only", line: "The progestin-only pill, the implant, the shot and the hormonal IUD. Progestin acts like progesterone." },
+      { name: "No hormones", line: "The copper IUD and condoms." }
+    ],
+    pickHeading: "What is going on for you?",
+    pickAsk: "Tap one. Nothing you tap is saved.",
+    groups: [{ id: "help", label: "I want help with" }, { id: "safe", label: "I have, or might have" }],
+    labels: { can: "What can help", limit: "Good to know", careful: "Be careful with", ask: "Ask" },
+    cdcLabel: "CDC safety rating",
+    kindNames: ["Copper IUD", "Hormonal IUD", "Implant", "Shot", "Progestin-only pill", "Combined pill, patch or ring"],
+    rates: ["Not rated", "No limits", "Usually OK", "Usually not", "Do not use"],
+    cdcNote: "The rating is about how safe each kind is with this. It does not say how well it treats it.",
+    cdcNone: "The CDC list has no rating for this one.",
+    picks: [
+      { id: "cramps", group: "help", label: "Painful periods", can: "All the kinds with hormones can ease cramps.", careful: "The copper IUD can make cramps and bleeding worse.", limit: "Pain medicine is usually tried first.", ask: "\"If this does not help in 3 to 6 months, could it be endo?\"", cdc: [2,1,1,1,1,1] },
+      { id: "endo", group: "help", label: "Endo", can: "Combined kinds, progestin pills and the hormonal IUD are the first hormone treatments doctors use for teens.", limit: "They do not help everyone. Depending on the study, 11 to 33 in 100 people got no relief, and progesterone resistance is one reason. They calm endo and do not remove it, so pain can come back after stopping.", careful: "The copper IUD can make cramps and bleeding worse.", ask: "\"If this one does not help, what would we try next, and when?\"", cdc: [2,1,1,1,1,1] },
+      { id: "heavy", group: "help", label: "Heavy bleeding", can: "Combined kinds, the hormonal IUD and the shot can make bleeding lighter.", limit: "Bleeding at odd times is common at first with the kinds that have only progestin.", careful: "The copper IUD can make bleeding heavier.", ask: "\"Should I be checked for low iron or a bleeding problem first?\"", cdc: [2,[1,2],2,2,2,1] },
+      { id: "pmos", group: "help", label: "PMOS, acne or extra hair", can: "Combined kinds lower androgens. They are a first choice for acne and extra hair, and make bleeding regular.", careful: "Progestin-only kinds can cause acne in some people.", ask: "\"If I should not take estrogen, how do we protect the lining of my uterus?\"" },
+      { id: "adeno", group: "help", label: "Adenomyosis", can: "Combined kinds and progestins are commonly used.", limit: "Most of what doctors know about this comes from adults.", ask: "\"How will we know if it is working?\"" },
+      { id: "fibroids", group: "help", label: "Fibroids", can: "Combined pills, progestin pills and the hormonal IUD can make bleeding lighter.", limit: "Combined pills do not shrink fibroids much. Fibroids are very rare in teens.", careful: "If a fibroid changes the shape of the space inside the uterus, an IUD may not fit.", ask: "\"Does my fibroid change the shape inside my uterus?\"", cdc: [2,2,1,1,1,1] },
+      { id: "mood", group: "help", label: "Mood before periods", can: "Combined pills with a progestin called drospirenone can help PMDD.", limit: "Studies on birth control and mood do not agree. In one large study from Denmark, depression was more common in teens who used it, and other studies did not find that.", careful: "If your mood drops after you start, tell someone and call the doctor. If you feel hopeless, call or text 988 in the US.", ask: "\"Can I write down my mood before and after I start?\"", cdc: [1,1,1,1,1,1], cdcFor: "depression" },
+      { id: "teen", group: "safe", label: "I am under 18", limit: "Age alone is not a reason against any kind.", cdc: [2,2,1,2,1,1] },
+      { id: "aura", group: "safe", label: "Migraine with aura", limit: "Aura means changes in sight, feeling or speech around a headache, like zigzag lines or blind spots. Migraine with aura and combined kinds are both linked to a higher risk of stroke.", ask: "\"Are my headaches migraine with aura?\"", cdc: [1,1,1,1,1,4] },
+      { id: "migraine", group: "safe", label: "Migraine, no aura", limit: "Tell the doctor about every kind of headache you get, and if it changes.", cdc: [1,1,1,1,1,2] },
+      { id: "famclot", group: "safe", label: "Blood clots in my family", limit: "This means a parent, brother or sister.", ask: "\"Should I be tested for a clotting condition?\"", cdc: [1,1,1,1,1,2] },
+      { id: "clot", group: "safe", label: "A clotting condition", limit: "The medical word is thrombophilia. Factor V Leiden is one kind.", cdc: [1,2,2,3,2,4] },
+      { id: "bp", group: "safe", label: "High blood pressure", limit: "This rating is for blood pressure that is under control. When it is high, the limits are stricter.", cdc: [1,1,1,2,1,3] },
+      { id: "smoke", group: "safe", label: "I smoke", limit: "This rating is for people under 35.", cdc: [1,1,1,1,1,2] },
+      { id: "iron", group: "safe", label: "Low iron (anemia)", limit: "Heavy periods are a common reason for low iron.", cdc: [2,1,1,1,1,1] },
+      { id: "sickle", group: "safe", label: "Sickle cell disease", limit: "The shot is rated between usually OK and usually not, and it depends on the person.", cdc: [2,1,1,[2,3],1,4] },
+      { id: "seizure", group: "safe", label: "Some seizure medicines", limit: "Medicines like carbamazepine and topiramate can make some birth control work less well.", ask: "\"Does my medicine change how this works?\"", cdc: [1,1,2,1,3,3] },
+      { id: "lamo", group: "safe", label: "Lamotrigine", limit: "Combined pills can lower the amount of lamotrigine in your body. This rating is for people who take lamotrigine as their only seizure medicine.", ask: "\"Does this change my seizure medicine?\"", cdc: [1,1,1,1,1,3] },
+      { id: "shape", group: "safe", label: "A uterus that formed differently", side: "born:", limit: "Some shapes have no space where an IUD can fit. The rating is for those shapes. Pills, the patch, the ring, the implant and the shot do not go in the uterus.", ask: "\"Do I need an MRI before an IUD?\"", cdc: [4,4,0,0,0,0] }
+    ],
+    kindsHeading: "The kinds, one by one",
+    kindsHint: "Tap one to open it.",
+    rows: { has: "What is in it", help: "Can help", harm: "Can cause", serious: "Serious, to know about", preg: "Pregnancies in a year" },
+    pregNote: "Pregnancies are for every 100 people who use it for a year, the way people really use it.",
+    kinds: [
+      { name: "Combined pill, patch or ring", med: "Estrogen and progestin", img: "bc/pills", alt: "Drawing of an open round pill pack with numbered days.", cap: "One kind of pill pack. Packs look different.", has: "Estrogen and progestin.", help: "Cramps, endo pain, heavy bleeding, irregular bleeding, acne, extra hair and PMS.", harm: "Bleeding between periods, nausea, headaches, sore breasts and mood changes. These are common in the first few months.", serious: "Blood clots. In a year, about 1 in 10,000 teens gets one without it, and 3 to 4 in 10,000 with it.", preg: "About 7 in 100" },
+      { name: "Progestin-only pill", med: "Progestin only", has: "Progestin.", help: "Cramps and endo pain. It can be used by people who should not take estrogen.", harm: "Bleeding that is lighter, irregular or stops. Some people get acne or mood changes.", preg: "About 7 in 100" },
+      { name: "Implant", med: "Progestin only", has: "A small rod under the skin of your arm that lets out progestin.", help: "Cramps and endo pain.", harm: "Bleeding at odd times, and acne.", preg: "Fewer than 1 in 100" },
+      { name: "Shot", med: "Progestin only. Depo, DMPA", has: "Progestin, as a shot about every 3 months.", help: "Cramps, endo pain and heavy bleeding. Periods often stop: up to 68 in 100 people had none after 2 years.", harm: "Bleeding at odd times, and weight gain in some teens. It can take longer to get pregnant after stopping.", serious: "Bones can get thinner, and the US label warns about use for more than 2 years. Bone can come back after stopping. A tumor called meningioma, which is usually not cancer, was also found more often in women who used it, mostly for 2 years or more. It is still rare. If you use the shot, do not stop on your own. Ask your doctor how long is right for you.", preg: "About 4 in 100" },
+      { name: "Hormonal IUD", med: "Progestin only. LNG-IUD", img: "bc/iud", alt: "Drawing of a uterus cut open with a small T-shaped IUD inside. Its strings hang down through the cervix into the vagina.", cap: "Where an IUD sits. Each brand looks a little different.", has: "A small T-shaped piece a doctor puts in the uterus. It lets out progestin.", help: "Cramps, endo pain and heavy bleeding.", harm: "Bleeding at odd times at first, acne, headaches, sore breasts and mood changes. Ask about pain relief before it is put in.", preg: "Fewer than 1 in 100" },
+      { name: "Copper IUD", med: "No hormones", img: "bc/iud", alt: "Drawing of a uterus cut open with a small T-shaped IUD inside. Its strings hang down through the cervix into the vagina.", cap: "Where an IUD sits. Each brand looks a little different.", has: "A small T-shaped piece with copper that a doctor puts in the uterus.", help: "It prevents pregnancy without hormones. It does not treat period problems.", harm: "Heavier bleeding and stronger cramps. Ask about pain relief before it is put in.", preg: "Fewer than 1 in 100" },
+      { name: "Condoms", med: "No hormones", has: "A thin cover used during sex.", help: "They help prevent HIV and other infections. Most other kinds do not.", harm: "They do not treat pain or bleeding.", preg: "About 13 in 100" }
+    ],
+    ec: "There is also emergency birth control. It works best as soon as possible, and can be used up to 3 to 5 days after sex, depending on the kind. In the US, one kind is sold at pharmacies without a prescription. A pharmacist can explain it.",
+    clot: { heading: "When to get help right away", lines: ["Pain and swelling in one leg", "Chest pain or trouble breathing", "A sudden, very bad headache", "Blurred sight, trouble speaking, or weakness on one side"], urgent: "Call 911 in the US, or your local emergency number. Tell them which birth control you use." },
+    myths: {
+      heading: "Things people say",
+      list: [
+        { say: "\"You are too young.\"", fact: "Age alone is not a reason against any kind." },
+        { say: "\"You need an exam inside your body first.\"", fact: "Not for most kinds. An IUD needs one, because it goes in the uterus." },
+        { say: "\"It always makes you gain weight.\"", fact: "Studies of combined kinds have not found a clear link. The shot can, for some teens." },
+        { say: "\"Skipping periods on the pill is dangerous.\"", fact: "Using combined kinds without a break has been found to be safe." },
+        { say: "\"If it did not work, nothing will.\"", fact: "If one kind did not help or made you feel worse, others can be different." }
+      ]
+    },
+    privacy: { heading: "Privacy", lines: ["Rules about privacy and parents are different in each state and country.", "You can ask before you start: \"What do you have to tell my parents?\""] },
+    todo: {
+      heading: "What to ask",
+      items: ["\"What do I want this to do: pain, bleeding, skin, or preventing pregnancy?\"", "\"Does this kind have estrogen in it?\"", "\"What should feel different, and by when?\"", "\"What is the plan if it does not help, or I feel worse?\"", "Tell them about migraines, blood clots in your family, blood pressure, smoking, and every medicine you take."]
+    },
+    credit: "IUD: Blausen Medical (2014), WikiJournal of Medicine, CC BY 3.0. Pill pack: Blausen Medical, CC BY-SA 4.0, cropped.",
+    creditLinks: [
+      { label: "IUD drawing", url: "https://commons.wikimedia.org/wiki/File:Blausen_0585_IUD.png" },
+      { label: "Pill pack drawing", url: "https://commons.wikimedia.org/wiki/File:Birth_Control_Pills.png" }
+    ]
+  },
+
+  // The Topics page lists every picture page. Add a line here for each new one.
+  topics: {
+    link: "Topics",
+    heading: "Topics",
+    intro: "Pick one to read. You can come back any time.",
+    back: "All topics",
+    links: "Trusted links on this",
+    noImg: "No picture yet",
+    items: [
+      { side: "explore:", img: "explore/omma-us", line: "Ultrasound, MRI, CT, X-ray and more. Can you spot it?", ages: "all" },
+      { side: "periods:", img: "explore/typical-uterus", line: "What is usual, and when to get checked", ages: "all" },
+      { side: "pain:", img: "pain/nerves", line: "Why it hurts, what helps, and when to ask for more", ages: "all" },
+      { side: "endo:", img: "endo/organs", line: "The four kinds, adhesions, and where it can be" },
+      { side: "born:", img: "born/didelphys-1", line: "Ways a uterus or vagina can form differently" },
+      { side: "gut:", img: "endo/adhesions", line: "Gut symptoms, bowel adhesions, diaphragm endo" },
+      { side: "pmos:", img: "pmos/ovary", line: "Irregular periods, acne and extra hair" },
+      { side: "adeno:", img: "explore/adeno-drawing", line: "Lining that grows into the muscle wall" },
+      { side: "fibroids:", img: "uterus/fibroid-drawing", line: "Growths of muscle in the uterus" },
+      { side: "hormones:", img: "hormones/cycle", line: "Who does what, and what \"estrogen dominance\" means" },
+      { side: "bc:", img: "bc/pills", line: "What each kind can help, what it can cause, and what to ask" },
+      { side: "tests:", img: "explore/laparoscopy", line: "Scans, cameras and blood tests, and what each one is for" }
+    ]
+  },
+
+  symptomCard: {
+    heading: "Your symptom card",
+    intro: "Show this to a parent, school nurse or doctor. Print it or take a screenshot. Nothing is saved.",
+    say: "My period pain is affecting my life and I would like to find out why.",
+    daysLabel: "How many days does the pain last each period?",
+    painLabel: "How bad is it on the worst day? (0 = none, 10 = worst ever)",
+    printLabel: "Print my card",
+    noneYet: "You did not tap anything yet. You can go back and add things, or write them here by hand."
+  },
+
+  whoToTell: {
+    heading: "Who to tell",
+    people: [
+      { who: "A parent or carer", how: "Pick a calm moment and show them your card." },
+      { who: "Your school nurse", how: "They are trained to help with this and can talk to your family with you." },
+      { who: "A doctor", how: "Bring your card and read the line at the top out loud." },
+      { who: "Another adult you trust", how: "An aunt, older sister, coach or teacher can help you get to a doctor." }
+    ],
+    comfortHeading: "If this feels awkward",
+    comfort: [
+      "Feeling embarrassed is normal. Doctors talk about periods every day.",
+      "You can ask to see a woman doctor if that feels more comfortable.",
+      "You can bring a parent, sister or friend into the appointment.",
+      "If you feel brushed off, you can ask for a second opinion or a doctor who specializes in endometriosis."
+    ],
+    starterLabel: "Not sure how to start? Try:",
+    starter: "\"Can I talk to you about something? My periods hurt a lot, and I read that it isn't always normal. Can you help me see a doctor?\""
+  },
+
+  urgent: {
+    heading: "Get help right away if...",
+    note: "DRAFT: this list must be checked by the medical advisor.",
+    items: [
+      "Sudden, very bad pain in your belly or pelvis",
+      "Sudden pain low on one side of your belly, especially if you feel sick or throw up. Go even if the pain comes and goes",
+      "Bad belly pain or bleeding, and your period is late or you could be pregnant",
+      "Pain with a fever",
+      "You faint or feel like you might",
+      "Chest pain or trouble breathing",
+      "Soaking through a pad or tampon every hour for 2 hours or more, or heavy bleeding that makes you dizzy, faint or short of breath",
+      "Sudden weakness on one side, trouble speaking, or a sudden, very bad headache",
+      "You feel hopeless or think about hurting yourself (call or text 988 in the US)"
+    ],
+    action: "Tell an adult straight away and go to urgent care or the emergency room. In the US, call 911 in an emergency. Outside the US, call your local emergency number."
+  },
+
+  // Trusted links, grouped by topic. Every link was opened and checked on its
+  // official site on 24 Nov 2026. "for" is one of: teens, adults, everyone.
+  // "pageDate" is the date the page itself shows (for the advisor; not displayed).
+  // Re-check every link before launch and every 6 months after.
+  resources: {
+    heading: "Learn more",
+    intro: "Trusted places to read more. Pick a topic.",
+    forLabels: { teens: "For teens", adults: "For parents and teachers", everyone: "For everyone" },
+    open: "Open",
+    note: [
+      "These are other websites. They can teach you, but only a doctor can tell what is going on in your body.",
+      "Other websites have their own privacy rules."
+    ],
+    checked: "Links checked 24 Nov 2026.",
+    topics: [
+      { id: "endo", label: "Endometriosis", items: [
+        { name: "Endometriosis guides", org: "Center for Young Women's Health, Boston Children's Hospital", url: "https://youngwomenshealth.org/endometriosis-all-guides/", for: "teens", line: "Guides for teens, from what endo is to coping with pain.", pageDate: "General Information guide updated 23 Nov 2022" },
+        { name: "Endometriosis fact sheet", org: "World Health Organization", url: "https://www.who.int/news-room/fact-sheets/detail/endometriosis", for: "adults", line: "The key facts about endo around the world.", pageDate: "15 Oct 2025" },
+        { name: "Endometriosis FAQ", org: "American College of Obstetricians and Gynecologists (ACOG)", url: "https://www.acog.org/womens-health/faqs/endometriosis", for: "adults", line: "Plain answers about endo from US women's health doctors.", pageDate: "Updated Aug 2026, reviewed Jun 2026" },
+        { name: "ENPOWR", org: "Endometriosis Foundation of America", url: "https://www.endofound.org/enpowr", for: "adults", line: "A free endo education program for middle schools, high schools and colleges.", pageDate: "Checked 24 Nov 2026 (no page date)" }
+      ]},
+      { id: "pain", label: "Painful periods", items: [
+        { name: "Painful periods", org: "Center for Young Women's Health, Boston Children's Hospital", url: "https://youngwomenshealth.org/guides/painful-periods/", for: "teens", line: "What period pain is common, and when to see a doctor.", pageDate: "Updated 15 Sep 2025" },
+        { name: "Your first period", org: "ACOG", url: "https://www.acog.org/womens-health/faqs/your-first-period", for: "teens", line: "What to expect when periods start, and when to get help.", pageDate: "Reviewed Nov 2025" },
+        { name: "Painful periods (dysmenorrhea)", org: "ACOG", url: "https://www.acog.org/womens-health/faqs/dysmenorrhea-painful-periods", for: "adults", line: "Why periods can hurt, and how painful periods are treated.", pageDate: "Reviewed Jan 2022" }
+      ]},
+      { id: "heavy", label: "Heavy periods and fibroids", items: [
+        { name: "Heavy and abnormal periods", org: "ACOG", url: "https://www.acog.org/womens-health/faqs/heavy-and-abnormal-periods", for: "teens", line: "How to tell if your period is too heavy or lasts too long.", pageDate: "Reviewed Apr 2026" },
+        { name: "Heavy menstrual bleeding", org: "ACOG", url: "https://www.acog.org/womens-health/faqs/heavy-menstrual-bleeding", for: "adults", line: "Causes of heavy bleeding, including bleeding disorders, and how it is treated.", pageDate: "Reviewed May 2026" },
+        { name: "Uterine fibroids", org: "ACOG", url: "https://www.acog.org/womens-health/faqs/uterine-fibroids", for: "adults", line: "What fibroids are, the symptoms they cause, and how they are treated.", pageDate: "Reviewed Dec 2025" }
+      ]},
+      { id: "pmos", label: "PMOS (PCOS)", items: [
+        { name: "PMOS for teens", org: "Nemours KidsHealth", url: "https://kidshealth.org/en/teens/pcos.html", for: "teens", line: "A teen guide to PMOS, which used to be called PCOS.", pageDate: "Reviewed Apr 2021, renamed to PMOS in 2026" },
+        { name: "PMOS", org: "NHS (UK National Health Service)", url: "https://www.nhs.uk/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/", for: "everyone", line: "The signs of PMOS and how it is treated.", pageDate: "Reviewed 30 Jun 2026" },
+        { name: "Why PCOS got a new name", org: "Endocrine Society", url: "https://www.endocrine.org/news-and-advocacy/news-room/2026/pcos-name-change", for: "adults", line: "The news that PCOS was renamed PMOS in May 2026.", pageDate: "12 May 2026" }
+      ]},
+      { id: "pap", label: "Pap tests and HPV", items: [
+        { name: "Your first gynecologic visit", org: "ACOG", url: "https://www.acog.org/womens-health/faqs/your-first-gynecologic-visit", for: "teens", line: "What happens at a first visit to a women's health doctor, usually at 13 to 15.", pageDate: "Reviewed Nov 2025" },
+        { name: "HPV vaccine", org: "Center for Young Women's Health, Boston Children's Hospital", url: "https://youngwomenshealth.org/guides/hpv-vaccine/", for: "everyone", line: "How the HPV vaccine helps prevent cervical cancer.", pageDate: "Updated 18 Apr 2024" },
+        { name: "Cervical cancer screening", org: "ACOG", url: "https://www.acog.org/womens-health/faqs/cervical-cancer-screening", for: "adults", line: "Pap tests and HPV tests, which start at age 21.", pageDate: "Updated Aug 2026, reviewed Jul 2025" }
+      ]},
+      { id: "born", label: "Born with differences", side: true, items: [
+        { name: "Müllerian anomalies", org: "Children's Hospital Colorado", url: "https://www.childrenscolorado.org/conditions-and-advice/conditions-and-symptoms/conditions/mullerian-anomalies/", for: "everyone", line: "How the uterus and vagina can form differently, including having two uteruses.", pageDate: "Checked 24 Nov 2026 (no page date)" },
+        { name: "A teen's story: a double uterus", org: "Yale Medicine", url: "https://www.yalemedicine.org/news/mullerian-anomalies-ohvira", for: "teens", line: "A true story of a teen with a double uterus and very painful periods.", pageDate: "Checked 24 Nov 2026" },
+        { name: "MRKH", org: "Center for Young Women's Health, Boston Children's Hospital", url: "https://youngwomenshealth.org/guides/mrkh/", for: "teens", line: "For girls born without a uterus, or with a very small one.", pageDate: "Checked 24 Nov 2026" }
+      ]}
+    ]
+  },
+
+  // Real stories only. Each one comes from an adult (18+) interview with signed
+  // consent, and the teller approved the final words. See TESTIMONIES.md.
+  // Never put a sample or made-up story here. Leave the list empty until then.
+  // Story shape:
+  //   { id: "v001", consentRef: "C-001", name: "Chosen name or 'Anonymous'",
+  //     region: "Broad region, optional", role: "Optional, e.g. 'Graduate student'",
+  //     started: 12, diagnosed: 24, ages: "all" or "older",
+  //     lines: ["Their words.", "One idea per line.", "5 to 8 lines."] }
+  //   consentRef points to the private consent log, which never goes in this repo.
+  //   ages: "all" shows the story to 11 to 13 too; "older" shows it to 14 to 18 only.
+  voices: {
+    heading: "Voices",
+    intro: "Women from all over the world who live with endometriosis: students at Harvard and other universities, women in different countries, and women living in crisis zones.",
+    placeholder: "Testimonies will appear here once people have shared them with their consent. No real stories have been added yet.",
+    howLabel: "How each story will look:",
+    layout: { name: "Name, chosen name, or Anonymous", region: "Region (optional)", lines: "Their words, in a few short lines.", started: "Symptoms started at [age]", diagnosed: "Diagnosed at [age]" },
+    startedLabel: "Symptoms started at",
+    diagnosedLabel: "Diagnosed at",
+    consentLine: "Shared with their written consent.",
+    notAdvice: "Each story is one person's experience, not medical advice. What helped one person may not help another.",
+    howShared: "Stories come from adults who chose to be interviewed. You cannot send a story through this site.",
+    stories: []
+  },
+
+  // Myth or fact questions at the end of each topic page. Each answer repeats
+  // a line that is already on that page, so it rests on the same sources.
+  // DRAFT: not medically reviewed. "is" must be exactly "Fact" or "Myth".
+  check: {
+    heading: "Check what you learned",
+    intro: "Myth or fact? Tap one. Nothing you tap is saved.",
+    fact: "Fact",
+    myth: "Myth",
+    right: "Yes.",
+    wrong: "Not quite.",
+    itIs: { Fact: "This is a fact.", Myth: "This is a myth." },
+    score: "right so far",
+    topics: {
+      pain: [
+        { say: "Bad period pain is just part of having periods.", is: "Myth", why: "Some cramping is common. Pain that keeps you from school, sleep or things you enjoy should be checked." },
+        { say: "Heat can work about as well as ibuprofen for cramps.", is: "Fact", why: "In two trials, heat worked about as well as ibuprofen." },
+        { say: "If treatment has not helped after 3 to 6 months, doctors should look for another cause.", is: "Fact", why: "In teens, the cause they find most is endo." }
+      ],
+      periods: [
+        { say: "Gaps between periods are common in the first year.", is: "Fact", why: "In the first year, gaps are common. Tell a doctor if you go more than 3 months without one." },
+        { say: "Periods only stop from stress or sport if you have an eating disorder.", is: "Myth", why: "It can happen even if you look healthy. You do not have to have an eating disorder." },
+        { say: "No period by 15 is a reason to see a doctor.", is: "Fact", why: "See a doctor if you are 15, or if it has been 3 years since your breasts started to grow." }
+      ],
+      endo: [
+        { say: "The more endo someone has, the more pain they have.", is: "Myth", why: "The amount of endo does not tell you how much pain someone has." },
+        { say: "A normal scan means you do not have endo.", is: "Myth", why: "A scan can look normal even when you have endo." },
+        { say: "Endo can cause adhesions even if you have never had surgery.", is: "Fact", why: "Adhesions are bands that join parts that should move freely. Endo can cause them." }
+      ],
+      gut: [
+        { say: "If a colonoscopy looks normal, there is no endo on the bowel.", is: "Myth", why: "Bowel endo usually starts on the outside of the bowel, so a colonoscopy can look normal." },
+        { say: "You can have IBS and endo at the same time.", is: "Fact", why: "People with endo are about 3 times more likely to have IBS, and you can have both." },
+        { say: "Shoulder pain around your period can come from endo on the diaphragm.", is: "Fact", why: "The nerve of the diaphragm connects to the shoulder, so pain can show up there. Endo on the diaphragm is rare." }
+      ],
+      born: [
+        { say: "Every uterus forms the same way.", is: "Myth", why: "About 5 or 6 in every 100 women have a uterus or vagina that formed differently." },
+        { say: "Belly pain every month with no period can mean period blood is blocked.", is: "Fact", why: "A wall across the vagina or a closed hymen can trap the blood. Tell a doctor." },
+        { say: "If tampons never work for you, it is worth telling a doctor.", is: "Fact", why: "A wall down the vagina can make a tampon hard to put in, or let you leak with one in." }
+      ],
+      pmos: [
+        { say: "PMOS means your ovaries are full of cysts.", is: "Myth", why: "The small round spaces are follicles, where eggs grow. Every ovary has them." },
+        { say: "In teens, an ultrasound is the way to find PMOS.", is: "Myth", why: "An ultrasound is not recommended for finding PMOS until 8 years after your first period." },
+        { say: "PMOS runs in families.", is: "Fact", why: "Tell a doctor if your mother or sister has it." }
+      ],
+      fibroids: [
+        { say: "Fibroids are cancer.", is: "Myth", why: "Fibroids are growths of muscle in the uterus. They are not cancer." },
+        { say: "Most people with fibroids notice nothing.", is: "Fact", why: "About 3 in 10 have symptoms." },
+        { say: "Fibroids are common in teens.", is: "Myth", why: "They are very rare in teens, and common in adult women." }
+      ],
+      adeno: [
+        { say: "Only older women get adenomyosis.", is: "Myth", why: "Doctors used to think so. Scans now show it in some teens too." },
+        { say: "You can have adenomyosis and endo at the same time.", is: "Fact", why: "About half of people with adenomyosis also have endo." },
+        { say: "Adenomyosis always causes symptoms.", is: "Myth", why: "About a third of people with it notice nothing." }
+      ],
+      hormones: [
+        { say: "A hormone blood test can show if you have endo.", is: "Myth", why: "A hormone blood test cannot show endo. Doctors use your story, a scan, and sometimes keyhole surgery." },
+        { say: "\"It's hormonal\" can mean many different things.", is: "Fact", why: "Different problems come from different hormones, so ask which one." },
+        { say: "It is fine to buy a hormone test or cream online before you ask a doctor.", is: "Myth", why: "Ask a doctor before you buy a hormone test, cream or supplement." }
+      ],
+      bc: [
+        { say: "Birth control is only for people who are having sex.", is: "Myth", why: "Doctors also use it for pain, heavy bleeding, acne and more." },
+        { say: "If one kind did not help, none will.", is: "Myth", why: "If one kind did not help or made you feel worse, others can be different." },
+        { say: "Condoms help prevent infections, and most other kinds do not.", is: "Fact", why: "Condoms help prevent HIV and other infections. Most other kinds do not." }
+      ],
+      tests: [
+        { say: "A blood test can find endo.", is: "Myth", why: "No blood test can find endo." },
+        { say: "A normal test result means the pain is not real.", is: "Myth", why: "No single test finds everything, and a normal result does not mean your pain is not real." },
+        { say: "You can say no to an exam inside your body.", is: "Fact", why: "You can say no, ask for a woman doctor, or bring someone. Many teens do not need one." }
+      ]
+    }
+  },
+
+  // Where every patient quote comes from. Titles, journals and years were read
+  // from PubMed Central on 13 Dec 2026. Add a line here for each new study quoted.
+  quoteSources: {
+    link: "Where the quotes come from",
+    heading: "Where the quotes come from",
+    intro: [
+      "Every quote on Endopedia is real. None was written for this site.",
+      "The words come from people who took part in research studies about endometriosis and period problems. The researchers printed their words in medical and health journals that anyone can read for free.",
+      "Each quote was checked word for word against its study on 6 Dec 2026."
+    ],
+    facts: [
+      "Names are not given, the same as in the studies.",
+      "Some quotes were translated into English by the researchers.",
+      "Two quotes on the Two uteruses card come from patient stories that hospitals published, because no open study was found."
+    ],
+    listHeading: "The studies",
+    fromStudy: "From a research study:",
+    fromStory: "From a hospital patient story:",
+    storyTitle: "Patient story",
+    one: "quote used here",
+    many: "quotes used here",
+    open: "Read it",
+    all: "See every study the quotes come from",
+    studies: {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232144/": { title: "'I don't know what normal has been': a grounded theory exploration of the journey to endometriosis diagnosis", journal: "BMC Women's Health", year: "2025" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11914864/": { title: "Development of the COMPASS model of endometriosis: A COmprehensive model of pain encompassing agency, systemic factors and sense making", journal: "British Journal of Health Psychology", year: "2025" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12083814/": { title: "\"Take me seriously\": A qualitative interview study exploring healthcare experiences of endometriosis patients", journal: "PLOS ONE", year: "2025" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8339952/": { title: "Constellations of pain: a qualitative study of the complexity of women's endometriosis-related pain", journal: "British Journal of Pain", year: "2021" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13764372/": { title: "Experiences of Diagnostic Delay and Fertility Anxiety Among Women with Endometriosis: A Qualitative Study", journal: "Journal of Clinical Medicine", year: "2026" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13195239/": { title: "Yearning for movement. A qualitative interview study exploring physical activity in the context of endometriosis-associated chronic pain", journal: "Women's Health", year: "2026" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8046092/": { title: "Exploring the impact of endometriosis on women's lives: A qualitative study in Iran", journal: "Nursing Open", year: "2021" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573374/": { title: "Living with adenomyosis and involuntary childlessness: a qualitative interview study", journal: "BMC Women's Health", year: "2026" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11295660/": { title: "Patients' motives and considerations on treatment decision-making for heavy menstrual bleeding: a qualitative study", journal: "BMC Women's Health", year: "2024" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4287196/": { title: "Impact of endometriosis on women's lives: a qualitative study", journal: "BMC Women's Health", year: "2014" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13548267/": { title: "Exploring women's experiences of informational support provided by gynaecologists in endometriosis care: a qualitative study", journal: "BMJ Open", year: "2026" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8984272/": { title: "Communicating Endometriosis Pain in France and Australia: An Interview Study", journal: "Frontiers in Global Women's Health", year: "2022" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10905982/": { title: "Living With Endometriosis: A Reflexive Thematic Analysis Examining Women's Experiences With the Irish Healthcare Services", journal: "Qualitative Health Research", year: "2024" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10214564/": { title: "Experiences of dysmenorrhea and its treatment among allistic and autistic menstruators: a thematic analysis", journal: "BMC Women's Health", year: "2023" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693398/": { title: "When Menstrual Pain Becomes Care-Worthy: A Qualitative Study of Delayed Care-Seeking Among Young Women With Function-Limiting Dysmenorrhoea in Southwest China", journal: "Health Expectations", year: "2026" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12794361/": { title: "Experience of endometriosis pain: a qualitative study", journal: "Pain", year: "2026" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10571435/": { title: "A qualitative investigation into the role of illness perceptions in endometriosis-related quality of life", journal: "Journal of Health Psychology", year: "2023" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229034/": { title: "Navigating healthcare in higher education for students with gynaecological pain: an exploratory survey", journal: "BMC Women's Health", year: "2025" },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12901324/": { title: "Barriers affecting medication adherence to dienogest among patients with ovarian endometriosis: a qualitative study", journal: "Frontiers in Medicine", year: "2026" },
+      "https://www.yalemedicine.org/news/mullerian-anomalies-ohvira": { story: true, journal: "Yale Medicine" },
+      "https://www.hshs.org/st-vincent-childrens/patient-stories/bethany-s-story": { story: true, journal: "St. Vincent Children's Hospital" }
+    }
+  },
+
+  // About this tool. Every line here must stay true: update the review block
+  // when a doctor has signed off, and meta.updated whenever the text changes.
+  about: {
+    link: "About",
+    heading: "About Endopedia",
+    intro: [
+      "Endopedia is a free learning tool about period pain, endometriosis and related conditions. It is written for ages 14 to 18.",
+      "It helps you notice signs, find the words for them, and take them to a doctor."
+    ],
+    review: {
+      heading: "Medical review",
+      lines: [
+        "A doctor has not reviewed the wording yet. This is a prototype.",
+        "Before public launch, a women's health doctor will check every medical sentence, the quiz and the Get help now list. This page will then show the doctor's name, their training and the date."
+      ]
+    },
+    statSources: "research sources",
+    statLinks: "trusted links",
+    linksBtn: "See the trusted links",
+    updatedLabel: "Text last updated:",
+    sections: [
+      { id: "why", heading: "Why it exists", lines: [
+        "Endopedia was started by a survivor of endometriosis and other women's health conditions.",
+        "She is building it so girls learn the signs early."
+      ]},
+      { id: "not", heading: "What it cannot do", items: [
+        "It cannot diagnose you. Only a doctor can.",
+        "The quiz counts known signs of endometriosis. It is not a tested medical screening test.",
+        "A low score does not rule anything out. If your pain worries you, see a doctor anyway.",
+        "It does not replace a visit, and it does not tell you which medicine to take."
+      ]},
+      { id: "facts", heading: "Where the facts come from", items: [
+        "Health bodies: the World Health Organization, ACOG (US women's health doctors), the NHS (UK) and the CDC (US).",
+        "Peer-reviewed studies, most of them free for anyone to read.",
+        "Each page has a Read the research list. Every item links to the source and says which fact it supports.",
+        "Numbers are given the way the studies give them. Where studies disagree, the page gives a range."
+      ]},
+      { id: "words", heading: "Quotes and pictures", items: [
+        "Quotes are from patients in published studies, copied word for word. Each one names its study and journal and links to it.",
+        "Medical pictures come from openly licensed papers and are credited on each page.",
+        "Photos from surgery stay hidden until you tap to see them."
+      ]},
+      { id: "privacy", heading: "Your privacy", items: [
+        "No sign-up and no account.",
+        "No cookies, no ads and no tracking.",
+        "Your answers stay in this page only. They are never sent anywhere, and they are gone when you close or reload it.",
+        "The address bar shows which page you are on. It never holds your answers.",
+        "Links under Learn more go to other websites with their own privacy rules."
+      ]},
+      { id: "money", heading: "Who pays for it", lines: [
+        "Nobody. Endopedia has no sponsors and sells nothing. No company that makes medicines or period products has paid for it or shaped it."
+      ]}
+    ]
+  },
+
+  end: {
+    heading: "You did it.",
+    lines: [
+      "Pain that changes your life deserves to be taken seriously, and asking for help is the right thing to do.",
+      "You can come back any time."
+    ],
+    restart: "Start again",
+    topics: "Read the topics",
+    doneLabel: "What you did",
+    done: [
+      "You learned the signs worth checking.",
+      "You made a card to show a doctor.",
+      "You know who to tell and what to say."
+    ]
+  },
+
+  // Tap-to-define words. Each meaning repeats a line already on the site.
+  // DRAFT: not medically reviewed.
+  glossary: {
+    close: "Got it",
+    terms: [
+      { word: "adhesions", means: "Bands that join parts that should move freely." },
+      { word: "laparoscopy", means: "Keyhole surgery. A camera goes in through a small cut near the belly button." },
+      { word: "peritoneum", means: "The thin lining inside your belly." },
+      { word: "endometrioma", means: "A cyst in the ovary filled with old, dark blood." },
+      { word: "prostaglandins", means: "Chemicals the lining of the uterus makes. They make the uterus squeeze." },
+      { word: "follicles", means: "Small round spaces in the ovary where eggs grow. Every ovary has them." },
+      { word: "androgens", means: "Hormones like testosterone. Everyone has some." },
+      { word: "cervix", means: "The opening at the bottom of the uterus." },
+      { word: "diaphragm", means: "The muscle under your lungs that helps you breathe." },
+      { word: "hymen", means: "Thin tissue at the opening of the vagina." },
+      { word: "progestin", means: "A medicine that acts like the hormone progesterone." },
+      { word: "pituitary", means: "A small gland in the brain." },
+      { word: "thyroid", means: "A gland in your neck. It sets how fast your body works." },
+      { word: "IBS", means: "Irritable bowel syndrome. It has many of the same symptoms as endo in the gut." },
+      { word: "MRI", means: "A scan. A strong magnet and radio waves make detailed pictures." },
+      { word: "ultrasound", means: "A scan. Sound waves make a live picture." }
+    ]
+  }
+};
