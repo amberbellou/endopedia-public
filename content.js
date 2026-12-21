@@ -38,6 +38,26 @@ window.CONTENT = {
       { "cite": "Hersh JE (2018). Vulvodynia in adolescents: presentation, diagnosis and treatment options. Curr Opin Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/30153128/", "supports": "Vulvodynia can start in the teen years. There is little research in teens." },
       { "cite": "NHS (UK). Vulvodynia (vulval pain) (reviewed 16 Jan 2024).", "url": "https://www.nhs.uk/conditions/vulvodynia/", "supports": "Changes in hormones such as estrogen are one possible link. Self-care tips, including pads instead of tampons." }
     ],
+    // Pain during sex and STIs/PID, added 21 Dec 2026. Landry 2009 and Schneider 2020:
+    // abstract only. Hotline numbers: CDC (RAINN), childhelphotline.org, loveisrespect.org.
+    "sexpain": [
+      { "cite": "Landry T, Bergeron S (2009). How young does vulvo-vaginal pain begin? Prevalence and characteristics of dyspareunia in adolescents. J Sex Med.", "url": "https://pubmed.ncbi.nlm.nih.gov/19207275/", "supports": "In 1,425 high school girls, 20% of those who had had sex had regular pain during sex for 6 months or more. The opening was the most common place. Bad pain at the first tampon went with 4 times the risk." },
+      { "cite": "Schneider MP et al. (2020). Quality of Life in Adolescent and Young Adult Women With Dyspareunia and Endometriosis. J Adolesc Health.", "url": "https://pubmed.ncbi.nlm.nih.gov/32291152/", "supports": "Aged 18 to 25: pain with sex in 79% with endo and 40% without. It lowered quality of life, more so with endo." },
+      { "cite": "Becker CM et al. (2022). ESHRE guideline: endometriosis. Hum Reprod Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/", "supports": "Deep pain with sex is a sign to consider endo, in teens too. Combined hormonal birth control lowers it." },
+      { "cite": "Sachedina A, Todd N (2020). Dysmenorrhea, Endometriosis and Chronic Pelvic Pain in Adolescents. J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053437/", "supports": "Teens with endo may not have the classic signs, including pain with sex." },
+      { "cite": "NHS (UK). Vaginismus (reviewed 13 May 2024).", "url": "https://www.nhs.uk/conditions/vaginismus/", "supports": "What it is, what is linked to it, and how it is treated." },
+      { "cite": "NHS (UK). Pelvic inflammatory disease (reviewed 17 Dec 2025).", "url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/", "supports": "PID can cause pain felt deep inside during sex." },
+      { "cite": "Office on Women's Health (US). Sexual assault and rape (updated 15 Feb 2021).", "url": "https://www.womenshealth.gov/relationships-and-safety/sexual-assault-and-rape", "supports": "If you have been sexually assaulted, it is not your fault." },
+      { "cite": "CDC. About sexual violence (reviewed 26 Oct 2026).", "url": "https://www.cdc.gov/sexual-violence/about/index.html", "supports": "The RAINN National Sexual Assault Hotline number." }
+    ],
+    "sti": [
+      { "cite": "CDC. About chlamydia (31 Jan 2025).", "url": "https://www.cdc.gov/chlamydia/about/index.html", "supports": "How it spreads, that it often has no signs, the signs when there are some, that it can be cured, finishing the medicine, and yearly tests under 25." },
+      { "cite": "CDC. About pelvic inflammatory disease (13 Dec 2023).", "url": "https://www.cdc.gov/pid/about/index.html", "supports": "Signs, long-term problems, 1 in 8 with trouble getting pregnant, treatment, partners, and condoms." },
+      { "cite": "NHS (UK). Pelvic inflammatory disease (reviewed 17 Dec 2025).", "url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/", "supports": "PID affects the womb, tubes and ovaries. Antibiotics for 2 weeks. When to get help right away." },
+      { "cite": "CDC (2021). Sexually Transmitted Infections Treatment Guidelines: Pelvic inflammatory disease.", "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm", "supports": "Signs are often mild or missing, and testing and treating chlamydia and gonorrhea lowers the risk of PID." },
+      { "cite": "CDC (2021). Sexually Transmitted Infections Treatment Guidelines: Adolescents.", "url": "https://www.cdc.gov/std/treatment-guidelines/adolescents.htm", "supports": "Some STIs are most common in teens and young adults. All 50 states let minors consent to STI care, some let doctors tell parents, and insurance letters can show a visit. HPV vaccine through age 26." },
+      { "cite": "CDC. About sexual violence (reviewed 26 Oct 2026).", "url": "https://www.cdc.gov/sexual-violence/about/index.html", "supports": "The RAINN National Sexual Assault Hotline number." }
+    ],
     "painPage": [
       { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden pain, often on one side, that can come and go, usually with nausea and vomiting." },
       { "cite": "Sachedina A et al. (2020). Dysmenorrhea, Endometriosis and Chronic Pelvic Pain in Adolescents. J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053437/", "supports": "How common period pain is, the two kinds, prostaglandins, and what helps." },
@@ -1338,7 +1358,8 @@ window.CONTENT = {
         { side: "born:", line: "A blockage, or a uterus that formed differently" },
         { side: "gut:", line: "When it hurts to poop, or your shoulder hurts" },
         { side: "explore:", line: "Cysts and a twisted ovary are in here" },
-        { side: "fibroids:", line: "Very rare in teens" }
+        { side: "fibroids:", line: "Very rare in teens" },
+      { side: "sti:", line: "A pelvic infection (PID) can cause pelvic pain" }
       ]
     },
     urgent: "Get help right away for sudden, very bad pain, pain with a fever, or if you faint. Also get help right away for sudden pain low on one side of your belly, especially if you feel sick or throw up. Go even if the pain comes and goes. It can be a twisted ovary.",
@@ -1621,6 +1642,142 @@ window.CONTENT = {
     }
   },
 
+  // A gentle note shown before any page that talks about sex (sexpain:, sti:).
+  // The page opens only after a tap, and stays open until the tool restarts.
+  // The safety lines show before the tap too. Numbers checked 21 Dec 2026 on
+  // CDC (RAINN), childhelphotline.org and loveisrespect.org.
+  sexNote: {
+    heading: "This page talks about sex",
+    lines: [
+      "It is here so you have good information when you need it, now or later.",
+      "If you are younger, or just not ready, it is fine to skip it, or to read it with an adult you trust."
+    ],
+    open: "Show me the page",
+    back: "Back to topics",
+    safeHeading: "If someone is hurting you",
+    safe: [
+      "If someone touches you in a way you do not want, or pressures you, it is not your fault. You can always say no, and you can always stop.",
+      "Tell an adult you trust, like a parent, school nurse or counselor.",
+      "In the US: Childhelp, call 800-422-4453 or text GO to the same number.",
+      "In the US: the National Sexual Assault Hotline (RAINN), call 800-656-4673.",
+      "In the US: love is respect, for worries about a boyfriend or girlfriend. Call 866-331-9474 or text LOVEIS to 22522.",
+      "In an emergency, call 911 in the US, or your local emergency number."
+    ]
+  },
+
+  // Pain during sex, added 21 Dec 2026. DRAFT: not medically reviewed.
+  // Sources: sources.sexpain. Shown only after the sexNote tap.
+  sexpain: {
+    link: "Pain during sex",
+    heading: "Pain during sex",
+    intro: [
+      "Pain during or after sex is common, and it is not something you just have to live with.",
+      "It often has a cause that can be treated."
+    ],
+    common: {
+      heading: "How common",
+      lines: [
+        "In a study of high school girls who had had sex, 1 in 5 had regular pain during sex for 6 months or more.",
+        "In young women aged 18 to 25 who had had sex, 79 in 100 with endo had pain during or after sex. So did 40 in 100 without endo."
+      ]
+    },
+    where: {
+      heading: "Where it hurts can give a clue",
+      lines: [
+        "Pain at the opening of the vagina was the most common kind in high school girls. It can come from vulvodynia, or from muscles that tighten on their own (vaginismus).",
+        "Bad pain the first time you try a tampon can be a clue. In that study, girls who had it were 4 times as likely to have long-lasting pain with sex.",
+        "Deep pain, felt inside, can come from endo or from a pelvic infection called PID."
+      ]
+    },
+    tight: {
+      heading: "When muscles tighten (vaginismus)",
+      lines: [
+        "The vagina tightens up on its own when something goes in, like a tampon.",
+        "Things linked to it include worry or fear about sex, a painful or frightening experience before (including abuse), and a painful condition like thrush (a yeast infection).",
+        "It can be treated. Options include relaxation, pelvic floor exercises, talking therapy, and small tampon-shaped trainers used a little at a time."
+      ]
+    },
+    endo: {
+      heading: "Pain with sex and endo",
+      lines: [
+        "Deep pain with sex is one of the signs doctors look for in endo, in teens too.",
+        "Teens with endo may not have this sign, so not having it does not rule endo out.",
+        "Hormone treatment for endo can lower pain with sex.",
+        "Pain with sex can affect how you feel and your relationships. That is worth telling a doctor too."
+      ]
+    },
+    todo: {
+      heading: "What you can do",
+      items: [
+        "Stop if it hurts. You never owe anyone sex.",
+        "Tell a doctor where it hurts (at the opening or deep inside), when it started, and whether tampons hurt too.",
+        "If you have had sex, ask whether you should be checked for an infection.",
+        "You can ask before you start: \"What do you have to tell my parents?\""
+      ]
+    }
+  },
+
+  // STIs and PID, added 21 Dec 2026. DRAFT: not medically reviewed.
+  // Sources: sources.sti. Shown only after the sexNote tap.
+  sti: {
+    link: "STIs and PID",
+    heading: "STIs and pelvic infection (PID)",
+    intro: [
+      "STIs are infections passed on during sex: vaginal, anal or oral.",
+      "Some STIs are most common in teens and young adults. Chlamydia, one of the most common, can be cured with the right medicine."
+    ],
+    signs: {
+      heading: "Signs to look for",
+      lines: [
+        "Often there are no signs at all. That is why testing matters.",
+        "Discharge from the vagina that is unusual for you, or smells bad",
+        "Burning when you pee",
+        "Bleeding between periods, or after sex",
+        "Pain low in your belly, or deep pain during sex",
+        "A fever"
+      ]
+    },
+    test: {
+      heading: "Getting tested",
+      lines: [
+        "If you are having sex and are under 25, get tested for chlamydia and gonorrhea every year.",
+        "In the US, every state lets teens agree to STI testing and treatment on their own.",
+        "Some states let doctors tell parents, and insurance letters can show a visit. Ask the clinic how they keep it private.",
+        "Ask a doctor or school nurse where you can get tested."
+      ]
+    },
+    protect: {
+      heading: "Lowering the risk",
+      lines: [
+        "Use a condom the right way every time you have sex.",
+        "Fewer partners means less risk. So does a partner who has been tested.",
+        "If you have not had the HPV vaccine, you can get it up to age 26.",
+        "Not having vaginal, anal or oral sex is the only way to avoid STIs completely."
+      ]
+    },
+    pid: {
+      heading: "PID: when infection spreads",
+      lines: [
+        "PID is an infection of the uterus, fallopian tubes and ovaries.",
+        "It usually starts from an STI like chlamydia or gonorrhea that was not treated. Sometimes other bacteria cause it.",
+        "The signs can be mild, or there may be none.",
+        "Without treatment it can cause long-term pelvic pain, trouble getting pregnant, and pregnancy in the wrong place (ectopic pregnancy).",
+        "About 1 in 8 women who have had PID have trouble getting pregnant.",
+        "It is treated with antibiotics, often for 2 weeks. Finish all of the medicine, even if you feel better.",
+        "Recent partners need testing and treatment too. No sex until you have both finished treatment."
+      ],
+      urgent: "Get help right away if pain low in your belly is very bad or getting worse, or you have a high fever, or you feel faint."
+    },
+    todo: {
+      heading: "What you can do",
+      items: [
+        "If you think you or a partner could have an STI, see a doctor soon.",
+        "If you are having sex, plan a test every year.",
+        "STIs are common. Getting one is a health problem, not something to be ashamed of."
+      ]
+    }
+  },
+
   // The Topics page lists every picture page. Add a line here for each new one.
   topics: {
     link: "Topics",
@@ -1643,7 +1800,9 @@ window.CONTENT = {
       { side: "bc:", img: "bc/pills", line: "What each kind can help, what it can cause, and what to ask" },
       { side: "tests:", img: "explore/laparoscopy", line: "Scans, cameras and blood tests, and what each one is for" },
       { side: "tss:", line: "Tampons, cups, and the signs to know" },
-      { side: "vulva:", line: "Burning or stinging outside, and the birth control question" }
+      { side: "vulva:", line: "Burning or stinging outside, and the birth control question" },
+      { side: "sexpain:", line: "Why it can hurt, and what helps. Opens after a short note" },
+      { side: "sti:", line: "Infections passed on during sex, and pelvic infection. Opens after a short note" }
     ]
   },
 
@@ -1747,6 +1906,13 @@ window.CONTENT = {
       ]},
       { id: "vulva", label: "Vulva pain", items: [
         { name: "Vulvodynia (vulval pain)", org: "NHS (UK)", url: "https://www.nhs.uk/conditions/vulvodynia/", for: "everyone", line: "What it feels like, what may cause it, and what can help.", pageDate: "Reviewed 16 Jan 2024" }
+      ]},
+      { id: "sex", label: "Sex, pain and infections", items: [
+        { name: "About chlamydia", org: "Centers for Disease Control and Prevention (CDC)", url: "https://www.cdc.gov/chlamydia/about/index.html", for: "everyone", line: "Signs, testing and treatment for a common STI.", pageDate: "31 Jan 2025" },
+        { name: "About pelvic inflammatory disease", org: "CDC", url: "https://www.cdc.gov/pid/about/index.html", for: "everyone", line: "What PID is, its signs, and how to lower the risk.", pageDate: "13 Dec 2023" },
+        { name: "Vaginismus", org: "NHS (UK)", url: "https://www.nhs.uk/conditions/vaginismus/", for: "everyone", line: "When the vagina tightens on its own, and how it is treated.", pageDate: "Reviewed 13 May 2024" },
+        { name: "love is respect", org: "love is respect (US)", url: "https://www.loveisrespect.org/", for: "teens", line: "Help for young people worried about a relationship. Call, text or chat.", pageDate: "Checked 21 Dec 2026" },
+        { name: "Childhelp National Child Abuse Hotline", org: "Childhelp (US)", url: "https://www.childhelphotline.org/", for: "everyone", line: "For anyone worried about or affected by child abuse. Call, text or chat.", pageDate: "Checked 21 Dec 2026" }
       ]}
     ]
   },
