@@ -202,6 +202,8 @@ footer .copy{font-size:11px;margin-top:6px;opacity:.8}
 .born .wide .fig{aspect-ratio:736/452}
 .born .wide .fig img{inset:4px;width:calc(100% - 8px);height:calc(100% - 8px)}
 .born .med{color:var(--muted);font-size:16px;margin-bottom:10px}
+.gatebtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+a.tel{white-space:nowrap;font-weight:650;color:var(--accent)}
 .urgentline{background:var(--urgent-soft);border-left:4px solid var(--urgent);border-radius:10px;padding:10px 14px;margin:12px 0 0;font-weight:600}
 .born .credit{font-size:13px;color:var(--muted);margin-top:24px}
 .born .credit a{color:var(--ink)}
@@ -349,7 +351,7 @@ main.enter>*{animation:rise .28s ease both}
   // State lives only in memory. Nothing is stored or sent anywhere.
   // 6 Dec 2026: the age choice was removed. Everyone gets the 14 to 18 version.
   // The 11 to 13 text is still in content.js (the "younger" fields) but is not shown.
-  const S = { age:"older", q:0, ans:{}, checked:new Set(), places:new Set(), card:0, days:"", pain:0, topic:null, side:null, cycle:null, pick:null, cond:null, exMode:"find", exFind:"endometrioma", exType:"us", exOpen:new Set(), say:{}, horm:null, bc:null, chk:{} };
+  const S = { age:"older", q:0, ans:{}, checked:new Set(), places:new Set(), card:0, days:"", pain:0, topic:null, side:null, cycle:null, pick:null, cond:null, exMode:"find", exFind:"endometrioma", exType:"us", exOpen:new Set(), say:{}, horm:null, bc:null, chk:{}, sexOk:false };
   const $ = id => document.getElementById(id);
   const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const research = (key) => {
@@ -584,7 +586,7 @@ main.enter>*{animation:rise .28s ease both}
         <button class="btn btn-primary" type="button" data-side="topics:">${esc(C.end.topics)}</button>
         <button class="btn btn-ghost" type="button" id="restart">${esc(C.end.restart)}</button></div>`;
     }, bind(el){
-      el.querySelector("#restart").onclick=()=>{S.age="older";S.q=0;S.ans={};S.checked.clear();S.places.clear();S.card=0;S.days="";S.pain=0;S.topic=null;S.side=null;S.cycle=null;S.cond=null;S.pick=null;S.exMode="find";S.exFind="endometrioma";S.exType="us";S.exOpen.clear();S.say={};S.horm=null;S.bc=null;S.chk={};idx=0;go(0);};
+      el.querySelector("#restart").onclick=()=>{S.age="older";S.q=0;S.ans={};S.checked.clear();S.places.clear();S.card=0;S.days="";S.pain=0;S.topic=null;S.side=null;S.cycle=null;S.cond=null;S.pick=null;S.exMode="find";S.exFind="endometrioma";S.exType="us";S.exOpen.clear();S.say={};S.horm=null;S.bc=null;S.chk={};S.sexOk=false;idx=0;go(0);};
     }}
   ].filter(s=>s.id!=="voices" || (C.voices.stories||[]).length);
 
@@ -810,6 +812,35 @@ main.enter>*{animation:rise .28s ease both}
       <section class="panel"><h3>${esc(V.todo.heading)}</h3>${bullets(V.todo.items)}</section>
       ${trusted("vulva")}${research("vulva")}</div>`;
   }
+  // Pages that talk about sex open only after a tap on a gentle note (S.sexOk).
+  // The safety lines show both before and after the tap.
+  // Phone numbers become tap-to-call links that never break across lines.
+  const telLine = l => esc(l).replace(/\b(\d{3})-(\d{3})-(\d{4})\b/g, (m,x,y,z)=>`<a class="tel" href="tel:+1${x}${y}${z}">${m}</a>`);
+  const sexSafe = () => { const N=C.sexNote; return `<section class="panel"><h3>${esc(N.safeHeading)}</h3><ul>${N.safe.map(l=>`<li>${telLine(l)}</li>`).join("")}</ul></section>`; };
+  function sexGate(heading){
+    const N=C.sexNote;
+    return `<div class="born">${topicsBack()}<h2>${esc(heading)}</h2>
+      <section class="panel"><h3>${esc(N.heading)}</h3>${lines(N.lines)}
+        <div class="gatebtns"><button class="btn btn-primary" type="button" data-sexok="1">${esc(N.open)}</button>
+        <button class="btn btn-ghost" type="button" data-side="topics:">${esc(N.back)}</button></div></section>
+      ${sexSafe()}</div>`;
+  }
+  function sexpainPage(){
+    const X=C.sexpain; if(!S.sexOk) return sexGate(X.heading);
+    return `<div class="born">${topicsBack()}<h2>${esc(X.heading)}</h2>${lines(X.intro)}
+      ${part(X.common)}${part(X.where)}${part(X.tight)}
+      <section><h3>${esc(X.endo.heading)}</h3>${bullets(X.endo.lines)}<p>${sideLink("endo:")} ${sideLink("vulva:")} ${sideLink("sti:")}</p></section>
+      <section class="panel"><h3>${esc(X.todo.heading)}</h3>${bullets(X.todo.items)}</section>
+      ${sexSafe()}${trusted("sex")}${research("sexpain")}</div>`;
+  }
+  function stiPage(){
+    const X=C.sti; if(!S.sexOk) return sexGate(X.heading);
+    return `<div class="born">${topicsBack()}<h2>${esc(X.heading)}</h2>${lines(X.intro)}
+      ${part(X.signs)}${part(X.test)}${part(X.protect)}${part(X.pid)}
+      <section class="panel"><h3>${esc(X.todo.heading)}</h3>${bullets(X.todo.items)}</section>
+      <p>${sideLink("sexpain:")}</p>
+      ${sexSafe()}${trusted("sex")}${research("sti")}</div>`;
+  }
   const defList = a => `<dl class="defs">${a.map(x=>`<dt>${esc(x.name)}</dt><dd>${esc(x.line)}</dd>`).join("")}</dl>`;
   function hormAnswer(c){
     const H=C.hormones, L=H.labels;
@@ -943,7 +974,9 @@ main.enter>*{animation:rise .28s ease both}
     born: { label:()=>C.born.link, render:id=>{ const t=C.born.types.find(x=>x.id===id); return t?bornType(t):bornList(); } },
     endo: { label:()=>C.endoPics.link, render:()=>endoPage() },
     tss: { label:()=>C.tss.link, render:()=>tssPage() },
-    vulva: { label:()=>C.vulva.link, render:()=>vulvaPage() }
+    vulva: { label:()=>C.vulva.link, render:()=>vulvaPage() },
+    sexpain: { label:()=>C.sexpain.link, render:()=>sexpainPage() },
+    sti: { label:()=>C.sti.link, render:()=>stiPage() }
   };
   // "page:id" opens a side page, for example "born:didelphys" or "endo:".
   function openSide(key){
@@ -953,6 +986,7 @@ main.enter>*{animation:rise .28s ease both}
   }
   function bindLinks(el){
     el.querySelectorAll("[data-side]").forEach(b=>b.onclick=()=>openSide(b.dataset.side));
+    el.querySelectorAll("[data-sexok]").forEach(b=>b.onclick=()=>{ S.sexOk=true; openSide(S.side.page+":"); });
     el.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{ S.exMode=b.dataset.mode; if(S.exMode==="type"&&S.exType==="cam"&&S.age!=="older") S.exType="us"; go(0); $("exPick").focus(); });
     const pk=el.querySelector("#exPick"); if(pk) pk.onchange=()=>{ if(S.exMode==="type") S.exType=pk.value; else S.exFind=pk.value; go(0); $("exPick").focus(); };
     el.querySelectorAll("[data-tell]").forEach(b=>b.onclick=()=>{
