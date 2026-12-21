@@ -24,7 +24,7 @@ const SECTIONS = [
   ["painPage", "Topic: Period pain"], ["periods", "Topic: Early and late periods"], ["endoPics", "Topic: What endo looks like"],
   ["gut", "Topic: Gut, bowel and diaphragm"], ["born", "Topic: Born with differences"], ["pmos", "Topic: PMOS (PCOS)"],
   ["fibroids", "Topic: Fibroids"], ["adeno", "Topic: Adenomyosis"], ["hormones", "Topic: Hormones"],
-  ["bc", "Topic: Birth control"], ["tests", "Topic: Tests and procedures"], ["explore", "Topic: Look inside (image explorer)"],
+  ["bc", "Topic: Birth control"], ["tss", "Topic: Toxic shock syndrome"], ["vulva", "Topic: Vulva pain"], ["tests", "Topic: Tests and procedures"], ["explore", "Topic: Look inside (image explorer)"],
   ["check", "Myth or fact questions (end of each topic page)"], ["glossary", "Tap-to-define words"], ["quoteSources", "Where the quotes come from"],
   ["resources", "Learn more (trusted links)"], ["about", "About page"], ["end", "Last screen"]
 ];

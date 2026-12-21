@@ -642,6 +642,9 @@ main.enter>*{animation:rise .28s ease both}
       <section><h3>${esc(W.heading)}</h3><p>${esc(W.intro)}</p><ul class="nums">${W.list.map(x=>`<li><span>${esc(x.place)}</span><b>${esc(x.n)}</b></li>`).join("")}</ul>
         <div style="margin-top:12px">${zoom(W.img,W.alt,"endo","2195/1682")}</div><p class="muted" style="margin-top:6px">${esc(W.note)}</p></section>
       <section class="panel"><h3>${esc(E.know.heading)}</h3>${bullets(E.know.lines)}</section>
+      <section><h3>${esc(E.treat.heading)}</h3>${bullets(E.treat.lines)}
+        <p style="margin-top:10px">${esc(E.treat.more)} ${C.bc.off?"":sideLink("bc:")} ${sideLink("pain:")}</p></section>
+      <section class="panel"><h3>${esc(E.todo.heading)}</h3>${bullets(E.todo.items)}</section>
       ${trusted("endo")}${research("endoPics")}${credit(E)}</div>`;
   }
   const topicsBack = () => `<button class="lnk" type="button" data-side="topics:">‹ ${esc(C.topics.back)}</button>`;
@@ -791,6 +794,22 @@ main.enter>*{animation:rise .28s ease both}
       <section class="panel"><h3>${esc(P.todo.heading)}</h3>${bullets(P.todo.items)}</section>
       ${trusted("pain")}${research("painPage")}${credit(P)}</div>`;
   }
+  function tssPage(){
+    const T=C.tss;
+    return `<div class="born">${topicsBack()}<h2>${esc(T.heading)}</h2>${lines(T.intro)}
+      ${part(T.who)}${part(T.safe)}${part(T.signs)}${part(T.after)}
+      <section class="panel"><h3>${esc(T.todo.heading)}</h3>${bullets(T.todo.items)}</section>
+      ${trusted("tss")}${research("tss")}</div>`;
+  }
+  function vulvaPage(){
+    const V=C.vulva, H=V.hormones;
+    return `<div class="born">${topicsBack()}<h2>${esc(V.heading)}</h2>${lines(V.intro)}
+      ${part(V.feel)}${part(V.common)}${part(V.cause)}
+      <section><h3>${esc(H.heading)}</h3>${bullets(H.lines)}<p style="margin-top:10px">${esc(H.ask)}</p>${C.bc.off?"":`<p>${sideLink("bc:")}</p>`}</section>
+      ${part(V.helps)}
+      <section class="panel"><h3>${esc(V.todo.heading)}</h3>${bullets(V.todo.items)}</section>
+      ${trusted("vulva")}${research("vulva")}</div>`;
+  }
   const defList = a => `<dl class="defs">${a.map(x=>`<dt>${esc(x.name)}</dt><dd>${esc(x.line)}</dd>`).join("")}</dl>`;
   function hormAnswer(c){
     const H=C.hormones, L=H.labels;
@@ -922,7 +941,9 @@ main.enter>*{animation:rise .28s ease both}
     topics: { label:()=>C.topics.link, render:()=>topicsPage() },
     pmos: { label:()=>C.pmos.link, render:()=>pmosPage() },
     born: { label:()=>C.born.link, render:id=>{ const t=C.born.types.find(x=>x.id===id); return t?bornType(t):bornList(); } },
-    endo: { label:()=>C.endoPics.link, render:()=>endoPage() }
+    endo: { label:()=>C.endoPics.link, render:()=>endoPage() },
+    tss: { label:()=>C.tss.link, render:()=>tssPage() },
+    vulva: { label:()=>C.vulva.link, render:()=>vulvaPage() }
   };
   // "page:id" opens a side page, for example "born:didelphys" or "endo:".
   function openSide(key){

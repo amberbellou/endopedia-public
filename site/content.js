@@ -17,7 +17,26 @@ window.CONTENT = {
       { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden pain, often on one side, that can come and go, usually with nausea and vomiting." },
       { "cite": "Centers for Disease Control and Prevention (US). About Heavy Menstrual Bleeding.", "url": "https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html", "supports": "Signs of heavy bleeding: soaking through pads or tampons every hour for several hours, periods longer than 7 days, and large clots." },
       { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 785: Screening and Management of Bleeding Disorders in Adolescents With Heavy Menstrual Bleeding. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31441825/", "supports": "How heavy bleeding in teens is checked, and when it is an emergency." },
-      { "cite": "NHS (UK). Stroke: symptoms.", "url": "https://www.nhs.uk/conditions/stroke/symptoms/", "supports": "Weakness on one side, trouble speaking and sudden severe headache need an emergency call." }
+      { "cite": "NHS (UK). Stroke: symptoms.", "url": "https://www.nhs.uk/conditions/stroke/symptoms/", "supports": "Weakness on one side, trouble speaking and sudden severe headache need an emergency call." },
+      { "cite": "US Food and Drug Administration. The Facts on Tampons and Tampon Safety (content current as of 15 Sep 2026).", "url": "https://www.fda.gov/consumers/consumer-updates/facts-tampons-and-how-use-them-safely", "supports": "Signs of toxic shock syndrome during or soon after a period need medical help right away." }
+    ],
+    // Toxic shock syndrome and vulva pain pages, added 21 Dec 2026. Every line on
+    // those pages was checked against the text of these sources. Reed 2013 and
+    // Schlievert 2020: abstract only (full text would not download).
+    "tss": [
+      { "cite": "US Food and Drug Administration. The Facts on Tampons and Tampon Safety (content current as of 15 Sep 2026).", "url": "https://www.fda.gov/consumers/consumer-updates/facts-tampons-and-how-use-them-safely", "supports": "TSS is rare. The signs, what to do, using the lowest absorbency, and changing tampons every 4 to 8 hours." },
+      { "cite": "NHS (UK). Toxic shock syndrome (reviewed 6 Jun 2023).", "url": "https://www.nhs.uk/conditions/toxic-shock-syndrome/", "supports": "It can happen with tampons or menstrual cups. Take it out and say you were using one. The chance is higher if you have had it before." },
+      { "cite": "Atchade E et al. (2024). Toxic Shock Syndrome: A Literature Review. Antibiotics (Basel).", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10812596/", "supports": "Period-related TSS mostly affects healthy young women (middle age 18 in 102 cases in France). Tampons help the bacteria make the toxin, and cups have been linked too. Cases fell after tampons changed in the 1980s. Deaths are rare." },
+      { "cite": "Schlievert PM, Davis CC (2020). Device-Associated Menstrual Toxic Shock Syndrome. Clin Microbiol Rev.", "url": "https://pubmed.ncbi.nlm.nih.gov/32461307/", "supports": "Tampon use is a known risk, which led to the warning labels in tampon boxes. Cases still happen." }
+    ],
+    "vulva": [
+      { "cite": "Schlaeger JM et al. (2023). Evaluation and Treatment of Vulvodynia: State of the Science. J Midwifery Womens Health.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107324/", "supports": "About 7% of US women have it. Pain for 3 months or more, what it feels like, what sets it off, and being mistaken for an infection. Doctors ask if the pain started on the combined pill." },
+      { "cite": "Vasileva P et al. (2020). Aetiology, diagnosis, and clinical management of vulvodynia. Prz Menopauzalny.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7258372/", "supports": "It affects girls and women of any age, and the cause is unknown. For some it started with a hormone change, such as starting birth control pills. Gentle care, CBT, physical therapy and creams. Ordinary pain pills have not proven helpful." },
+      { "cite": "Bouchard C et al. (2002). Use of oral contraceptive pills and vulvar vestibulitis: a case-control study. Am J Epidemiol.", "url": "https://pubmed.ncbi.nlm.nih.gov/12142260/", "supports": "In 138 women with vulva pain and 309 without, pain was more common in pill users, more so if they started before 16, and with pills lower in estrogen and stronger in progestin." },
+      { "cite": "Reed BD et al. (2013). Oral contraceptive use and risk of vulvodynia: a population-based longitudinal study. BJOG.", "url": "https://pubmed.ncbi.nlm.nih.gov/23937077/", "supports": "In 906 women, taking the pill did not raise the chance of getting vulvodynia later." },
+      { "cite": "Burrows LJ, Goldstein AT (2013). The treatment of vestibulodynia with topical estradiol and testosterone. Sex Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4184715/", "supports": "Combined pills lower free testosterone. In 50 women whose pain began on the combined pill, stopping it and using a hormone cream lowered the pain. The study was small and had no comparison group." },
+      { "cite": "Hersh JE (2018). Vulvodynia in adolescents: presentation, diagnosis and treatment options. Curr Opin Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/30153128/", "supports": "Vulvodynia can start in the teen years. There is little research in teens." },
+      { "cite": "NHS (UK). Vulvodynia (vulval pain) (reviewed 16 Jan 2024).", "url": "https://www.nhs.uk/conditions/vulvodynia/", "supports": "Changes in hormones such as estrogen are one possible link. Self-care tips, including pads instead of tampons." }
     ],
     "painPage": [
       { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden pain, often on one side, that can come and go, usually with nausea and vomiting." },
@@ -171,7 +190,12 @@ window.CONTENT = {
       {
         "cite": "Becker CM et al. (2022). ESHRE guideline: endometriosis. Hum Reprod Open.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/",
-        "supports": "A normal scan does not rule out endo, especially on the surface."
+        "supports": "A normal scan does not rule out endo, especially on the surface. For teens: pain medicines; the pill, patch, ring or progestin medicines (including the hormonal IUD) as first hormone treatment; stronger hormone medicines for up to a year with add-back if those fail; surgery by an experienced surgeon; hormone medicine after surgery, because pain often comes back without it."
+      },
+      {
+        "cite": "Sachedina A, Todd N (2020). Dysmenorrhea, Endometriosis and Chronic Pelvic Pain in Adolescents. J Clin Res Pediatr Endocrinol.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053437/",
+        "supports": "Endo is a chronic disease. Most hormone treatments work by lightening or stopping periods, and treatment should not wait for an exam or tests. Stronger hormone medicines can lower bone density, so add-back is given. Teens should be offered support for school and mental health."
       }
     ],
     "born": [
@@ -546,6 +570,31 @@ window.CONTENT = {
         "In the same study, clear spots were the most common, and they were the ones linked to pain. They are easy to miss.",
         "The amount of endo does not tell you how much pain someone has.",
         "A scan can look normal even when you have endo."
+      ]
+    },
+    // What doctors can do. Every line is from the ESHRE 2022 teen recommendations or Sachedina and Todd 2020 (see sources.endoPics). No doses.
+    treat: {
+      heading: "What doctors can do",
+      lines: [
+        "Endo is a long-term condition, but treatment can ease the pain.",
+        "Treatment can start based on your symptoms. You do not need surgery first.",
+        "Pain medicines like ibuprofen can help.",
+        "Hormone medicines are the main treatment. They lighten or stop periods.",
+        "For teens, doctors start with the pill, patch or ring, or a progestin-only pill, shot or hormonal IUD.",
+        "If those do not help, there are stronger hormone medicines. Teens use them for up to a year, with extra hormone to protect their bones.",
+        "Keyhole surgery can remove endo. It should be done by a surgeon who knows endo well.",
+        "Pain can come back after surgery, more often without hormone medicine afterwards.",
+        "Support for your feelings and for school is part of treatment too."
+      ],
+      more: "More on these:"
+    },
+    todo: {
+      heading: "What you can do",
+      items: [
+        "Keep track of your pain, so you can tell if a treatment helps.",
+        "If a treatment is not helping, or the side effects bother you, go back. There are other options.",
+        "Ask: \"What are my choices, and what side effects should I watch for?\"",
+        "Do not stop a medicine on your own. Ask your doctor first."
       ]
     },
     credit: "Organ and side view drawings: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped or with labels added by Arnold Reinhold. Adhesion drawing: Macpherson B et al. (2026), Human Reproduction Update, made in BioRender by E. Greaves, CC BY 4.0, cropped. Surgery photos: Leibetseder A et al. (2022), Multimedia Tools and Applications, CC BY 4.0, cropped.",
@@ -1444,6 +1493,134 @@ window.CONTENT = {
     ]
   },
 
+  // Toxic shock syndrome, added 21 Dec 2026. DRAFT: not medically reviewed.
+  // Sources: sources.tss (FDA, NHS, Atchade 2024, Schlievert 2020).
+  tss: {
+    link: "Toxic shock syndrome",
+    heading: "Toxic shock syndrome (TSS)",
+    intro: ["TSS is rare, but it is an emergency.", "It is caused by a poison (toxin) that some bacteria make. It can happen with tampons or menstrual cups."],
+    who: {
+      heading: "Who gets it",
+      lines: [
+        "Period-related TSS mostly happens to healthy teens and young women.",
+        "A tampon can help these bacteria grow and make the toxin.",
+        "It has also happened with menstrual cups.",
+        "It is much rarer than in the 1980s, after tampons were changed. But it still happens."
+      ]
+    },
+    safe: {
+      heading: "Using tampons and cups safely",
+      lines: [
+        "Use the lowest absorbency you need.",
+        "If one tampon can stay in for 8 hours without leaking, it may be too absorbent. Try a lighter one.",
+        "Change each tampon every 4 to 8 hours. Never leave one in for more than 8 hours.",
+        "If you will sleep more than 8 hours, use a pad at night.",
+        "Do not leave a cup in longer than its instructions say.",
+        "Wash your hands, and follow the instructions that come with tampons and cups."
+      ]
+    },
+    signs: {
+      heading: "Signs of TSS",
+      lines: [
+        "A sudden high fever, usually 102°F (about 39°C) or more",
+        "Throwing up or diarrhea",
+        "Feeling dizzy, fainting, or feeling like you will faint when you stand up",
+        "A rash that looks like a sunburn",
+        "Muscle aches, or feeling confused"
+      ],
+      urgent: "If you get these signs during your period or soon after, take out the tampon or cup and get medical help right away. Tell them you were using one. Do not drive yourself."
+    },
+    after: {
+      heading: "If it happens",
+      lines: [
+        "Doctors treat it in the hospital.",
+        "With quick care, most people with period-related TSS get better.",
+        "If you have had TSS before, your chance of getting it again is higher. Ask your doctor what is safe to use for your periods."
+      ]
+    },
+    todo: {
+      heading: "What you can do",
+      items: [
+        "Keep track of when you put a tampon in.",
+        "Read the leaflet in the tampon box. It has the TSS warning.",
+        "Learn the signs, and tell an adult if you suddenly feel very sick during your period."
+      ]
+    }
+  },
+
+  // Vulva pain (vulvodynia), added 21 Dec 2026. DRAFT: not medically reviewed.
+  // Sources: sources.vulva. The birth control part gives both sides on purpose:
+  // some studies found a link with the combined pill and a large one did not.
+  vulva: {
+    link: "Vulva pain",
+    heading: "Vulva pain (vulvodynia)",
+    intro: [
+      "The vulva is the outside part: the lips and the opening of the vagina.",
+      "Vulvodynia is pain there that lasts 3 months or more, when doctors cannot find another cause, like an infection or a skin problem."
+    ],
+    feel: {
+      heading: "What it can feel like",
+      lines: [
+        "Burning, stinging, itching, or feeling raw",
+        "It can hurt all the time, or only when something touches the vulva.",
+        "A tampon, tight pants, sitting for a long time, or sex can set it off.",
+        "For some, it starts the first time they try a tampon.",
+        "It is often mistaken for an infection that keeps coming back, even when the tests are negative."
+      ]
+    },
+    common: {
+      heading: "How common",
+      lines: [
+        "About 7 in 100 women in the US have it.",
+        "It can start at any age, including the teen years.",
+        "Many doctors do not know it well, so it can take a while to get a name for it."
+      ]
+    },
+    cause: {
+      heading: "What causes it",
+      lines: [
+        "Doctors do not know the exact cause yet.",
+        "It has been linked to past infections, allergies, and problems with the pelvic floor muscles.",
+        "The pain seems to come from nerves that have become extra sensitive."
+      ]
+    },
+    hormones: {
+      heading: "Hormones and birth control",
+      lines: [
+        "Changes in hormones may play a part. For some people, the pain started with a hormone change, like starting birth control pills, having a baby, or menopause.",
+        "Most studies looked at combined pills, which have estrogen and progestin. Less is known about other kinds.",
+        "One idea: combined pills lower the testosterone your body can use, and glands at the opening of the vagina rely on it.",
+        "Some studies found vulva pain was more common in people who took the pill, more so if they started before age 16.",
+        "One study found the risk looked higher with pills lower in estrogen and stronger in progestin.",
+        "But a study that followed more than 900 women found no link.",
+        "So doctors are still studying this. No pill has been proven to be the \"wrong\" one.",
+        "In a small study of 50 women whose pain began on the combined pill, stopping it and using a hormone cream on the area lowered the pain. More research is needed."
+      ],
+      ask: "If your vulva pain started after you began a combined pill, patch or ring, tell your doctor. Do not stop it on your own, especially if you use it for endo or to prevent pregnancy. Ask what other options there are."
+    },
+    helps: {
+      heading: "What can help",
+      lines: [
+        "Gentle care: loose cotton underwear, mild soap or just water, and no perfumed products on the vulva",
+        "Pads instead of tampons during your period",
+        "Physical therapy for the pelvic floor muscles",
+        "A talking therapy called CBT, which lowered pain in studies",
+        "A numbing cream, or medicines for nerve pain",
+        "Ordinary pain pills like ibuprofen have not been shown to help.",
+        "What works is different for each person. It can take a few tries."
+      ]
+    },
+    todo: {
+      heading: "What you can do",
+      items: [
+        "You do not have to put up with pain in your vulva. Tell a doctor.",
+        "Say where it hurts, what it feels like, and what sets it off.",
+        "Say when it started, and whether it began after a new medicine, like birth control.",
+        "Ask: \"Could this be vulvodynia?\" If your doctor is not sure, ask to see someone who knows it well."
+      ]
+    }
+  },
+
   // The Topics page lists every picture page. Add a line here for each new one.
   topics: {
     link: "Topics",
@@ -1456,7 +1633,7 @@ window.CONTENT = {
       { side: "explore:", img: "explore/omma-us", line: "Ultrasound, MRI, CT, X-ray and more. Can you spot it?", ages: "all" },
       { side: "periods:", img: "explore/typical-uterus", line: "What is usual, and when to get checked", ages: "all" },
       { side: "pain:", img: "pain/nerves", line: "Why it hurts, what helps, and when to ask for more", ages: "all" },
-      { side: "endo:", img: "endo/organs", line: "The four kinds, adhesions, and where it can be" },
+      { side: "endo:", img: "endo/organs", line: "The four kinds, where it can be, and what doctors can do" },
       { side: "born:", img: "born/didelphys-1", line: "Ways a uterus or vagina can form differently" },
       { side: "gut:", img: "endo/adhesions", line: "Gut symptoms, bowel adhesions, diaphragm endo" },
       { side: "pmos:", img: "pmos/ovary", line: "Irregular periods, acne and extra hair" },
@@ -1464,7 +1641,9 @@ window.CONTENT = {
       { side: "fibroids:", img: "uterus/fibroid-drawing", line: "Growths of muscle in the uterus" },
       { side: "hormones:", img: "hormones/cycle", line: "Who does what, and what \"estrogen dominance\" means" },
       { side: "bc:", img: "bc/pills", line: "What each kind can help, what it can cause, and what to ask" },
-      { side: "tests:", img: "explore/laparoscopy", line: "Scans, cameras and blood tests, and what each one is for" }
+      { side: "tests:", img: "explore/laparoscopy", line: "Scans, cameras and blood tests, and what each one is for" },
+      { side: "tss:", line: "Tampons, cups, and the signs to know" },
+      { side: "vulva:", line: "Burning or stinging outside, and the birth control question" }
     ]
   },
 
@@ -1508,6 +1687,7 @@ window.CONTENT = {
       "You faint or feel like you might",
       "Chest pain or trouble breathing",
       "Soaking through a pad or tampon every hour for 2 hours or more, or heavy bleeding that makes you dizzy, faint or short of breath",
+      "A sudden high fever, throwing up, dizziness, or a rash like a sunburn while using a tampon or cup, or soon after your period. Take it out first",
       "Sudden weakness on one side, trouble speaking, or a sudden, very bad headache",
       "You feel hopeless or think about hurting yourself (call or text 988 in the US)"
     ],
@@ -1559,6 +1739,14 @@ window.CONTENT = {
         { name: "Müllerian anomalies", org: "Children's Hospital Colorado", url: "https://www.childrenscolorado.org/conditions-and-advice/conditions-and-symptoms/conditions/mullerian-anomalies/", for: "everyone", line: "How the uterus and vagina can form differently, including having two uteruses.", pageDate: "Checked 24 Nov 2026 (no page date)" },
         { name: "A teen's story: a double uterus", org: "Yale Medicine", url: "https://www.yalemedicine.org/news/mullerian-anomalies-ohvira", for: "teens", line: "A true story of a teen with a double uterus and very painful periods.", pageDate: "Checked 24 Nov 2026" },
         { name: "MRKH", org: "Center for Young Women's Health, Boston Children's Hospital", url: "https://youngwomenshealth.org/guides/mrkh/", for: "teens", line: "For girls born without a uterus, or with a very small one.", pageDate: "Checked 24 Nov 2026" }
+      ]},
+      // These two topics were opened and checked on 21 Dec 2026.
+      { id: "tss", label: "Toxic shock syndrome", items: [
+        { name: "The facts on tampons and tampon safety", org: "US Food and Drug Administration (FDA)", url: "https://www.fda.gov/consumers/consumer-updates/facts-tampons-and-how-use-them-safely", for: "everyone", line: "How to use tampons safely, and the signs of TSS.", pageDate: "Content current as of 15 Sep 2026" },
+        { name: "Toxic shock syndrome", org: "NHS (UK)", url: "https://www.nhs.uk/conditions/toxic-shock-syndrome/", for: "everyone", line: "The signs of TSS and what to do.", pageDate: "Reviewed 6 Jun 2023, next review was due Jun 2026" }
+      ]},
+      { id: "vulva", label: "Vulva pain", items: [
+        { name: "Vulvodynia (vulval pain)", org: "NHS (UK)", url: "https://www.nhs.uk/conditions/vulvodynia/", for: "everyone", line: "What it feels like, what may cause it, and what can help.", pageDate: "Reviewed 16 Jan 2024" }
       ]}
     ]
   },
