@@ -125,6 +125,7 @@ p{margin:0 0 14px}
 nav.foot{display:flex;gap:10px;justify-content:space-between;padding-top:22px}
 nav.foot .btn{flex:1}
 footer{color:var(--muted);font-size:13px;text-align:center;padding-top:18px}
+footer .copy{font-size:11px;margin-top:6px;opacity:.8}
 .theme{background:none;border:0;color:var(--muted);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline}
 .research{margin-top:16px;border-top:1px solid var(--line);padding-top:12px;font-size:15px}
 .research summary{cursor:pointer;font-weight:700;color:var(--accent)}
@@ -329,6 +330,7 @@ main.enter>*{animation:rise .28s ease both}
   </nav>
   <footer>
     <div id="disclaimer"></div>
+    <div class="copy" id="copyright"></div>
   </footer>
 </div>
 <div class="def hidden" id="def" role="status" aria-live="polite"><b id="defWord"></b><p id="defText"></p><button class="btn btn-ghost" id="defClose" type="button"></button></div>
@@ -366,6 +368,7 @@ main.enter>*{animation:rise .28s ease both}
 
   $("draft").textContent = C.meta.draftBanner;
   $("disclaimer").textContent = C.meta.disclaimer;
+  $("copyright").textContent = C.meta.copyright;
 
   const HERO = `<svg class="hero" viewBox="0 0 340 210" role="img" aria-label=""><circle class="c2" cx="250" cy="80" r="78"/><circle class="c1" cx="95" cy="120" r="86"/><circle class="c3" cx="285" cy="165" r="34"/>
 <g filter="drop-shadow(0 6px 10px rgba(60,20,40,.14))"><rect class="card" x="102" y="34" width="136" height="150" rx="18"/></g>
