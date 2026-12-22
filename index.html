@@ -359,6 +359,16 @@ main.enter>*{animation:rise .28s ease both}
     return `<details class="research"><summary>Read the research</summary><ul>${list.map(r=>
       `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.cite)}</a><span class="muted"> ${esc(r.supports)}</span></li>`).join("")}</ul></details>`;
   };
+  // Quiz result. A strong sign counts 4 for yes and 2 for sometimes. Other signs count 2 and 1.
+  // 4 or more says "get checked", so one strong yes is enough. PMOS signs are looked at apart from pain.
+  const resultOf = () => {
+    const said = C.checklist.items.filter(i=>S.checked.has(i.id));
+    const pain = said.filter(i=>!i.pmos), pmos = said.filter(i=>i.pmos);
+    const points = pain.reduce((n,i)=>n+(i.strong?4:2)/(S.ans[i.id]==="yes"?1:2),0);
+    const pmosText = pmos.some(i=>i.id==="gap") ? "gapText" : (pmos.length>1 ? "bothText" : "singleText");
+    const tier = !said.length ? "none" : (points>=4 || (pmos.length && pmosText!=="singleText") ? "check" : "few");
+    return { tier, pain, pmos, pmosText, onlyPmos: pmos.length>0 && !pain.length };
+  };
   const ageList = (o) => S.age === "younger" ? o.younger : o.older;
   // Patient quotes from published studies: words, who said them, and the study.
   const quotes = (list) => (list && list.length) ? `<div class="quotes">${list.map(x=>
@@ -435,18 +445,18 @@ main.enter>*{animation:rise .28s ease both}
     }},
 
     { id:"result", render(){
-      const R=C.result, items=C.checklist.items, k=S.checked.size, n=items.length;
-      const tier = k===0 ? R.none : (k<=2 ? R.few : R.many);
-      const list = items.filter(i=>S.checked.has(i.id));
+      const R=C.result, r=resultOf(), tier=R[r.tier];
+      const li = i=>`<li>${esc(i.text)}${S.ans[i.id]==="some"?` <span class="muted">(${esc(R.sometimes)})</span>`:""}</li>`;
+      const ul = (label,l)=>l.length?`<p style="margin:10px 0 0"><b>${esc(label)}</b></p><ul style="margin:6px 0 0;padding-left:20px">${l.map(li).join("")}</ul>`:"";
+      const first=r.pain.filter(i=>i.strong&&S.ans[i.id]==="yes"), rest=r.pain.filter(i=>!first.includes(i));
       return `<h2>${esc(tier.heading)}</h2>
-        <div class="panel" style="text-align:center;margin-bottom:14px">
-          <div style="font-size:44px;font-weight:800;color:var(--accent);line-height:1">${k}<span style="font-size:22px;color:var(--muted)"> / ${n}</span></div>
-          <div class="muted">${esc(R.countLabel)}</div>
-        </div>
         <p>${esc(tier.text)}</p>
+        ${r.pain.length?`<p><button class="lnk" type="button" data-step="urgent">${esc(R.urgentLink)} ›</button></p>`:""}
         ${S.ans.long==="yes"||S.ans.long==="some"?`<p class="urgentline" style="margin-bottom:14px">${esc(R.bleed)}</p>`:""}
-        ${list.length?`<div class="panel"><b>${esc(R.listLabel)}</b><ul style="margin:6px 0 0;padding-left:20px">${list.map(i=>`<li>${esc(i.text)}${S.ans[i.id]==="some"?' <span class="muted">(sometimes)</span>':''}</li>`).join("")}</ul></div>`:""}
-        <p class="src" style="margin-top:14px">${esc(R.caveat)}</p>`;
+        ${r.pain.length?`<section class="panel" style="margin-bottom:14px"><h3 style="margin-top:0">${esc(R.pain.heading)}</h3><p style="margin:0">${esc(R.pain.text)}</p>${ul(R.first,first)}${ul(first.length?R.also:R.noticed,rest)}</section>`:""}
+        ${r.pmos.length?`<section class="panel" style="margin-bottom:14px"><h3 style="margin-top:0">${esc(R.pmos.heading)}</h3><p style="margin:0">${esc(R.pmos[r.pmosText])}</p>${ul(R.noticed,r.pmos)}<p style="margin:10px 0 0"><button class="lnk" type="button" data-side="pmos:">${esc(R.pmos.link)} ›</button></p></section>`:""}
+        <p class="src" style="margin-top:14px">${esc(R.caveat)}</p>
+        <details class="research"><summary>${esc(R.how.heading)}</summary><ul>${R.how.lines.map(l=>`<li>${esc(l)}</li>`).join("")}</ul></details>${research("result")}`;
     }},
 
     { id:"whatIs", render(){
@@ -505,7 +515,7 @@ main.enter>*{animation:rise .28s ease both}
       const items = C.checklist.items.filter(i=>S.checked.has(i.id));
       return `<h2>${esc(sc.heading)}</h2><p class="muted noprint">${esc(sc.intro)}</p>
         <div class="panel sym">
-          <p class="say">“${esc(sc.say)}”</p>
+          <p class="say">“${esc(resultOf().onlyPmos?sc.sayPmos:sc.say)}”</p>
           <b>What I have noticed</b>
           ${items.length ? `<ul>${items.map(i=>`<li>${esc(i.card)}${S.ans[i.id]==="some"?" (sometimes)":""}</li>`).join("")}</ul>` : `<p class="muted">${esc(sc.noneYet)}</p>`}
           ${S.places.size ? `<b>Where it hurts</b><ul>${[...S.places].map(p=>`<li>${esc(p)}</li>`).join("")}</ul>` : ``}
@@ -526,7 +536,7 @@ main.enter>*{animation:rise .28s ease both}
       return `<h2>${esc(w.heading)}</h2>
         <div class="people">${w.people.map(p=>`<div class="panel"><b>${esc(p.who)}</b>${esc(p.how)}</div>`).join("")}</div>
         <div class="panel" style="margin-top:14px;background:var(--accent-soft);border-color:transparent"><b>${esc(w.comfortHeading)}</b><ul style="margin:6px 0 0;padding-left:20px">${w.comfort.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>
-        <p style="margin-top:16px;font-weight:600">${esc(w.starterLabel)}</p><p class="lead">${esc(w.starter)}</p>`;
+        <p style="margin-top:16px;font-weight:600">${esc(w.starterLabel)}</p><p class="lead">${esc(resultOf().onlyPmos?w.starterPmos:w.starter)}</p>`;
     }},
 
     { id:"urgent", render(){
