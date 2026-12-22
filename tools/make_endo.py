@@ -30,6 +30,7 @@ def main():
         webp(adh, "adhesions", (770, 42, 829, 858))
     webp(os.path.join(SRC, "endo-blausen.png"), "organs", (650, 0, 2340, 2280), 1200)
     webp(os.path.join(SRC, "anat-side.png"), "side", None, 1600)
+    webp(os.path.join(SRC, "anat-front.png"), "typical", (640, 220, 1340, 970), 1200)  # typical uterus, outer labels cropped off
     print(len(os.listdir(OUT)), "pictures in site/img/endo")
 
 if __name__ == "__main__":
