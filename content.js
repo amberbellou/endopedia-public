@@ -72,7 +72,9 @@ window.CONTENT = {
       { "cite": "NHS (UK). Vaginismus (reviewed 13 May 2024).", "url": "https://www.nhs.uk/conditions/vaginismus/", "supports": "What it is, what is linked to it, and how it is treated." },
       { "cite": "NHS (UK). Pelvic inflammatory disease (reviewed 17 Dec 2025).", "url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/", "supports": "PID can cause pain felt deep inside during sex." },
       { "cite": "Office on Women's Health (US). Sexual assault and rape (updated 15 Feb 2021).", "url": "https://www.womenshealth.gov/relationships-and-safety/sexual-assault-and-rape", "supports": "If you have been sexually assaulted, it is not your fault." },
-      { "cite": "CDC. About sexual violence (reviewed 26 Oct 2026).", "url": "https://www.cdc.gov/sexual-violence/about/index.html", "supports": "The RAINN National Sexual Assault Hotline number." }
+      { "cite": "CDC. About sexual violence (reviewed 26 Oct 2026).", "url": "https://www.cdc.gov/sexual-violence/about/index.html", "supports": "The RAINN National Sexual Assault Hotline number." },
+      { "cite": "World Health Organization (2018). United Nations agencies call for ban on virginity testing.", "url": "https://www.who.int/news/item/17-10-2018-united-nations-agencies-call-for-ban-on-virginity-testing", "supports": "No exam can show whether someone has had sex. These tests have no scientific basis." },
+      { "cite": "Nemours KidsHealth. Virginity and tampons, for teens (reviewed Oct 2024).", "url": "https://www.nemours.org/kidshealth/teens/articles/virgin.html", "supports": "Using a tampon does not change whether you are a virgin." }
     ],
     "sti": [
       { "cite": "CDC. About chlamydia (31 Jan 2025).", "url": "https://www.cdc.gov/chlamydia/about/index.html", "supports": "How it spreads, that it often has no signs, the signs when there are some, that it can be cured, finishing the medicine, and yearly tests under 25." },
@@ -80,7 +82,45 @@ window.CONTENT = {
       { "cite": "NHS (UK). Pelvic inflammatory disease (reviewed 17 Dec 2025).", "url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/", "supports": "PID affects the womb, tubes and ovaries. Antibiotics for 2 weeks. When to get help right away." },
       { "cite": "CDC (2021). Sexually Transmitted Infections Treatment Guidelines: Pelvic inflammatory disease.", "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm", "supports": "Signs are often mild or missing, and testing and treating chlamydia and gonorrhea lowers the risk of PID." },
       { "cite": "CDC (2021). Sexually Transmitted Infections Treatment Guidelines: Adolescents.", "url": "https://www.cdc.gov/std/treatment-guidelines/adolescents.htm", "supports": "Some STIs are most common in teens and young adults. All 50 states let minors consent to STI care, some let doctors tell parents, and insurance letters can show a visit. HPV vaccine through age 26." },
-      { "cite": "CDC. About sexual violence (reviewed 26 Oct 2026).", "url": "https://www.cdc.gov/sexual-violence/about/index.html", "supports": "The RAINN National Sexual Assault Hotline number." }
+      { "cite": "CDC. About sexual violence (reviewed 26 Oct 2026).", "url": "https://www.cdc.gov/sexual-violence/about/index.html", "supports": "The RAINN National Sexual Assault Hotline number." },
+      { "cite": "Office on Women's Health (US). Douching (updated 8 Dec 2026).", "url": "https://womenshealth.gov/a-z-topics/douching", "supports": "Douching does not prevent STIs and can raise the chance of getting one." }
+    ],
+    // Read on 22 Dec 2026 on the official pages. Studies: abstract, plus the parts we
+    // quote from the full text of Nickel 2025 and Teede 2023. ACOG 760 and Yuan 2025
+    // are used on other pages too and were read earlier.
+    "myths": [
+      { "cite": "ACOG Committee Opinion No. 760 (2018). Dysmenorrhea and Endometriosis in the Adolescent. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/30461694/", "supports": "Period pain that gets in the way of life should be checked." },
+      { "cite": "NHS (UK). Starting your periods (reviewed 5 Jan 2023).", "url": "https://www.nhs.uk/conditions/periods/starting-periods/", "supports": "A tampon cannot get lost inside you, and who can take it out if you cannot." },
+      { "cite": "Office on Women's Health (US). Physical activity and your menstrual cycle (updated 16 Feb 2021).", "url": "https://womenshealth.gov/getting-active/physical-activity-menstrual-cycle", "supports": "It is OK to exercise during your period, and some people who exercise often have less painful cramps." },
+      { "cite": "World Health Organization (2025). Endometriosis fact sheet.", "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis", "supports": "Endo can affect people from their first period on. There is no cure yet. A hysterectomy is not a cure, and some people still have symptoms after it." },
+      { "cite": "Leeners B et al. (2018). The effect of pregnancy on endometriosis: facts or fiction? Hum Reprod Update.", "url": "https://pubmed.ncbi.nlm.nih.gov/29471493/", "supports": "No evidence that pregnancy can be expected to make endo spots smaller or fewer. The studies were few and small." },
+      { "cite": "Teede HJ et al. (2023). International Evidence-based Guideline for Polycystic Ovary Syndrome. Hum Reprod.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10477934/", "supports": "People with PMOS (PCOS) should be told that pregnancy is often possible, with or without help." },
+      { "cite": "NHS (UK). Polyendocrine metabolic ovarian syndrome (PMOS) (reviewed 30 Jun 2026).", "url": "https://www.nhs.uk/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/", "supports": "PMOS can sometimes make it harder to get pregnant, usually because no egg comes out each month. There is no cure, but treatments help." },
+      { "cite": "Girum T, Wasie A (2018). Return of fertility after discontinuation of contraception: a systematic review and meta-analysis. Contracept Reprod Med.", "url": "https://pubmed.ncbi.nlm.nih.gov/30062044/", "supports": "In 22 studies of 14,884 women who stopped birth control to get pregnant, 83 in 100 were pregnant within 12 months. How long they had used the pill made no clear difference." },
+      { "cite": "Todd N, Black A (2020). Contraception for Adolescents. J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053440/", "supports": "After the shot, it can take longer to get pregnant." },
+      { "cite": "CDC. HPV vaccine safety (6 Mar 2025).", "url": "https://www.cdc.gov/vaccine-safety/vaccines/hpv.html", "supports": "The CDC and FDA have not found proof that HPV vaccines cause problems with having children." },
+      { "cite": "CDC. HPV vaccination.", "url": "https://www.cdc.gov/hpv/vaccines/index.html", "supports": "The vaccine prevents cancers caused by HPV." },
+      { "cite": "US Food and Drug Administration. 6 Tip-offs to Rip-offs: Don't Fall for Health Fraud Scams (4 Mar 2021).", "url": "https://www.fda.gov/consumers/consumer-updates/6-tip-offs-rip-offs-dont-fall-health-fraud-scams", "supports": "The warning signs: one product for everything, personal stories, quick fixes, all natural, miracle cures and conspiracy theories. Some all natural products had hidden medicines in them. Reviews can be fake." },
+      { "cite": "US Federal Trade Commission. Common Health Scams (Nov 2024).", "url": "https://consumer.ftc.gov/articles/common-health-scams", "supports": "Pressure to act now is a warning sign. Ask a doctor first. Where to report." },
+      { "cite": "Cleveland Clinic. Vaginal steaming (19 Apr 2022).", "url": "https://health.clevelandclinic.org/vaginal-steaming", "supports": "No evidence for the claims. It can burn you and lead to infections. The steam does not reach the uterus. People have done it for centuries." },
+      { "cite": "Robert M (2019). Second-Degree Burn Sustained After Vaginal Steaming. J Obstet Gynaecol Can.", "url": "https://pubmed.ncbi.nlm.nih.gov/30366886/", "supports": "A report of one woman who was burned." },
+      { "cite": "Cleveland Clinic. Yoni eggs (26 Dec 2025).", "url": "https://health.clevelandclinic.org/are-yoni-eggs-safe", "supports": "No hard science behind the claims. They can scratch, get stuck, cause infection and raise the risk of TSS." },
+      { "cite": "Cleveland Clinic. Vaginal detox pearls (5 Feb 2025).", "url": "https://health.clevelandclinic.org/detox-pearls", "supports": "Not backed by science. They can irritate the vagina and cause infection, and in rare cases TSS. The vagina does not need a detox." },
+      { "cite": "Orange County District Attorney, California (4 Sep 2018). Settlement over jade egg claims.", "url": "https://ocdistrictattorney.gov/?p=24198", "supports": "The $145,000 settlement, and that the claims were said to have no competent and reliable science behind them." },
+      { "cite": "Office on Women's Health (US). Douching (updated 8 Dec 2026).", "url": "https://womenshealth.gov/a-z-topics/douching", "supports": "The vagina cleans itself. Douching is linked to infections. Scented products may raise the chance of infection. A mild smell is normal. When to see a doctor." },
+      { "cite": "NHS (UK). Vaginitis (reviewed 1 Dec 2026).", "url": "https://www.nhs.uk/conditions/vaginitis/", "supports": "Do not use scented hygiene products in or around the vagina, and do not wash inside it." },
+      { "cite": "US Food and Drug Administration. FDA 101: Dietary Supplements (2 Jun 2022).", "url": "https://www.fda.gov/consumers/consumer-updates/fda-101-dietary-supplements", "supports": "The FDA does not approve supplements before they are sold. Some can clash with medicines." },
+      { "cite": "Salmeri N et al. (2026). Dietary Supplements for Endometriosis-Associated Pain: systematic review and meta-analysis. Gynecol Obstet Invest.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158398/", "supports": "In 9 trials with 545 people, supplements did not do better than a placebo for endo pain." },
+      { "cite": "Seven M et al. (2026). Nutritional supplements in the treatment of endometriosis-associated symptoms: a systematic review. Reprod Fertil.", "url": "https://pubmed.ncbi.nlm.nih.gov/42900597/", "supports": "In 24 trials, results were mixed. A few products helped in some trials, but there is not enough evidence to use them on their own." },
+      { "cite": "Pattanittum P et al. (2016). Dietary supplements for dysmenorrhoea. Cochrane Database Syst Rev.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7387104/", "supports": "No high quality evidence that any supplement helps period cramps. A few had low quality signs of helping. Little is known about safety." },
+      { "cite": "US Food and Drug Administration (20 May 2021). Warning letter to EU Natural Inc.", "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eu-natural-inc-605871-05202021", "supports": "The company's web page on treating endometriosis naturally." },
+      { "cite": "National Center for Complementary and Integrative Health (US). Detoxes and cleanses (Mar 2025).", "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know", "supports": "No good research shows they remove toxins. Laxatives in them can cause diarrhea, which can lead to dehydration. The FDA and FTC acted against companies with hidden ingredients." },
+      { "cite": "Cleveland Clinic. Castor oil (8 Dec 2023).", "url": "https://health.clevelandclinic.org/castor-oil-benefits", "supports": "No proof that castor oil packs help. It can cause a rash, and drinking it can cause cramping and diarrhea. A heating pad is suggested for cramps." },
+      { "cite": "Yuan D et al. (2025). Heat therapy for primary dysmenorrhea: a systematic review and meta-analysis. Front Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876241/", "supports": "Heat has been tested for cramps and helps." },
+      { "cite": "Nickel B et al. (2025). Social Media Posts About Medical Tests With Potential for Overdiagnosis. JAMA Netw Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11866028/", "supports": "In 982 posts about 5 medical tests, two of them hormone tests, 15 in 100 talked about harms and 68 in 100 accounts had a financial interest, like an ad or a discount code." },
+      { "cite": "ACOG Committee Opinion No. 795 (2020). Elective Female Genital Cosmetic Surgery. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31856125/", "supports": "Little high quality research shows this surgery works. It can cause pain, bleeding, infection, scars and changes in feeling." },
+      { "cite": "Cleveland Clinic. Is my vagina normal? (7 May 2021).", "url": "https://health.clevelandclinic.org/is-my-vagina-normal", "supports": "Vulvas differ a lot in shape, size and color. See a doctor for pain, itching or trouble with tampons." },
+      { "cite": "MedlinePlus, US National Library of Medicine. Evaluating health information (26 Feb 2024).", "url": "https://medlineplus.gov/evaluatinghealthinformation.html", "supports": "Check who runs a site, who pays for it and whether it sells something." }
     ],
     "painPage": [
       { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden pain, often on one side, that can come and go, usually with nausea and vomiting." },
@@ -2029,6 +2069,123 @@ window.CONTENT = {
     }
   },
 
+  // Myths and scams, added 22 Dec 2026. DRAFT: not medically reviewed.
+  // Sources: sources.myths. The true sentence is the heading and the myth sits
+  // under it, so a reader who skims remembers what is true. "say" is our short
+  // version of what sellers claim, not a quote. The page names no company on
+  // purpose. The source list names one, because the warning letter is the source.
+  // Myths about sex are asked on sexpain: and sti:, behind the sexNote.
+  // The card quotes are copied word for word from the old ad in the picture.
+  myths: {
+    link: "Myths and scams",
+    heading: "Myths and health scams",
+    intro: [
+      "Some things people say about periods and women's bodies are not true. Some are used to sell you things.",
+      "This page shows what is true, what to watch out for, and how to check."
+    ],
+    pic: { img: "myths/old-ad", ratio: "894/1460", size: "one", alt: "Old printed ad card for Lydia E. Pinkham's Vegetable Compound. It says it is a positive cure, and lists ovary trouble, bloating, headaches, depression and indigestion.", cap: "An ad card from the late 1800s. It says one product cures ovary trouble, headaches and depression. Tap to see it bigger." },
+    mythsHeading: "Myths, and what is true",
+    mythLabel: "Myth:",
+    groups: [
+      { heading: "Periods", items: [
+        { fact: "Bad period pain should be checked.", myth: "It is normal, so you have to put up with it.", why: "Some cramping is common. Pain that keeps you from school, sleep or things you enjoy is a reason to see a doctor." },
+        { fact: "A tampon cannot get lost inside you.", myth: "It can go up into your belly.", why: "It stays in your vagina. If you cannot get it out, a doctor or nurse can." },
+        { fact: "You can do sports on your period.", myth: "It is not safe to exercise.", why: "It is safe. Some people who exercise often have less painful cramps. If pain makes you miss sports, tell a doctor." }
+      ]},
+      { heading: "Endo", items: [
+        { fact: "Teens can have endo.", myth: "You are too young to have it.", why: "It can affect people from their very first period." },
+        { fact: "Pregnancy does not cure endo.", myth: "Have a baby and it will go away.", why: "A review of the studies found no good evidence that pregnancy shrinks endo. There is no cure yet, but treatment can ease the pain." },
+        { fact: "Taking out the uterus does not cure endo.", myth: "A hysterectomy ends it for good.", why: "Endo grows outside the uterus. Some people still have symptoms after this surgery." }
+      ]},
+      { heading: "Having children later", items: [
+        { fact: "You can have PMOS and still have children.", myth: "With PMOS (PCOS) you can never get pregnant.", why: "It can be harder for some, because an egg may not come out each month. Pregnancy is often possible, on its own or with a doctor's help." },
+        { fact: "Birth control does not stop you having children later.", myth: "It makes you infertile.", why: "In a review of 22 studies, about 83 in 100 women who stopped it to have a baby were pregnant within a year. After the shot, it can take longer." },
+        { fact: "The HPV vaccine does not stop you having children.", myth: "It makes you infertile.", why: "The CDC and FDA have found no proof of that. The vaccine helps prevent cancer of the cervix." }
+      ]}
+    ],
+    more: "More on these:",
+    spot: {
+      heading: "How to spot a scam",
+      intro: "The more of these you see, the more careful you should be.",
+      items: [
+        "It says one product fixes many different problems.",
+        "It promises a cure or fast results.",
+        "It says \"miracle,\" \"secret\" or \"guaranteed.\"",
+        "It says \"all natural,\" as if that means safe. Natural things can hurt you too.",
+        "It tells stories like \"this cured me\" and names no study.",
+        "It says doctors or drug companies are hiding the truth.",
+        "It rushes you, with words like \"act now.\""
+      ],
+      tryHeading: "Try it on the old ad",
+      tryIntro: "The card at the top of this page says:",
+      quotes: [
+        "\"It will cure entirely the worst forms of Female Complaints, all Ovarian troubles\"",
+        "\"It cures Bloating, Headaches, Nervous Prostration, General Debility, Sleeplessness, Depression and Indigestion.\"",
+        "Pain and backache are \"always permanently cured by its use.\""
+      ],
+      tryAsk: "Which signs can you find?",
+      tryShow: "Show the signs",
+      answers: [
+        "One product for many different problems, from bloating to depression.",
+        "A promise of a cure: \"always permanently cured.\"",
+        "It names no study."
+      ]
+    },
+    products: {
+      heading: "Things to watch out for",
+      intro: [
+        "These products and treatments are sold to girls and women, often online. Tap one to read more.",
+        "The label tells you if it can hurt you, or if there is no proof that it works."
+      ],
+      labels: { say: "What sellers say", known: "What is known", instead: "What to do instead" },
+      items: [
+        { name: "Vaginal steaming", tag: "Can hurt you", flag: "hurt", say: "It balances your hormones and takes away pain.", lines: ["There is no scientific evidence that it works. The steam does not reach your uterus.", "It can burn you, and it can lead to an infection.", "People have done it for centuries, so someone in your family may suggest it. You can say you want to ask a doctor first."], instead: "For cramps, try a heating pad on your belly." },
+        { name: "Jade eggs, yoni eggs and detox pearls", tag: "Can hurt you", flag: "hurt", say: "They cleanse you and balance your hormones.", lines: ["These go inside the vagina. There is no good science behind them.", "They can scratch you, get stuck or cause an infection. In rare cases they can cause toxic shock syndrome (TSS).", "In 2018 a US company paid $145,000 to settle a case in California. Officials said its claims about jade eggs, like balancing hormones, had no good science behind them."], instead: "Leave the inside alone. The vagina cleans itself.", side: "tss:" },
+        { name: "Douches and scented sprays, powders and washes", tag: "Can hurt you", flag: "hurt", say: "They keep you fresh and clean.", lines: ["Douching means washing inside the vagina. It is linked to infections.", "Scented products may raise your chance of an infection too.", "A mild smell is normal, and it changes through the day."], instead: "Wash the outside with warm water. If it smells bad, itches or burns, see a doctor or nurse." },
+        { name: "Supplements that say they cure endo or PMOS", tag: "No proof it works", flag: "proof", say: "They treat it naturally and balance your hormones.", lines: ["There is no cure for endo or PMOS yet, so a promise to cure them is a warning sign.", "Reviews of the studies have not found good proof that supplements help endo pain. For cramps, a few might help a little, but the studies were weak.", "In the US, the FDA does not approve supplements before they are sold. Some can clash with medicine you take.", "In 2021 the FDA warned a company whose website had a page on treating endo \"naturally.\""], instead: "Show the bottle to a doctor or pharmacist first. If a doctor told you to take one, like iron, keep taking it." },
+        { name: "Detox teas and cleanses", tag: "Can hurt you", flag: "hurt", say: "They flush toxins out of your body.", lines: ["Good research has not shown that they do this.", "Some have laxatives in them. These can cause diarrhea and leave you dehydrated.", "The US government has acted against some companies because their products had hidden ingredients."], instead: "If you are bloated or tired a lot, tell a doctor. There can be a reason for it." },
+        { name: "Castor oil packs", tag: "No proof it works", flag: "proof", say: "They ease cramps and detox your body.", lines: ["There is no proof that the oil does this.", "It can give you a rash. Drinking it can cause bad cramps and diarrhea."], instead: "If the warmth feels good, use a heating pad. Heat has been tested for cramps, and it helps." },
+        { name: "Hormone tests sold online", tag: "Ask a doctor first", flag: "ask", say: "They find out what is wrong with your hormones.", lines: ["No hormone test can show endo.", "Estrogen goes up and down all month, so one result can be hard to read.", "In a study of 982 posts about medical tests, two of them hormone tests, only about 1 in 7 talked about harms."], instead: "Ask a doctor which test you need, if any, and which day to take it.", side: "hormones:" },
+        { name: "Cosmetic surgery on the vulva", tag: "Can hurt you", flag: "hurt", say: "It makes you look normal.", lines: ["Vulvas come in many shapes, sizes and colors. There is no one normal look.", "There is little good research showing that this surgery helps.", "It can cause pain, bleeding, infection, scars and changes in feeling."], instead: "If your vulva hurts or itches, or a tampon is hard to put in, see a doctor.", side: "vulva:" }
+      ]
+    },
+    who: {
+      heading: "Check who is telling you",
+      lines: [
+        "Find out who runs the site or the account. If you cannot tell, do not trust it yet.",
+        "Ask if they sell what they talk about, or get paid to talk about it.",
+        "One study looked at 982 Instagram and TikTok posts about medical tests. About 2 in 3 had money behind them, like an ad, a discount code or a free test.",
+        "Stories can be made up, and reviews can be fake. A true story is still about one person.",
+        "Look for the same fact on a site that sells nothing, like MedlinePlus, the NHS or the CDC."
+      ]
+    },
+    used: {
+      heading: "If you already bought or tried one",
+      lines: [
+        "It is not your fault. These ads are made to sound like help.",
+        "Stop using it if it hurts, burns or itches.",
+        "Tell a doctor or nurse what it was. Bring the box, or a photo of it.",
+        "In the US, an adult can help you report it. Report false ads at ReportFraud.ftc.gov. Report a bad reaction to the FDA at 800-332-1088."
+      ],
+      urgent: "Get medical help right away if something is stuck inside your vagina. Do the same for a high fever, very bad pain, or feeling like you will faint."
+    },
+    todo: {
+      heading: "What you can do",
+      items: [
+        "Wait a day before you buy anything.",
+        "Ask a doctor, nurse or pharmacist: \"Is there proof that this works, and is it safe for me?\"",
+        "If someone you love suggests it, you can say: \"Thank you. I want to ask a doctor first.\"",
+        "Do not stop a medicine from your doctor to try something you saw online.",
+        "For cramps, heat and pain medicines like ibuprofen have been tested and can help."
+      ]
+    },
+    sexMore: "Myths about sex are at the end of these two pages. They open after a short note.",
+    credit: "Old ad: trade card for Lydia E. Pinkham's Vegetable Compound, about 1870 to 1900. Boston Public Library, public domain, cropped.",
+    creditLinks: [
+      { label: "Old ad", url: "https://commons.wikimedia.org/wiki/File:Lydia_E._Pinkhams_cures_and_claims.jpg" }
+    ]
+  },
+
   // The Topics page lists every picture page. Add a line here for each new one.
   topics: {
     link: "Topics",
@@ -2042,6 +2199,7 @@ window.CONTENT = {
       { side: "periods:", img: "explore/typical-uterus", line: "What is usual, and when to get checked", ages: "all" },
       { side: "hormones:", img: "hormones/cycle", line: "Who does what, and what \"estrogen dominance\" means" },
       { side: "pain:", img: "pain/nerves", line: "Why it hurts, what helps, and when to ask for more", ages: "all" },
+      { side: "myths:", img: "myths/old-ad-top", line: "What is true, what to watch out for, and how to spot a scam", ages: "all" },
       { side: "explore:", img: "explore/omma-us", line: "Ultrasound, MRI, CT, X-ray and more. Can you spot it?", ages: "all" },
       { side: "endo:", img: "endo/organs", line: "The four kinds, where it can be, and what doctors can do" },
       { side: "born:", img: "born/didelphys-1", line: "Ways a uterus or vagina can form differently" },
@@ -2161,6 +2319,13 @@ window.CONTENT = {
       { id: "vulva", label: "Vulva pain", items: [
         { name: "Vulvodynia (vulval pain)", org: "NHS (UK)", url: "https://www.nhs.uk/conditions/vulvodynia/", for: "everyone", line: "What it feels like, what may cause it, and what can help.", pageDate: "Reviewed 16 Jan 2024" }
       ]},
+      // Opened and checked on 22 Dec 2026.
+      { id: "myths", label: "Myths and health scams", items: [
+        { name: "Health fraud scams", org: "US Food and Drug Administration (FDA)", url: "https://www.fda.gov/consumers/health-fraud-scams", for: "everyone", line: "How health scams work, and products the FDA has warned about.", pageDate: "22 Jul 2026" },
+        { name: "Common health scams", org: "US Federal Trade Commission (FTC)", url: "https://consumer.ftc.gov/articles/common-health-scams", for: "everyone", line: "How to spot a false health claim, and where to report one.", pageDate: "Nov 2024" },
+        { name: "Evaluating health information", org: "MedlinePlus, US National Library of Medicine", url: "https://medlineplus.gov/evaluatinghealthinformation.html", for: "everyone", line: "How to tell if a health website can be trusted.", pageDate: "26 Feb 2024" },
+        { name: "Douching", org: "Office on Women's Health (US)", url: "https://womenshealth.gov/a-z-topics/douching", for: "everyone", line: "Why doctors say not to, and how to stay clean.", pageDate: "8 Dec 2026" }
+      ]},
       { id: "sex", label: "Sex, pain and infections", items: [
         { name: "About chlamydia", org: "Centers for Disease Control and Prevention (CDC)", url: "https://www.cdc.gov/chlamydia/about/index.html", for: "everyone", line: "Signs, testing and treatment for a common STI.", pageDate: "31 Jan 2025" },
         { name: "About pelvic inflammatory disease", org: "CDC", url: "https://www.cdc.gov/pid/about/index.html", for: "everyone", line: "What PID is, its signs, and how to lower the risk.", pageDate: "13 Dec 2023" },
@@ -2196,7 +2361,9 @@ window.CONTENT = {
   },
 
   // Myth or fact questions at the end of each topic page. Each answer repeats
-  // a line that is already on that page, so it rests on the same sources.
+  // a line that is already on that page, so it rests on the same sources. Three
+  // do not, and their sources are in that page's list: the exam and the tampon
+  // question on sexpain:, and washing after sex on sti:.
   // DRAFT: not medically reviewed. "is" must be exactly "Fact" or "Myth".
   check: {
     heading: "Check what you learned",
@@ -2262,6 +2429,37 @@ window.CONTENT = {
         { say: "A blood test can find endo.", is: "Myth", why: "No blood test can find endo." },
         { say: "A normal test result means the pain is not real.", is: "Myth", why: "No single test finds everything, and a normal result does not mean your pain is not real." },
         { say: "You can say no to an exam inside your body.", is: "Fact", why: "You can say no, ask for a woman doctor, or bring someone. Many teens do not need one." }
+      ],
+      body: [
+        { say: "Pee and period blood come out of the same opening.", is: "Myth", why: "Period blood leaves through the vagina. Pee has its own small opening." },
+        { say: "A healthy cycle is always 28 days.", is: "Myth", why: "It can be shorter or longer. From 1 to 3 years after your first period, 21 to 45 days is usual." },
+        { say: "If there is no pregnancy, the lining of the uterus comes away as your period.", is: "Fact", why: "The lining gets thicker during the month. Then your hormones fall, and it comes away." }
+      ],
+      tss: [
+        { say: "Only tampons can cause TSS.", is: "Myth", why: "It has also happened with menstrual cups." },
+        { say: "It is fine to leave a tampon in for 10 hours while you sleep.", is: "Myth", why: "Never leave one in for more than 8 hours. If you will sleep longer than that, use a pad." },
+        { say: "A sudden high fever while you have a tampon in means get help right away.", is: "Fact", why: "Take out the tampon or cup and get medical help. TSS is rare, but it is an emergency." }
+      ],
+      vulva: [
+        { say: "Pain in the vulva always means an infection.", is: "Myth", why: "The tests can be negative and the pain is still real. It can be vulvodynia." },
+        { say: "Perfumed products help a sore vulva.", is: "Myth", why: "Do not use perfumed products there. Use mild soap or just water." },
+        { say: "Vulvodynia can start in your teens.", is: "Fact", why: "It can start at any age. For some, it starts the first time they try a tampon." }
+      ],
+      sexpain: [
+        { say: "Pain during sex is something you just have to live with.", is: "Myth", why: "It often has a cause that can be treated. Tell a doctor where it hurts." },
+        { say: "A doctor can tell from an exam whether you have had sex.", is: "Myth", why: "No exam can show that. The World Health Organization says \"virginity tests\" have no science behind them." },
+        { say: "Using a tampon means you are not a virgin.", is: "Myth", why: "A tampon does not change that. Being a virgin means you have not had sex." },
+        { say: "Bad pain the first time you try a tampon can be a clue.", is: "Fact", why: "In one study, girls who had it were 4 times as likely to have long-lasting pain with sex. Tell a doctor." }
+      ],
+      sti: [
+        { say: "You would always notice if you had an STI.", is: "Myth", why: "Often there are no signs at all. A test is how you find out." },
+        { say: "Chlamydia can be cured.", is: "Fact", why: "The right medicine can cure it. That is one reason to get tested." },
+        { say: "Washing inside the vagina after sex stops STIs.", is: "Myth", why: "It does not, and it can raise your chance of getting one." }
+      ],
+      myths: [
+        { say: "If a product is \"all natural,\" it is safe.", is: "Myth", why: "Natural things can hurt you too. The FDA has found strong medicines hidden in some \"all natural\" products." },
+        { say: "\"One pill fixes endo, PMOS and bloating in 30 days\" has two warning signs in it.", is: "Fact", why: "It says one product fixes many problems, and it promises fast results." },
+        { say: "If a supplement is sold in a US store, the FDA has checked that it works.", is: "Myth", why: "Supplements can be sold in the US without the FDA approving them first." }
       ]
     }
   },

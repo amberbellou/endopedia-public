@@ -168,6 +168,9 @@ footer .copy{font-size:11px;margin-top:6px;opacity:.8}
 .born details.test summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:14px}
 .born .tags{display:flex;gap:8px;flex-wrap:wrap}
 .born .tags i{font-style:normal;font-size:13px;background:var(--accent-soft);border-radius:99px;padding:3px 10px}
+.born .tags i.hurt{background:var(--urgent-soft);color:var(--urgent);font-weight:700}
+.born .tags i.proof{background:var(--warn-bg);color:var(--warn-ink);font-weight:700}
+.born .tags i.ask{font-weight:700}
 .born dl{margin:0;padding:0 14px 14px}
 .born dt{font-weight:700;font-size:14px;color:var(--muted);margin-top:8px}
 .born dd{margin:2px 0 0}
@@ -191,6 +194,8 @@ footer .copy{font-size:11px;margin-top:6px;opacity:.8}
 .born .read{display:grid;padding:4px 0 8px;border-bottom:1px solid var(--line)}
 .born dl.defs{padding:0}
 .born dl.defs dt{font-size:17px;color:var(--ink);margin-top:10px}
+.born dl.truths dt{margin-top:18px}
+.born dl.truths dt:first-child{margin-top:10px}
 .born ul.rates{list-style:none;padding:0}
 .born ul.rates li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px 0;margin:0;border-bottom:1px solid var(--line)}
 .born ul.rates b{white-space:nowrap;font-size:15px;text-align:right;border-radius:99px;padding:3px 12px;background:var(--surface);color:var(--ink)}
@@ -881,6 +886,24 @@ main.enter>*{animation:rise .28s ease both}
       <p>${sideLink("sexpain:")}</p>
       ${sexSafe()}${trusted("sex")}${research("sti")}${credit(X)}</div>`;
   }
+  // Myths and scams. The true sentence is the big one, with the myth under it.
+  function mythsPage(){
+    const M=C.myths, T=M.spot, P=M.products, L=P.labels, U=M.used;
+    return `<div class="born">${topicsBack()}<h2>${esc(M.heading)}</h2>${lines(M.intro)}${onePic(M)}
+      <section><h3>${esc(M.mythsHeading)}</h3>${M.groups.map(g=>`<div class="panel kind"><h4>${esc(g.heading)}</h4><dl class="defs truths">${g.items.map(x=>
+        `<dt>${esc(x.fact)}</dt><dd class="muted">${esc(M.mythLabel)} ${esc(x.myth)}</dd><dd>${esc(x.why)}</dd>`).join("")}</dl></div>`).join("")}
+        <p style="margin-top:12px">${esc(M.more)} ${sideLink("pain:")} ${sideLink("endo:")} ${sideLink("pmos:")} ${C.bc.off?"":sideLink("bc:")}</p></section>
+      <section><h3>${esc(T.heading)}</h3><p>${esc(T.intro)}</p>${bullets(T.items)}
+        <div class="panel kind"><h4>${esc(T.tryHeading)}</h4><p>${esc(T.tryIntro)}</p>${bullets(T.quotes)}<p style="margin-top:10px"><b>${esc(T.tryAsk)}</b></p>
+          <details class="photos"><summary>${esc(T.tryShow)}</summary>${bullets(T.answers)}</details></div></section>
+      <section><h3>${esc(P.heading)}</h3>${lines(P.intro)}${P.items.map(x=>`<details class="test"><summary><b>${esc(x.name)}</b><span class="tags"><i class="${esc(x.flag)}">${esc(x.tag)}</i></span></summary>
+        <dl><dt>${esc(L.say)}</dt><dd>${esc(x.say)}</dd><dt>${esc(L.known)}</dt><dd>${bullets(x.lines)}</dd><dt>${esc(L.instead)}</dt><dd>${esc(x.instead)}</dd>${x.side?`<dd>${sideLink(x.side)}</dd>`:""}</dl></details>`).join("")}</section>
+      ${part(M.who)}
+      <section><h3>${esc(U.heading)}</h3><ul>${U.lines.map(l=>`<li>${telLine(l)}</li>`).join("")}</ul><p class="urgentline">${esc(U.urgent)}</p></section>
+      <section class="panel"><h3>${esc(M.todo.heading)}</h3>${bullets(M.todo.items)}</section>
+      <section><p>${esc(M.sexMore)}</p><p>${sideLink("sexpain:")} ${sideLink("sti:")}</p></section>
+      ${trusted("myths")}${research("myths")}${credit(M)}</div>`;
+  }
   const defList = a => `<dl class="defs">${a.map(x=>`<dt>${esc(x.name)}</dt><dd>${esc(x.line)}</dd>`).join("")}</dl>`;
   function hormAnswer(c){
     const H=C.hormones, L=H.labels;
@@ -958,7 +981,8 @@ main.enter>*{animation:rise .28s ease both}
   }
   function addCheck(el){
     const page=S.side.page; if(S.side.id || !C.check.topics[page]) return;
-    const host=el.querySelector(".born"); if(!host) return;
+    // On pages behind the sex note, the questions wait until the note has been tapped.
+    const host=el.querySelector(".born"); if(!host || host.querySelector("[data-sexok]")) return;
     const t=host.querySelector(":scope > p > [data-res]"), at=t?t.parentNode:(host.querySelector(":scope > .research")||host.querySelector(":scope > .credit"));
     const box=document.createElement("div"); box.innerHTML=checkBlock(page);
     at ? host.insertBefore(box.firstElementChild, at) : host.appendChild(box.firstElementChild);
@@ -1017,7 +1041,8 @@ main.enter>*{animation:rise .28s ease both}
     tss: { label:()=>C.tss.link, render:()=>tssPage() },
     vulva: { label:()=>C.vulva.link, render:()=>vulvaPage() },
     sexpain: { label:()=>C.sexpain.link, render:()=>sexpainPage() },
-    sti: { label:()=>C.sti.link, render:()=>stiPage() }
+    sti: { label:()=>C.sti.link, render:()=>stiPage() },
+    myths: { label:()=>C.myths.link, render:()=>mythsPage() }
   };
   // "page:id" opens a side page, for example "born:didelphys" or "endo:".
   function openSide(key){
