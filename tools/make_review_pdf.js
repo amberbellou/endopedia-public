@@ -25,7 +25,7 @@ const SECTIONS = [
   ["painPage", "Topic: Period pain"], ["periods", "Topic: Early and late periods"], ["endoPics", "Topic: What endo looks like"],
   ["gut", "Topic: Gut, bowel and diaphragm"], ["born", "Topic: Born with differences"], ["pmos", "Topic: PMOS (PCOS)"],
   ["fibroids", "Topic: Fibroids"], ["adeno", "Topic: Adenomyosis"], ["hormones", "Topic: Hormones"],
-  ["bc", "Topic: Birth control"], ["tss", "Topic: Toxic shock syndrome"], ["vulva", "Topic: Vulva pain"], ["sexNote", "Note before pages about sex"], ["sexpain", "Topic: Pain during sex"], ["sti", "Topic: STIs and PID"], ["tests", "Topic: Tests and procedures"], ["explore", "Topic: Look inside (image explorer)"],
+  ["bc", "Topic: Birth control"], ["tss", "Topic: Toxic shock syndrome"], ["vulva", "Topic: Vulva pain"], ["sexNote", "Note before pages about sex"], ["sexpain", "Topic: Pain during sex"], ["sti", "Topic: STIs and PID"], ["myths", "Topic: Myths and scams"], ["tests", "Topic: Tests and procedures"], ["explore", "Topic: Look inside (image explorer)"],
   ["check", "Myth or fact questions (end of each topic page)"], ["glossary", "Tap-to-define words"], ["quoteSources", "Where the quotes come from"],
   ["resources", "Learn more (trusted links)"], ["about", "About page"], ["end", "Last screen"]
 ];
@@ -49,6 +49,12 @@ SECTIONS.forEach(([key, name], si) => {
     const one = n => C.bc.rates[n], rate = n => Array.isArray(n) ? n.map(one).join(" / ") : one(n);
     rows.push({ where: "picks › " + p.label + " › " + C.bc.cdcLabel + (p.cdcFor ? " (" + p.cdcFor + ")" : ""),
       text: p.cdc.map((n, i) => C.bc.kindNames[i] + ": " + rate(n)).join("; ") });
+  });
+  // On the myths page, mark the lines that are not our own claims, so a doctor
+  // who skims does not read a myth or a sales line as something the site says.
+  if (key === "myths") rows.forEach(r => {
+    if (/› myth$/.test(r.where)) r.text = C.myths.mythLabel + " " + r.text;
+    if (/items › .*› say$/.test(r.where)) r.text = C.myths.products.labels.say + ": " + r.text;
   });
   // Cards for 14 to 18 only; resources show name, organisation and line.
   const n = si + 1;

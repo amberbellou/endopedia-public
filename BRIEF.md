@@ -214,6 +214,27 @@ Ages 14 to 18. Who does what, one cycle in five steps with a chart, "Healthy cyc
 
 Ages 14 to 18. Three groups, "What is going on for you?" (19 choices), the kinds one by one (what is in it, what it can help, what it can cause, what is serious, pregnancies in a year), clot and stroke warning signs, things people say, privacy and what to ask. Drawings of an IUD and a pill pack come from Blausen Medical. It names no best kind and gives no doses. The safety ratings are the CDC 2024 categories, put in plain words: 1 no limits, 2 usually OK, 3 usually not, 4 do not use. Every rating was checked again on the CDC page on 30 Nov 2026. Some schools limit contraception content, so one switch (`bc.off` in `site/content.js`) hides the page. Section 4 says the tool does not recommend medicines, and that still holds.
 
+## 6q. Myths and scams
+
+Added 22 Dec 2026. Nine myths in three groups (periods, endo, having children later), how to spot a scam (the FDA's six tip-offs plus "act now" from the FTC), eight products and treatments to watch out for, how to check who is talking, what to do if you already used one, and what to do next. Every fact comes from a health body, a US government page, Cleveland Clinic or a study in PubMed.
+
+Three choices to keep:
+
+- The true sentence is the heading, and the myth sits under it in gray, so a reader who skims remembers what is true
+- Each product has a label: "Can hurt you", "No proof it works" or "Ask a doctor first". Weak evidence is not called harm
+- Nobody is blamed for having tried something, and family traditions like steaming are spoken of with respect. The page names no company
+
+Myth or fact questions now sit at the end of every topic page except Look inside, which has its own picture questions. The newest ones are on How your body works, toxic shock, vulva pain, pain during sex, and STIs and PID. The ones about sex show only after the note.
+
+**For the medical advisor to check in 6q:**
+
+- "Pregnancy is often possible, on its own or with a doctor's help" for PMOS (the 2023 guideline)
+- "About 83 in 100 women who stopped it to have a baby were pregnant within a year" (one review of 22 studies), and that it can take longer after the shot
+- Supplements: two reviews of endo trials do not fully agree. One found no clear difference from a placebo. The other found mixed results
+- The label on each of the eight products, and whether one is missing
+- The urgent line: something stuck inside the vagina, a high fever, very bad pain, or feeling faint
+- Two questions on the pain during sex page: no exam can show if someone has had sex, and a tampon does not change virginity
+
 **For the medical advisor to check in 6n to 6p:**
 
 - Every CDC rating, and the plain words for 1 to 4. CDC adds conditions to many of them that the page leaves out
