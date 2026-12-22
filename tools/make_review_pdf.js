@@ -17,7 +17,7 @@ const SKIP = new Set(["img", "id", "url", "u", "creditUrl", "creditLinks", "cred
   "ref", "one", "hero", "off", "cdc", "consentRef", "studies"]);
 // Sections in the order a reader meets them, with the name shown on the site.
 const SECTIONS = [
-  ["urgent", "Get help now (urgent signs)"], ["checklist", "Quiz: could it be endo?"], ["result", "Quiz results"],
+  ["urgent", "Get help now (urgent signs)"], ["checklist", "Quiz: should I get this checked?"], ["result", "Quiz results"],
   ["welcome", "Welcome screen"], ["where", "Where does it hurt?"], ["whatIs", "What is endometriosis?"], ["typical", "Typical uterus picture (shown before endo, adenomyosis and fibroid pictures)"],
   ["story", "Told it was normal (patient quotes)"], ["why", "Why it takes so long to find"],
   ["cards", "In their own words (cards)"], ["symptomCard", "Symptom card"], ["whoToTell", "Who to tell"],

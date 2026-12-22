@@ -6,12 +6,24 @@ window.CONTENT = {
     tagline: "Is my period pain normal?",
     disclaimer: "This is education, not a diagnosis. Talk to a doctor about your symptoms.",
     copyright: "© 2026 Ambrine Bellou",
-    draftBanner: "Prototype. The medical wording has not been reviewed by a doctor yet.", helpNow: "Get help now", updated: "14 Dec 2026", next: "Next", onPage: "On this page",
+    draftBanner: "Prototype. The medical wording has not been reviewed by a doctor yet.", helpNow: "Get help now", updated: "22 Dec 2026", next: "Next", onPage: "On this page",
     tabs: { home: "Home", help: "Get help", links: "Links" }
   },
 
   // Peer-reviewed sources, checked 19 Nov 2026. Shown under 'Read the research'.
   sources: {
+    result: [
+      { "cite": "NHS (UK). Period pain (reviewed 18 March 2026).", "url": "https://www.nhs.uk/symptoms/period-pain/", "supports": "See a doctor if period pain stops you doing usual activities, or if it hurts to pee or poop. Get help fast if the pain is bad or worse than usual and painkillers have not helped." },
+      { "cite": "NHS (UK). Endometriosis (reviewed 27 August 2024).", "url": "https://www.nhs.uk/conditions/endometriosis/", "supports": "Signs of endometriosis, including pain that stops normal activities, pain at any time in the lower belly and back, pain when peeing or pooping, and heavy periods." },
+      { "cite": "American College of Obstetricians and Gynecologists (2018). Committee Opinion No. 760: Dysmenorrhea and Endometriosis in the Adolescent. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/30461694/", "supports": "Doctors should think about endometriosis in teens when period pain stays bad after treatment." },
+      { "cite": "Verket NJ et al. (2019). Development of a prediction model to aid primary care physicians in early identification of women at high risk of developing endometriosis. BMJ Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6924695/", "supports": "Missing school because of period pain and having endometriosis in the family had the strongest links with endometriosis in this study of 313 women." },
+      { "cite": "Mishra GD et al. (2026). Development of an early prediction model for endometriosis risk: the simplified adolescent factors for endometriosis (SAFE) score. EClinicalMedicine.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13043476/", "supports": "Six things from the teen years linked with endometriosis later: pelvic pain that comes often, getting treatment for it, taking painkillers for it, painful periods, heavy periods and family history. Our quiz is not the SAFE score." },
+      { "cite": "Centers for Disease Control and Prevention (US). About Heavy Menstrual Bleeding.", "url": "https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html", "supports": "Periods longer than 7 days are a sign of heavy bleeding." },
+      { "cite": "Teede HJ et al. (2023). Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome. Hum Reprod.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10477934/", "supports": "How far apart periods can be before they need a check, by years since the first period, and that doctors look for bad acne and extra hair in teens." },
+      { "cite": "Peña AS et al. (2022). Criteria for Diagnosis of Polycystic Ovary Syndrome during Adolescence: Literature Review. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9406411/", "supports": "In teens, doctors look for two things together: periods that are irregular for their stage, and signs of high androgens." },
+      { "cite": "NHS (UK). PMOS, which used to be called PCOS (reviewed 30 June 2026).", "url": "https://www.nhs.uk/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/", "supports": "Long gaps between periods, extra hair and acne are signs, and having them does not always mean you have PMOS." },
+      { "cite": "Sophie Gibson ME et al. (2020). Where Have the Periods Gone? J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053439/", "supports": "Stress and not eating enough can also stop periods." }
+    ],
     "body": [
       { "cite": "Cleveland Clinic. Female Reproductive System.", "url": "https://my.clevelandclinic.org/health/articles/9118-female-reproductive-system", "supports": "What the ovaries, tubes, uterus, cervix and vagina do. The empty follicle makes progesterone. Pee comes out of its own opening." },
       { "cite": "Cleveland Clinic. Uterus.", "url": "https://my.clevelandclinic.org/health/body/22467-uterus", "supports": "The uterus is a hollow muscle about the size of a fist, between the bladder and the rectum. It squeezes to shed the lining." },
@@ -479,8 +491,8 @@ window.CONTENT = {
   },
 
   checklist: {
-    heading: "Quiz: could it be endo?",
-    intro: "Answer one question at a time. This is not a medical test. It counts signs that are worth showing a doctor. They can come from endometriosis or from other causes. Only a doctor can tell you which.",
+    heading: "Quiz: should I get this checked?",
+    intro: "Answer one question at a time. This is not a medical test. It looks for signs of endometriosis and PMOS (PCOS) that are worth showing a doctor. Other things can cause them too. Only a doctor can tell you which.",
     answers: [
       { id: "yes", label: "Yes" },
       { id: "some", label: "Sometimes" },
@@ -490,15 +502,18 @@ window.CONTENT = {
     doneText: "Tap Next to see your results.",
     redo: "Change my answers",
     items: [
-      { id: "miss", text: "My period pain makes me miss school, sports or plans.", card: "Period pain makes me miss school, sports or plans" },
-      { id: "meds", text: "Painkillers from the store do not really help.", card: "Over-the-counter painkillers do not relieve the pain" },
-      { id: "sick", text: "The pain is so bad I feel sick or throw up.", card: "Pain bad enough to cause nausea or vomiting" },
-      { id: "between", text: "I have pain in my lower belly or back even when I am not on my period.", card: "Pelvic or lower back pain between periods" },
+      { id: "miss", strong: true, text: "My period pain makes me miss school, sports or plans.", card: "Period pain makes me miss school, sports or plans" },
+      { id: "meds", strong: true, text: "Painkillers from the store do not really help.", card: "Over-the-counter painkillers do not relieve the pain" },
+      { id: "sick", strong: true, text: "The pain is so bad I feel sick or throw up.", card: "Pain bad enough to cause nausea or vomiting" },
+      { id: "between", strong: true, text: "I have pain in my lower belly or back even when I am not on my period.", card: "Pelvic or lower back pain between periods" },
       { id: "heavy", text: "My periods are very heavy.", card: "Very heavy periods" },
-      { id: "bathroom", text: "It hurts to pee or poop, especially around my period.", card: "Pain when peeing or pooping, especially around my period" },
+      { id: "bathroom", strong: true, text: "It hurts to pee or poop, especially around my period.", card: "Pain when peeing or pooping, especially around my period" },
       { id: "uti", text: "I keep being told I have a UTI or stomach problem, but treatment does not fix it or tests come back clear.", card: "Repeated UTI or stomach diagnoses that treatment does not fix, or clear tests" },
-      { id: "long", text: "My bleeding lasts much longer than a week, or it does not stop.", card: "Bleeding that lasts much longer than a week or does not stop" },
-      { id: "family", text: "Someone in my family has endometriosis.", card: "Family history of endometriosis" }
+      { id: "long", strong: true, text: "My bleeding lasts much longer than a week, or it does not stop.", card: "Bleeding that lasts much longer than a week or does not stop" },
+      { id: "family", text: "Someone in my family has endometriosis.", card: "Family history of endometriosis" },
+      { id: "gap", pmos: true, text: "My periods are often more than 6 weeks apart, or I have gone more than 3 months without one.", card: "Periods often more than 6 weeks apart, or more than 3 months without one" },
+      { id: "hair", pmos: true, text: "I get thick, dark hair on my face, chest, belly or back.", card: "Thick, dark hair on the face, chest, belly or back" },
+      { id: "acne", pmos: true, text: "I have bad acne, or acne that does not get better with creams.", card: "Bad acne, or acne that creams do not help" }
     ]
   },
 
@@ -511,14 +526,36 @@ window.CONTENT = {
     ]
   },
 
+  // No number and no risk level (BRIEF section 7). Rules are in resultOf() in index.html.
   result: {
-    countLabel: "signs worth checking, from this quiz",
-    bleed: "Bleeding that lasts much longer than a week, or does not stop, should be checked by a doctor soon, even if it is your only sign.",
-    listLabel: "What you said yes or sometimes to:",
+    check: { heading: "This is worth getting checked.", text: "Please talk to a doctor about this, even if you only said yes to one thing. The quiz cannot tell you what is causing it, but a doctor can help find out. Soon we will make a card you can show them." },
+    few: { heading: "This is worth telling someone about.", text: "Mention it to a parent, school nurse or doctor. Take the quiz again if it gets worse, happens more often or gets in the way of your life." },
     none: { heading: "None of the signs on this quiz.", text: "Mild cramps that get better with painkillers are common. If things change, come back and take the quiz again." },
-    few: { heading: "You have a few signs.", text: "These are worth mentioning to a doctor, especially if the pain gets in the way of your life. You do not need to be sure what is wrong; your job is just to tell someone." },
-    many: { heading: "You have several signs that should be checked.", text: "Please talk to a doctor about this. These are known signs of endometriosis. It does not mean you have endo, but you deserve to be checked. We will make a card you can show them." },
-    caveat: "This quiz cannot diagnose endometriosis. A low score does not rule it out, so if your pain worries you, see a doctor anyway."
+    urgentLink: "Is it very bad right now? See when to get help right away",
+    bleed: "Bleeding that lasts much longer than a week, or does not stop, should be checked by a doctor soon, even if it is your only sign.",
+    first: "Tell the doctor this first",
+    also: "Also mention",
+    noticed: "What you noticed",
+    sometimes: "sometimes",
+    pain: { heading: "Pain and bleeding", text: "These can point to endometriosis. Other things can cause them too." },
+    pmos: {
+      heading: "Period gaps, hair and skin",
+      gapText: "Long gaps between periods should be checked. PMOS (PCOS) can cause them. So can stress, not eating enough, a thyroid problem or pregnancy. Gaps are common in the first year of periods, so tell the doctor when yours started.",
+      bothText: "Together, these can be signs of PMOS (PCOS), a common hormone condition. Ask a doctor about it.",
+      singleText: "Some hair and some acne are part of growing up. Tell a doctor if it bothers you or does not get better.",
+      link: "Read about PMOS"
+    },
+    how: {
+      heading: "How we worked this out",
+      lines: [
+        "Some signs count more than others. The ones that count most are pain that makes you miss things, pain that makes you feel sick, pain that painkillers do not help, pain between periods, pain when you pee or poop, and bleeding that lasts much longer than a week.",
+        "One yes to any of those is enough for the quiz to say get checked. A sometimes counts for half, so two of them are enough.",
+        "Very heavy periods, a UTI or stomach problem that treatment does not fix, and endometriosis in the family count for half as much. Two yes answers together are enough.",
+        "For PMOS, long gaps between periods are enough alone. Hair and acne are enough when you have both.",
+        "We wrote these rules from health advice and studies. Nobody has tested them as a medical test."
+      ]
+    },
+    caveat: "This quiz cannot diagnose anything. If it finds few signs or none, that does not rule out endometriosis or PMOS. If something worries you, see a doctor anyway."
   },
 
   whatIs: {
@@ -2025,6 +2062,7 @@ window.CONTENT = {
     heading: "Your symptom card",
     intro: "Show this to a parent, school nurse or doctor. Print it or take a screenshot. Nothing is saved.",
     say: "My period pain is affecting my life and I would like to find out why.",
+    sayPmos: "I have noticed changes in my periods, skin or hair and I would like to find out why.",
     daysLabel: "How many days does the pain last each period?",
     painLabel: "How bad is it on the worst day? (0 = none, 10 = worst ever)",
     printLabel: "Print my card",
@@ -2047,7 +2085,8 @@ window.CONTENT = {
       "If you feel brushed off, you can ask for a second opinion or a doctor who specializes in endometriosis."
     ],
     starterLabel: "Not sure how to start? Try:",
-    starter: "\"Can I talk to you about something? My periods hurt a lot, and I read that it isn't always normal. Can you help me see a doctor?\""
+    starter: "\"Can I talk to you about something? My periods hurt a lot, and I read that it isn't always normal. Can you help me see a doctor?\"",
+    starterPmos: "\"Can I talk to you about something? My periods, skin or hair have changed, and I read that it can be worth checking. Can you help me see a doctor?\"",
   },
 
   urgent: {
@@ -2302,8 +2341,8 @@ window.CONTENT = {
       ]},
       { id: "not", heading: "What it cannot do", items: [
         "It cannot diagnose you. Only a doctor can.",
-        "The quiz counts known signs of endometriosis. It is not a tested medical screening test.",
-        "A low score does not rule anything out. If your pain worries you, see a doctor anyway.",
+        "The quiz looks for signs of endometriosis and PMOS (PCOS). It is not a tested medical screening test.",
+        "If the quiz finds few signs or none, that does not rule anything out. If something worries you, see a doctor anyway.",
         "It does not replace a visit, and it does not tell you which medicine to take."
       ]},
       { id: "facts", heading: "Where the facts come from", items: [
