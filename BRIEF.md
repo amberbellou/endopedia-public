@@ -263,7 +263,7 @@ Yes/no questions, each reviewed by the medical advisor. Draft list:
 - It hurts to pee or poop, especially around my period.
 - I keep being told I have a UTI or stomach problem, but treatment does not fix it or tests come back clear.
 - My bleeding lasts much longer than a week, or it does not stop.
-- Someone in my family has endometriosis.
+- Someone in my family has endometriosis. (The middle answer here is "I don't know", not "Sometimes".)
 - My periods are often more than 6 weeks apart, or I have gone more than 3 months without one. (PMOS)
 - I get thick, dark hair on my face, chest, belly or back. (PMOS)
 - I have bad acne, or acne that does not get better with creams. (PMOS)
@@ -273,7 +273,7 @@ Yes/no questions, each reviewed by the medical advisor. Draft list:
 **Rules for the medical advisor to check:**
 
 - Strong signs: missing school, sports or plans, painkillers not helping, feeling sick or throwing up from pain, pain between periods, pain when peeing or pooping, and bleeding much longer than a week. One yes, or two sometimes, gives "get checked".
-- Other signs count for half as much: very heavy periods, a UTI or stomach problem that treatment does not fix, and family history. Two yes answers give "get checked".
+- Other signs count for half as much: very heavy periods, a UTI or stomach problem that treatment does not fix, and family history. Two yes answers give "get checked". "I don't know" on the family question does not count as a sign and is not put on the card.
 - PMOS: long gaps between periods are enough alone. Hair and acne are enough when she has both.
 - The 6-week line is close to the 45-day limit in the 2023 PCOS guideline for 1 to 3 years after the first period. After 3 years the guideline limit is 35 days, so the quiz can miss some gaps.
 

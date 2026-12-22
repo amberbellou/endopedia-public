@@ -365,6 +365,7 @@ main.enter>*{animation:rise .28s ease both}
       `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.cite)}</a><span class="muted"> ${esc(r.supports)}</span></li>`).join("")}</ul></details>`;
   };
   // Quiz result. A strong sign counts 4 for yes and 2 for sometimes. Other signs count 2 and 1.
+  // A question with "unsure" in content.js offers "I don't know" in place of sometimes. It does not count as a sign.
   // 4 or more says "get checked", so one strong yes is enough. PMOS signs are looked at apart from pain.
   const resultOf = () => {
     const said = C.checklist.items.filter(i=>S.checked.has(i.id));
@@ -421,7 +422,7 @@ main.enter>*{animation:rise .28s ease both}
         <div class="card" aria-live="polite">
           <span class="tag">Question ${S.q+1} of ${n}</span>
           <div class="line">${esc(it.text)}</div>
-          <div class="choices">${Q.answers.map(a=>
+          <div class="choices">${Q.answers.map(a=>a.id==="some"&&it.unsure?{id:"unsure",label:it.unsure}:a).map(a=>
             `<button class="opt" type="button" data-ans="${a.id}" aria-pressed="${S.ans[it.id]===a.id}"><span class="box"></span><span>${esc(a.label)}</span></button>`).join("")}</div>
         </div>
         <div class="dots" aria-hidden="true">${items.map((x,i)=>`<i class="${i<=S.q?'on':''}"></i>`).join("")}</div>
@@ -430,7 +431,7 @@ main.enter>*{animation:rise .28s ease both}
       const items=C.checklist.items;
       el.querySelectorAll("[data-ans]").forEach(b=>b.onclick=()=>{
         const it=items[S.q]; S.ans[it.id]=b.dataset.ans;
-        if (b.dataset.ans==="no") S.checked.delete(it.id); else S.checked.add(it.id);
+        if (b.dataset.ans==="no"||b.dataset.ans==="unsure") S.checked.delete(it.id); else S.checked.add(it.id);
         el.querySelectorAll("[data-ans]").forEach(x=>x.setAttribute("aria-pressed", x===b));
         setTimeout(()=>{S.q++; go(0);}, 250);
       });
