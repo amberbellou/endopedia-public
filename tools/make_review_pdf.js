@@ -21,6 +21,7 @@ const SECTIONS = [
   ["welcome", "Welcome screen"], ["where", "Where does it hurt?"], ["whatIs", "What is endometriosis?"], ["typical", "Typical uterus picture (shown before endo, adenomyosis and fibroid pictures)"],
   ["story", "Told it was normal (patient quotes)"], ["why", "Why it takes so long to find"],
   ["cards", "In their own words (cards)"], ["symptomCard", "Symptom card"], ["whoToTell", "Who to tell"],
+  ["body", "Topic: How your body works"],
   ["painPage", "Topic: Period pain"], ["periods", "Topic: Early and late periods"], ["endoPics", "Topic: What endo looks like"],
   ["gut", "Topic: Gut, bowel and diaphragm"], ["born", "Topic: Born with differences"], ["pmos", "Topic: PMOS (PCOS)"],
   ["fibroids", "Topic: Fibroids"], ["adeno", "Topic: Adenomyosis"], ["hormones", "Topic: Hormones"],

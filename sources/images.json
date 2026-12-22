@@ -1290,5 +1290,17 @@
   "bytes": 967941,
   "file": "images/anat-lungs.png",
   "status": "use"
+ },
+ {
+  "id": "cycle-speck",
+  "section": "13. Newer topics and typical pictures",
+  "title": "The menstrual cycle: follicles and lining over 28 days",
+  "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/MenstrualCycle_en.svg",
+  "credit": "Speck-Made, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:MenstrualCycle_en.svg",
+  "license": "CC BY-SA 3.0",
+  "bytes": 1435722,
+  "file": "images/cycle-speck.png",
+  "status": "use"
  }
 ]

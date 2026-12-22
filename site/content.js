@@ -12,6 +12,18 @@ window.CONTENT = {
 
   // Peer-reviewed sources, checked 19 Nov 2026. Shown under 'Read the research'.
   sources: {
+    "body": [
+      { "cite": "Cleveland Clinic. Female Reproductive System.", "url": "https://my.clevelandclinic.org/health/articles/9118-female-reproductive-system", "supports": "What the ovaries, tubes, uterus, cervix and vagina do. The empty follicle makes progesterone. Pee comes out of its own opening." },
+      { "cite": "Cleveland Clinic. Uterus.", "url": "https://my.clevelandclinic.org/health/body/22467-uterus", "supports": "The uterus is a hollow muscle about the size of a fist, between the bladder and the rectum. It squeezes to shed the lining." },
+      { "cite": "Office on Women's Health, US Department of Health and Human Services. Your menstrual cycle.", "url": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle", "supports": "How the blood and lining leave the body, and how estrogen and progesterone fall when there is no pregnancy." },
+      { "cite": "NHS (UK). Periods and fertility in the menstrual cycle.", "url": "https://www.nhs.uk/conditions/periods/fertility-in-the-menstrual-cycle/", "supports": "Day 1 is the first day of a period. Usually one egg is released, around 10 to 16 days before the next period. Most people lose about 1 to 5 tablespoons of blood." },
+      { "cite": "NHS (UK). Periods.", "url": "https://www.nhs.uk/conditions/periods/", "supports": "A period usually lasts between 2 and 7 days." },
+      { "cite": "Peña AS et al. (2022). Criteria for Diagnosis of Polycystic Ovary Syndrome during Adolescence. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9406411/", "supports": "Usual cycle lengths by years since the first period, and why some early cycles do not release an egg." },
+      { "cite": "Cleveland Clinic. Uterus Didelphys (updated 2 Jul 2026).", "url": "https://my.clevelandclinic.org/health/diseases/23301-uterus-didelphys", "supports": "With two uteruses, each has its own tube and ovary, and both usually have their period at the same time." },
+      { "cite": "Dixit R et al. (2025). Mullerian anomalies: revisiting imaging and classification. Insights Imaging.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11832971/", "supports": "Each shape, how common they are, and what people notice. The ovaries form separately. A tampon can leak when there is a wall in the vagina." },
+      { "cite": "Tanitame K et al. (2021). Congenital anomalies causing hemato/hydrocolpos: imaging findings, treatments, and outcomes. Jpn J Radiol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8338850/", "supports": "How blood gets trapped with a closed hymen, a wall across the vagina, or one blocked side." },
+      { "cite": "American College of Obstetricians and Gynecologists (2018). Committee Opinion No. 728: Müllerian Agenesis. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/29266078/", "supports": "When the uterus did not form, the first sign is usually that no period comes, while growth and puberty are otherwise typical." }
+    ],
     "urgent": [
       { "cite": "NHS (UK). Ectopic pregnancy: symptoms.", "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/symptoms/", "supports": "Belly pain or bleeding with a missed period or possible pregnancy needs urgent care." },
       { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden pain, often on one side, that can come and go, usually with nausea and vomiting." },
@@ -543,6 +555,178 @@ window.CONTENT = {
     cap: "A typical uterus, with a tube and an ovary on each side.",
     short: "Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped",
     url: "https://commons.wikimedia.org/wiki/File:Blausen_0399_FemaleReproSystem_01.png"
+  },
+  // How your body works: the first topic page. DRAFT: not medically reviewed.
+  // Facts were checked against sources.body on 22 Dec 2026. Pictures are in site/img/body/, made by
+  // tools/make_body.py. The birth differences reuse names and drawings from C.born by id.
+  body: {
+    link: "How your body works",
+    heading: "How your body works",
+    intro: [
+      "What is inside, what each part does, and how a period happens.",
+      "Start here if you are new. The other pages are easier after this one."
+    ],
+    place: {
+      heading: "Where it is",
+      pic: { img: "body/where", ratio: "510/590", size: "small", alt: "Outline of a body from the shoulders to the thighs. The uterus, tubes, ovaries and vagina are drawn low in the belly.", cap: "Low in your belly, between your hips." }
+    },
+    parts: {
+      heading: "Each part and what it does",
+      list: [
+        { name: "Ovaries", line: "Two small organs, one on each side. They store your eggs. They also make hormones, like estrogen and progesterone." },
+        { name: "Tubes", line: "Two thin tubes. They carry an egg from an ovary to the uterus. Doctors call them uterine tubes or fallopian tubes." },
+        { name: "Uterus", line: "A hollow muscle, about as big as your fist. A pregnancy grows here. Some people say womb." },
+        { name: "Lining", line: "The inside layer of the uterus. It gets thicker during the month and leaves as your period. Doctors call it the endometrium." },
+        { name: "Cervix", line: "The bottom part of the uterus. It has a small opening that period blood passes through." },
+        { name: "Vagina", line: "The passage from the cervix to the outside of your body. Period blood leaves this way." },
+        { name: "Vulva", line: "The part on the outside. It has the lips, the clitoris and the openings. Pee comes out of its own small opening there." }
+      ]
+    },
+    beside: {
+      heading: "What is next to it",
+      pic: { img: "endo/side", ratio: "2195/1682", alt: "Side view drawing of the pelvis with labels, including the uterus, cervix, vagina, bladder, rectum and ovary.", cap: "A typical body from the side. The front is on the left." },
+      lines: [
+        "The bladder is in front of the uterus. The rectum, the last part of your bowel, is behind it.",
+        "These parts share nerve routes, so period pain can feel like bladder or gut pain."
+      ]
+    },
+    month: {
+      heading: "How a period happens",
+      intro: [
+        "This happens again and again. Doctors call it the menstrual cycle.",
+        "Day 1 is the first day of your period."
+      ],
+      steps: [
+        {
+          name: "Your period",
+          pics: [{ img: "body/lining-1", ratio: "890/1300", size: "small", alt: "Drawing of the lining of the uterus on days 1 to 7. It starts thick and gets thinner each day, with dark red blood along the top.", cap: "The lining on days 1 to 7. Dark red is blood." }],
+          lines: [
+            "The lining comes away. Blood and lining leave through the cervix and the vagina.",
+            "The uterus squeezes to push the lining out. You can feel that as cramps.",
+            "A period usually lasts 2 to 7 days."
+          ]
+        },
+        {
+          name: "An egg grows",
+          pics: [{ img: "body/follicles", ratio: "1022/424", alt: "Four drawings of one follicle getting bigger, with a small round egg inside.", cap: "One follicle growing. The egg is the small orange circle inside." }],
+          lines: [
+            "Your ovaries have thousands of tiny sacs called follicles. They hold the eggs.",
+            "Each month a few start to grow. Usually only one lets its egg go.",
+            "At the same time, the lining starts to get thick again."
+          ]
+        },
+        {
+          name: "The egg comes out",
+          pics: [
+            { img: "body/egg-out", ratio: "450/410", alt: "Drawing of a follicle that has opened on one side. The egg is outside it.", cap: "The follicle opens and lets the egg go." },
+            { img: "body/tube", ratio: "300/262", alt: "Drawing of one ovary with the uterine tube curving over it and running to the uterus.", cap: "The tube curves over the ovary and leads to the uterus." }
+          ],
+          lines: [
+            "This is called ovulation. It usually happens 10 to 16 days before your next period.",
+            "The egg goes into the tube and moves toward the uterus."
+          ]
+        },
+        {
+          name: "The lining gets ready",
+          pics: [
+            { img: "body/after", ratio: "1000/378", alt: "Two drawings of the empty follicle, now yellow. The second one is smaller.", cap: "The empty follicle turns yellow, then shrinks." },
+            { img: "body/lining-2", ratio: "1520/1300", alt: "Drawing of the lining of the uterus on days 17 to 28. It is thick.", cap: "The lining on days 17 to 28." }
+          ],
+          lines: [
+            "The empty follicle makes progesterone. This hormone gets the lining ready for a pregnancy.",
+            "If there is no pregnancy, estrogen and progesterone fall. The lining comes away, and it is day 1 again."
+          ]
+        }
+      ],
+      all: { img: "body/month", ratio: "3540/1690", alt: "Drawing of the lining of the uterus over 28 days. It comes away on days 1 to 7, grows back, and is thickest near day 28. Ovulation is marked near day 14.", cap: "The whole month. Menstruation is another word for your period." },
+      note: "These drawings show 28 days. Yours can be shorter or longer and still be healthy."
+    },
+    usual: {
+      heading: "What is usual",
+      lines: [
+        "In the first year, periods can come at very different times.",
+        "From 1 to 3 years after your first period, 21 to 45 days from the start of one period to the start of the next is usual.",
+        "In some months no egg comes out, mostly in the first years. That can make your periods irregular.",
+        "Most people lose about 1 to 5 tablespoons of blood in one whole period.",
+        "Some cramping is common. Pain that keeps you from school, sleep or things you enjoy should be checked."
+      ]
+    },
+    endo: {
+      heading: "Where endo fits in",
+      lines: [
+        "In endo, tissue similar to the lining grows outside the uterus.",
+        "It can cause inflammation and pain."
+      ]
+    },
+    two: {
+      heading: "If you have two uteruses",
+      med: "Uterus didelphys",
+      intro: "Some people are born with two uteruses. Here is what is different.",
+      typicalCap: "Typical: one uterus",
+      twoCap: "Two uteruses, with a wall down the vagina",
+      twoAlt: "Drawing of two separate uteruses side by side, each with its own cervix, and a wall down the middle of the vagina.",
+      lines: [
+        "Each uterus has its own lining, tube and ovary. Each one usually has its own cervix.",
+        "Both usually have their period at the same time.",
+        "There is often a wall down the vagina too. A tampon sits on one side of it, so you can still leak.",
+        "If one side is blocked, you still bleed from the other side. The trapped blood can hurt a lot."
+      ]
+    },
+    shapes: {
+      heading: "Other differences you can be born with",
+      intro: [
+        "About 5 or 6 in every 100 women have a uterus or vagina that formed differently.",
+        "Your ovaries form separately, so they are usually not affected."
+      ],
+      hint: "Tap one to see more.",
+      groups: [
+        {
+          heading: "Blood can usually come out",
+          items: [
+            { id: "septate", line: "One uterus with a wall inside. You may not notice anything." },
+            { id: "bicornuate", line: "The top has a dip, like a heart. Some people have pain on one side every month." },
+            { id: "unicornuate", line: "One side grew and the other is small or missing. A small side can trap blood and hurt every month." },
+            { id: "longitudinal", line: "Two passages, side by side. A tampon can leak because it only fills one." },
+            { id: "dysmorphic", line: "The space inside is narrow or small. Doctors find it on a scan." }
+          ]
+        },
+        {
+          heading: "Blood gets trapped",
+          items: [
+            { id: "hymen", line: "The period happens inside, but the opening of the vagina is closed." },
+            { id: "transverse", img: "born/blocked-transverse", line: "The period happens inside, but a wall holds the blood back." },
+            { id: "cervix", line: "The blood cannot leave the uterus, so it builds up and hurts." }
+          ],
+          note: "Tell a doctor if your belly hurts every month but no period comes.",
+          urgent: "If you cannot pee, or the pain is sudden and very bad, get help right away."
+        },
+        {
+          heading: "No period comes",
+          items: [
+            { id: "agenesis", line: "The uterus did not form, or only small parts did. The rest of the body usually grows as expected." }
+          ]
+        }
+      ]
+    },
+    todo: {
+      heading: "What you can do",
+      items: [
+        "Learn the names. They help you say where it hurts.",
+        "Write down the first day of each period.",
+        "Show a doctor one of these drawings and point to where it hurts."
+      ]
+    },
+    credit: "Body, front and side drawings: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, some cropped. Month drawings: Speck-Made, Wikimedia Commons, CC BY-SA 3.0, cropped. Birth difference drawings: Dixit R et al. (2025), Insights into Imaging, and Tanitame K et al. (2021), Japanese Journal of Radiology, CC BY 4.0, cropped.",
+    creditLinks: [
+      { label: "Front drawing", url: "https://commons.wikimedia.org/wiki/File:Blausen_0399_FemaleReproSystem_01.png" },
+      { label: "Side drawing", url: "https://commons.wikimedia.org/wiki/File:Blausen_0400_FemaleReproSystem_02b.png" },
+      { label: "Month drawings", url: "https://commons.wikimedia.org/wiki/File:MenstrualCycle_en.svg" },
+      { label: "Dixit 2025", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11832971/" },
+      { label: "Tanitame 2021", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8338850/" },
+      { label: "CC BY 3.0", url: "https://creativecommons.org/licenses/by/3.0/" },
+      { label: "CC BY-SA 3.0", url: "https://creativecommons.org/licenses/by-sa/3.0/" },
+      { label: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/" }
+    ]
   },
   endoPics: {
     link: "What endo looks like",
@@ -1817,6 +2001,7 @@ window.CONTENT = {
     links: "Trusted links on this",
     noImg: "No picture yet",
     items: [
+      { side: "body:", img: "endo/typical", line: "The parts, the month in drawings, and shapes you can be born with", ages: "all" },
       { side: "periods:", img: "explore/typical-uterus", line: "What is usual, and when to get checked", ages: "all" },
       { side: "hormones:", img: "hormones/cycle", line: "Who does what, and what \"estrogen dominance\" means" },
       { side: "pain:", img: "pain/nerves", line: "Why it hurts, what helps, and when to ask for more", ages: "all" },
