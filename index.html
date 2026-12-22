@@ -351,7 +351,7 @@ main.enter>*{animation:rise .28s ease both}
   // State lives only in memory. Nothing is stored or sent anywhere.
   // 6 Dec 2026: the age choice was removed. Everyone gets the 14 to 18 version.
   // The 11 to 13 text is still in content.js (the "younger" fields) but is not shown.
-  const S = { age:"older", q:0, ans:{}, checked:new Set(), places:new Set(), card:0, days:"", pain:0, topic:null, side:null, cycle:null, pick:null, cond:null, exMode:"find", exFind:"endometrioma", exType:"us", exOpen:new Set(), say:{}, horm:null, bc:null, chk:{}, sexOk:false };
+  const S = { age:"older", q:0, ans:{}, checked:new Set(), places:new Set(), card:0, days:"", pain:0, topic:null, side:null, cycle:null, pick:null, cond:null, exMode:"find", exFind:"typical", exType:"us", exOpen:new Set(), say:{}, horm:null, bc:null, chk:{}, sexOk:false };
   const $ = id => document.getElementById(id);
   const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const research = (key) => {
@@ -453,9 +453,10 @@ main.enter>*{animation:rise .28s ease both}
       const D=C.whatIs.diagram;
       return `<h2>${esc(C.whatIs.heading)}</h2>
         ${ageList(C.whatIs).map(l=>`<p>${esc(l)}</p>`).join("")}
+        <figure class="born" style="margin:6px 0 14px">${zoomP(C.typical.img,C.typical.alt,C.typical.ratio)}<figcaption>${esc(C.typical.cap)}</figcaption></figure>
         <figure class="born" style="margin:6px 0 14px">${zoom(D.img,D.alt,"endo","800/613")}<figcaption>${esc(S.age==="younger"?D.younger:D.older)}</figcaption></figure>
         ${S.age==="younger"?"":`<p><button class="lnk" type="button" data-side="endo:">${esc(C.endoPics.link)}</button></p>`}
-        <div class="src">Picture: <a href="${esc(D.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(D.credit)}</a></div>
+        <div class="src">Pictures: <a href="${esc(C.typical.url)}" target="_blank" rel="noopener noreferrer">${esc(C.typical.short)}</a>; <a href="${esc(D.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(D.credit)}</a></div>
         <div class="src">Source: ${esc(C.whatIs.source)}</div>${research("whatIs")}`;
     }},
 
@@ -638,7 +639,7 @@ main.enter>*{animation:rise .28s ease both}
       ${k.photos.map(g=>`<p class="phcap">${esc(g.cap)}</p><div class="shots">${g.imgs.map((m,i)=>zoom(m,"Surgery photo "+(i+1)+". "+g.cap+".","endo","345/194")).join("")}</div>`).join("")}</details>`
       : `<div class="fig none">${esc(E.noPic)}</div>`;
     return `<div class="born">${topicsBack()}<h2>${esc(E.heading)}</h2>${lines(E.intro)}
-      <section><figure>${zoom(E.organs.img,E.organs.alt,"endo","2340/2280")}<figcaption>${esc(E.organs.cap)}</figcaption></figure><p class="muted" style="margin-top:6px">${esc(E.zoomHint)}</p></section>
+      <section><figure>${zoomP(C.typical.img,C.typical.alt,C.typical.ratio)}<figcaption>${esc(C.typical.cap)}</figcaption></figure><figure style="margin-top:14px">${zoom(E.organs.img,E.organs.alt,"endo","2340/2280")}<figcaption>${esc(E.organs.cap)}</figcaption></figure><p class="muted" style="margin-top:6px">${esc(E.zoomHint)}</p></section>
       <section><h3>${esc(E.kindsHeading)}</h3>${E.kinds.map((k,i)=>`<div class="panel kind"><h4>${i+1}. ${esc(k.name)}</h4><p class="med">${esc(C.born.labels.med)}: <b>${esc(k.med)}</b></p>${bullets(k.lines)}${photos(k)}</div>`).join("")}</section>
       <section><h3>${esc(A.heading)}</h3>${bullets(A.lines)}<div style="margin-top:10px">${zoom(A.img,A.alt,"endo","829/858")}</div></section>
       <section><h3>${esc(W.heading)}</h3><p>${esc(W.intro)}</p><ul class="nums">${W.list.map(x=>`<li><span>${esc(x.place)}</span><b>${esc(x.n)}</b></li>`).join("")}</ul>
@@ -661,8 +662,8 @@ main.enter>*{animation:rise .28s ease both}
     const P=C.pmos, N=P.name, Y=P.cycle, H=P.hormones, c=Y.choices.find(x=>x.id===S.cycle);
     return `<div class="born">${topicsBack()}<h2>${esc(P.heading)}</h2>${lines(P.intro)}
       <section><h3>${esc(N.heading)}</h3>${lines(N.lines)}<div class="pair stack">
-        <figure>${zoom(N.img,N.alt,"pmos","1.5")}<figcaption>${esc(N.cap)}</figcaption></figure>
-        <figure>${zoom(N.full.img,N.full.alt,"pmos","1.5")}<figcaption>${esc(N.full.cap)}</figcaption></figure></div></section>
+        <figure>${zoom(N.full.img,N.full.alt,"pmos","1.5")}<figcaption>${esc(N.full.cap)}</figcaption></figure>
+        <figure>${zoom(N.img,N.alt,"pmos","1.5")}<figcaption>${esc(N.cap)}</figcaption></figure></div></section>
       <section><h3>${esc(P.signs.heading)}</h3>${bullets(P.signs.items)}<p class="muted" style="margin-top:8px">${esc(P.signs.note)}</p></section>
       <section class="panel" id="cycle"><h3>${esc(Y.heading)}</h3><p>${esc(Y.ask)}</p>
         <div class="chips" role="group" aria-label="${esc(Y.ask)}">${Y.choices.map(x=>`<button class="chip" type="button" data-cycle="${esc(x.id)}" aria-pressed="${S.cycle===x.id}">${esc(x.label)}</button>`).join("")}</div>
@@ -743,7 +744,7 @@ main.enter>*{animation:rise .28s ease both}
   const picPair = a => `<div class="pair">${a.map(p=>`<figure>${zoomP(p.img,p.alt,"1",true)}<figcaption>${esc(p.label)}</figcaption></figure>`).join("")}</div>`;
   const kindTiles = (a,dark) => `<div class="tiles">${a.map(k=>`<figure>${zoomP(k.img,k.name+". "+k.tell,dark?"1":"4/3",dark)}<figcaption><b>${esc(k.name)}</b>${k.med?`<br><span class="muted">${esc(k.med)}</span>`:""}<br>${esc(k.tell)}</figcaption></figure>`).join("")}</div>`;
   const signsBlock = s => `<section><h3>${esc(s.heading)}</h3>${bullets(s.items)}<p class="muted" style="margin-top:8px">${esc(s.note)}</p></section>`;
-  const top = P => `${topicsBack()}<h2>${esc(P.heading)}</h2>${lines(P.intro)}<section><figure>${zoomP(P.drawing.img,P.drawing.alt,"4/3")}<figcaption>${esc(P.drawing.cap)}</figcaption></figure></section>`;
+  const top = P => `${topicsBack()}<h2>${esc(P.heading)}</h2>${lines(P.intro)}<section><figure>${zoomP(C.typical.img,C.typical.alt,C.typical.ratio)}<figcaption>${esc(C.typical.cap)}</figcaption></figure><figure style="margin-top:14px">${zoomP(P.drawing.img,P.drawing.alt,"4/3")}<figcaption>${esc(P.drawing.cap)}</figcaption></figure></section>`;
   function fibroidsPage(){
     const F=C.fibroids;
     return `<div class="born">${top(F)}

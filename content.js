@@ -525,8 +525,8 @@ window.CONTENT = {
     diagram: {
       img: "areas",
       alt: "Drawing of a uterus in the middle with a tube and an ovary on each side. Small dark pink spots of endometriosis are on the uterus and ovaries. Purple strings, called adhesions, stretch between the parts.",
-      younger: "The uterus is in the middle, with an ovary and a tube on each side. The dark pink spots are endo.",
-      older: "The uterus is in the middle, with an ovary and a tube on each side. The dark pink spots are endo. The purple strings are adhesions.",
+      younger: "The same parts with endo. The dark pink spots are endo.",
+      older: "The same parts with endo. The dark pink spots are endo, and the purple strings are adhesions.",
       credit: "Alimi Y et al. (2018), Cureus, drawn by David Fisher, CC BY 3.0",
       creditUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6257623/"
     },
@@ -536,6 +536,14 @@ window.CONTENT = {
   // What endo looks like, ages 14 to 18. DRAFT: not medically reviewed.
   // Facts were checked against sources.endoPics on 30 Nov 2026. Pictures are in
   // site/img/endo/, made by tools/make_endo.py. Surgery photos stay behind a tap.
+  // A typical uterus, shown before the pictures of endo, adenomyosis and fibroids.
+  typical: {
+    img: "endo/typical", ratio: "1200/869",
+    alt: "Drawing of a typical uterus from the front, cut open to show the inside. A tube and an ovary are on each side, with the cervix and vagina below. Labels name each part.",
+    cap: "A typical uterus, with a tube and an ovary on each side.",
+    short: "Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped",
+    url: "https://commons.wikimedia.org/wiki/File:Blausen_0399_FemaleReproSystem_01.png"
+  },
   endoPics: {
     link: "What endo looks like",
     heading: "What endo looks like",
@@ -617,10 +625,11 @@ window.CONTENT = {
         "Do not stop a medicine on your own. Ask your doctor first."
       ]
     },
-    credit: "Organ and side view drawings: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped or with labels added by Arnold Reinhold. Adhesion drawing: Macpherson B et al. (2026), Human Reproduction Update, made in BioRender by E. Greaves, CC BY 4.0, cropped. Surgery photos: Leibetseder A et al. (2022), Multimedia Tools and Applications, CC BY 4.0, cropped.",
+    credit: "Typical, organ and side view drawings: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped or with labels added by Arnold Reinhold. Adhesion drawing: Macpherson B et al. (2026), Human Reproduction Update, made in BioRender by E. Greaves, CC BY 4.0, cropped. Surgery photos: Leibetseder A et al. (2022), Multimedia Tools and Applications, CC BY 4.0, cropped.",
     creditLinks: [
       { label: "Blausen 1", url: "https://commons.wikimedia.org/wiki/File:Blausen_0349_Endometriosis.png" },
       { label: "Blausen 2", url: "https://commons.wikimedia.org/wiki/File:Blausen_0400_FemaleReproSystem_02b.png" },
+      { label: "Blausen 3", url: "https://commons.wikimedia.org/wiki/File:Blausen_0399_FemaleReproSystem_01.png" },
       { label: "Macpherson 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13731758/" },
       { label: "Leibetseder 2022", url: "https://link.springer.com/article/10.1007/s11042-021-11730-1" },
       { label: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/" },
@@ -1137,8 +1146,8 @@ window.CONTENT = {
         { img: "explore/surface-cam-2", type: "cam", src: "ped", title: "Spot 2, camera", tell: "The same group in the red circle, with small red and brown spots." },
         { img: "explore/surface-mri", type: "mri", src: "khash", tell: "From a study of teens. The arrow points to one dark spot about 3 millimeters wide." } ] },
       { id: "deep", name: "Deep endo", line: "Endo that grows into the tissue. Both MRI pictures are the same 15-year-old.", pics: [
-        { img: "explore/deep-mri", type: "mri", src: "lampl", title: "Right side", tell: "The arrow points to a ligament behind the uterus that is thick and uneven from endo." },
-        { img: "explore/deep-mri-typical", type: "mri", src: "lampl", title: "Left side, for comparison", tell: "The arrows point to the same ligament on the other side. It is thin and smooth." },
+        { img: "explore/deep-mri-typical", type: "mri", src: "lampl", title: "Left side, typical", tell: "The arrows point to a ligament behind the uterus. On this side it is thin and smooth." },
+        { img: "explore/deep-mri", type: "mri", src: "lampl", title: "Right side", tell: "The arrow points to the same ligament on the right side. It is thick and uneven from endo." },
         { img: "endo/surg-deep-2", type: "cam", src: "leib", tell: "A different person. Dark spots of deep endo seen during surgery." } ] },
       { id: "bowel", name: "Bowel endo", line: "Endo on the last part of the bowel. Pictures are from different people.", pics: [
         { img: "explore/bowel-us", type: "us", src: "doro", tell: "The + marks a dark lump of endo. The arrow points to its thin end, which doctors call a comet tail." },
@@ -1172,11 +1181,11 @@ window.CONTENT = {
         { img: "explore/fibroid-mri", type: "mri", src: "wilde", tell: "Fibroids look dark here. The arrows and arrowhead point to several." },
         { img: "explore/fibroid-ct", type: "ct", src: "wilde", tell: "The arrows point to fibroids with hard white edges, 18 months after treatment." } ] },
       { id: "pmos", name: "PMOS ovary", line: "An adult ovary with many follicles. This is not how PMOS is found in teens.", pics: [
-        { img: "explore/pmos-us", type: "us", src: "pmos", title: "PMOS, adult", tell: "Many small black circles. Each one is a follicle." },
-        { img: "explore/typical-ovary", type: "us", src: "smets", title: "Typical, age 13", tell: "A typical teen ovary has several follicles too. That is one reason ultrasound is not used to find PMOS in teens." } ] },
+        { img: "explore/typical-ovary", type: "us", src: "smets", title: "Typical, age 13", tell: "A typical teen ovary. Each small black circle is a follicle, and it has several." },
+        { img: "explore/pmos-us", type: "us", src: "pmos", title: "PMOS, adult", tell: "Many small black circles. Each one is a follicle. A typical teen ovary has several too, which is one reason ultrasound is not used to find PMOS in teens." } ] },
       { id: "torsion", name: "Twisted ovary", line: "An emergency. All three pictures are the same 13-year-old.", pics: [
-        { img: "explore/torsion-us", type: "us", src: "frei", title: "Twisted side", tell: "The star marks an ovary that is swollen, with its follicles gone." },
-        { img: "explore/torsion-typical", type: "us", src: "frei", title: "Other side", tell: "Her other ovary is a typical size." },
+        { img: "explore/torsion-typical", type: "us", src: "frei", title: "Side that is not twisted", tell: "Her ovary on the side that is not twisted. It is a typical size." },
+        { img: "explore/torsion-us", type: "us", src: "frei", title: "Twisted side", tell: "The star marks her twisted ovary. It is swollen, and its follicles are gone." },
         { img: "explore/torsion-ct", type: "ct", src: "frei", tell: "The star marks the swollen ovary, out of its usual place." } ] },
       { id: "blocked", name: "Blocked period", line: "A closed hymen. Both scans are the same 13-year-old.", pics: [
         { img: "born/blocked-hymen", type: "draw", src: "tani", tell: "Red is trapped period blood in the vagina." },
@@ -1260,8 +1269,9 @@ window.CONTENT = {
       pics: [{ img: "uterus/fibroid-teen-us", label: "Ultrasound", alt: "Ultrasound of a large gray fibroid, about 10 centimeters wide." }, { img: "uterus/fibroid-teen-mri", label: "MRI", alt: "MRI from the side showing a very large round fibroid that fills the lower belly." }] },
     treat: { heading: "What doctors can do", lines: ["Many fibroids only need to be watched.", "There are medicines for heavy bleeding and pain, and some that shrink fibroids.", "There are also procedures and surgery. The choice depends on size, place, symptoms and what the person wants."] },
     todo: { heading: "What you can do", items: ["Tell a doctor if you need a new pad or tampon more often than every 2 hours, pass clots bigger than a quarter, or bleed for more than 7 days.", "If you soak one every hour for 2 hours or more, or feel dizzy or faint, get help right away.", "Ask if you should be checked for anemia.", "Ask: \"Could it be fibroids, adenomyosis, or both?\""] },
-    credit: "Drawing: Blausen Medical, CC BY-SA 4.0, cropped. MRI of the kinds: Donnez J and Dolmans MM (2016), Human Reproduction Update, CC BY 4.0, cropped. Teen scans: Morita N et al. (2019), Medicine, CC BY 4.0, cropped.",
+    credit: "Typical uterus: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped. Fibroid drawing: Blausen Medical, CC BY-SA 4.0, cropped. MRI of the kinds: Donnez J and Dolmans MM (2016), Human Reproduction Update, CC BY 4.0, cropped. Teen scans: Morita N et al. (2019), Medicine, CC BY 4.0, cropped.",
     creditLinks: [
+      { label: "Typical uterus", url: "https://commons.wikimedia.org/wiki/File:Blausen_0399_FemaleReproSystem_01.png" },
       { label: "Blausen", url: "https://commons.wikimedia.org/wiki/File:Uterine_Fibroids.png" },
       { label: "Donnez 2016", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5853598/" },
       { label: "Morita 2019", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6919386/" }
@@ -1287,8 +1297,9 @@ window.CONTENT = {
     tests: { heading: "How doctors look for it", lines: ["Ultrasound comes first.", "MRI helps when the ultrasound is not clear, or when endo or a difference you were born with might be there too."] },
     treat: { heading: "What doctors can do", lines: ["There are pain medicines and hormone treatments. What helps is different for each person.", "Doctors try to avoid surgery on the uterus in teens."] },
     todo: { heading: "What you can do", items: ["Tell a doctor about both the pain and the bleeding.", "Ask: \"Could this be adenomyosis as well as endo?\"", "Ask to be checked for anemia if your periods are heavy."] },
-    credit: "Drawing: DBCLS Togo Picture Gallery, CC BY 4.0. Kinds: Yang S et al. (2026), Int J Med Sci, made in BioRender, CC BY 4.0, cropped. MRI: Agostinho L et al. (2017), Insights into Imaging, CC BY 4.0, and Donnez J and Dolmans MM (2016), Human Reproduction Update, CC BY 4.0.",
+    credit: "Typical uterus: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped. Drawing: DBCLS Togo Picture Gallery, CC BY 4.0. Kinds: Yang S et al. (2026), Int J Med Sci, made in BioRender, CC BY 4.0, cropped. MRI: Agostinho L et al. (2017), Insights into Imaging, CC BY 4.0, and Donnez J and Dolmans MM (2016), Human Reproduction Update, CC BY 4.0.",
     creditLinks: [
+      { label: "Typical uterus", url: "https://commons.wikimedia.org/wiki/File:Blausen_0399_FemaleReproSystem_01.png" },
       { label: "DBCLS", url: "https://commons.wikimedia.org/wiki/File:202503_Adenomyosis.svg" },
       { label: "Yang 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685038/" },
       { label: "Agostinho 2017", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5707223/" },
@@ -1799,16 +1810,16 @@ window.CONTENT = {
     links: "Trusted links on this",
     noImg: "No picture yet",
     items: [
-      { side: "explore:", img: "explore/omma-us", line: "Ultrasound, MRI, CT, X-ray and more. Can you spot it?", ages: "all" },
       { side: "periods:", img: "explore/typical-uterus", line: "What is usual, and when to get checked", ages: "all" },
+      { side: "hormones:", img: "hormones/cycle", line: "Who does what, and what \"estrogen dominance\" means" },
       { side: "pain:", img: "pain/nerves", line: "Why it hurts, what helps, and when to ask for more", ages: "all" },
+      { side: "explore:", img: "explore/omma-us", line: "Ultrasound, MRI, CT, X-ray and more. Can you spot it?", ages: "all" },
       { side: "endo:", img: "endo/organs", line: "The four kinds, where it can be, and what doctors can do" },
       { side: "born:", img: "born/didelphys-1", line: "Ways a uterus or vagina can form differently" },
       { side: "gut:", img: "endo/adhesions", line: "Gut symptoms, bowel adhesions, diaphragm endo" },
       { side: "pmos:", img: "pmos/ovary", line: "Irregular periods, acne and extra hair" },
       { side: "adeno:", img: "explore/adeno-drawing", line: "Lining that grows into the muscle wall" },
       { side: "fibroids:", img: "uterus/fibroid-drawing", line: "Growths of muscle in the uterus" },
-      { side: "hormones:", img: "hormones/cycle", line: "Who does what, and what \"estrogen dominance\" means" },
       { side: "bc:", img: "bc/pills", line: "What each kind can help, what it can cause, and what to ask" },
       { side: "tests:", img: "explore/laparoscopy", line: "Scans, cameras and blood tests, and what each one is for" },
       { side: "tss:", img: "tss/tampon-cup", line: "Tampons, cups, and the signs to know" },
