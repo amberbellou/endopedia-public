@@ -799,6 +799,33 @@ main.enter>*{animation:rise .28s ease both}
   }
   // One picture with a caption, for the newer topic pages (P.pic).
   const onePic = P => `<section><figure${P.pic.size?` class="${esc(P.pic.size)}"`:""}>${zoomP(P.pic.img,P.pic.alt,P.pic.ratio)}<figcaption>${esc(P.pic.cap)}</figcaption></figure></section>`;
+  // How your body works: parts, one month in drawings, then differences from birth (names and drawings come from C.born).
+  function bodyPage(){
+    const B=C.body, M=B.month, W=B.two, X=B.shapes, by=id=>C.born.types.find(t=>t.id===id);
+    const fig = p => `<figure${p.size?` class="${esc(p.size)}"`:""}>${zoomP(p.img,p.alt,p.ratio)}<figcaption>${esc(p.cap)}</figcaption></figure>`;
+    const figs = a => a.length===2&&a[0].ratio!=="1000/378" ? `<div class="pair">${a.map(fig).join("")}</div>` : `<div class="pics">${a.map(fig).join("")}</div>`;
+    const tile = i => { const t=by(i.id); return `<button class="tile" type="button" data-side="born:${esc(i.id)}">
+      <span class="fig"><img src="img/${esc(i.img||"born/"+(t.hero||t.variations[0]).img)}.webp" alt="" loading="lazy"></span><b>${esc(t.name)}</b><span class="muted">${esc(t.med)}</span><span>${esc(i.line)}</span></button>`; };
+    return `<div class="born">${topicsBack()}<h2>${esc(B.heading)}</h2>${lines(B.intro)}
+      <section><h3>${esc(B.place.heading)}</h3>${fig(B.place.pic)}</section>
+      <section><h3>${esc(B.parts.heading)}</h3><figure>${zoomP(C.typical.img,C.typical.alt,C.typical.ratio)}<figcaption>${esc(C.typical.cap)}</figcaption></figure>${defList(B.parts.list)}<p>${sideLink("vulva:")}</p></section>
+      <section><h3>${esc(B.beside.heading)}</h3>${fig(B.beside.pic)}<div style="margin-top:10px">${bullets(B.beside.lines)}</div></section>
+      <section><h3>${esc(M.heading)}</h3>${lines(M.intro)}
+        ${M.steps.map((s,i)=>`<div class="panel kind"><h4>${i+1}. ${esc(s.name)}</h4>${figs(s.pics)}<div style="margin-top:10px">${bullets(s.lines)}</div></div>`).join("")}
+        <div style="margin-top:14px">${fig(M.all)}</div><p class="muted" style="margin-top:8px">${esc(M.note)} ${esc(C.endoPics.zoomHint)}</p><p>${sideLink("hormones:")}</p></section>
+      ${part(B.usual)}<p>${sideLink("periods:")} ${sideLink("pain:")}</p>
+      ${part(B.endo)}<p>${sideLink("endo:")}</p>
+      <section><h3>${esc(W.heading)}</h3><p class="med">${esc(C.born.labels.med)}: <b>${esc(W.med)}</b></p><p>${esc(W.intro)}</p>
+        <div class="pair">${fig({img:"born/normal",alt:C.born.typical.alt,ratio:"4/3",cap:W.typicalCap})}${fig({img:"born/didelphys-1",alt:W.twoAlt,ratio:"4/3",cap:W.twoCap})}</div>
+        <p class="muted">${esc(C.born.key)}</p>${bullets(W.lines)}
+        <div style="margin-top:12px">${fig({...by("didelphys").blockedImg,img:"born/"+by("didelphys").blockedImg.img,ratio:"4/3",size:"one"})}</div>
+        <p><button class="lnk" type="button" data-side="born:didelphys">${esc(C.born.cardLink)} ›</button></p></section>
+      <section><h3>${esc(X.heading)}</h3>${lines(X.intro)}<p class="muted">${esc(X.hint)}</p>
+        ${X.groups.map(g=>`<h4>${esc(g.heading)}</h4><div class="tiles">${g.items.map(tile).join("")}</div>${g.note?`<p style="margin-top:10px">${esc(g.note)}</p>`:""}${g.urgent?`<p class="urgentline">${esc(g.urgent)}</p>`:""}`).join("")}
+        <p style="margin-top:10px">${sideLink("born:")}</p></section>
+      <section class="panel"><h3>${esc(B.todo.heading)}</h3>${bullets(B.todo.items)}</section>
+      ${trusted("pain")}${research("body")}${credit(B)}</div>`;
+  }
   function tssPage(){
     const T=C.tss;
     return `<div class="born">${topicsBack()}<h2>${esc(T.heading)}</h2>${lines(T.intro)}${onePic(T)}
@@ -976,6 +1003,7 @@ main.enter>*{animation:rise .28s ease both}
     pmos: { label:()=>C.pmos.link, render:()=>pmosPage() },
     born: { label:()=>C.born.link, render:id=>{ const t=C.born.types.find(x=>x.id===id); return t?bornType(t):bornList(); } },
     endo: { label:()=>C.endoPics.link, render:()=>endoPage() },
+    body: { label:()=>C.body.link, render:()=>bodyPage() },
     tss: { label:()=>C.tss.link, render:()=>tssPage() },
     vulva: { label:()=>C.vulva.link, render:()=>vulvaPage() },
     sexpain: { label:()=>C.sexpain.link, render:()=>sexpainPage() },
