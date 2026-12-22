@@ -1230,5 +1230,65 @@
   "bytes": 525186,
   "file": "images/bc-pills.png",
   "status": "use"
+ },
+ {
+  "id": "tss-tampon-cup",
+  "section": "13. Newer topics and typical pictures",
+  "title": "Tampons and a menstrual cup",
+  "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tampon_and_cup_4.jpg",
+  "credit": "Jamin Mahmood of Vulvani, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tampon_and_cup_4.jpg",
+  "license": "CC BY-SA 4.0",
+  "bytes": 188789,
+  "file": "images/tss-tampon-cup.jpg",
+  "status": "use"
+ },
+ {
+  "id": "vulva-cruk",
+  "section": "13. Newer topics and typical pictures",
+  "title": "Vulva with labels",
+  "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Diagram_showing_the_anatomy_of_the_vulva_CRUK_285.svg",
+  "credit": "Cancer Research UK, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_anatomy_of_the_vulva_CRUK_285.svg",
+  "license": "CC BY-SA 4.0",
+  "bytes": 63800,
+  "file": "images/vulva-cruk.png",
+  "status": "use"
+ },
+ {
+  "id": "sti-chlamydia",
+  "section": "13. Newer topics and typical pictures",
+  "title": "Chlamydia under a microscope",
+  "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Chlamydia_trachomatis.tif",
+  "credit": "CDC PHIL #3802, Dr. E. Arum and Dr. N. Jacobs",
+  "page": "https://commons.wikimedia.org/wiki/File:Chlamydia_trachomatis.tif",
+  "license": "Public domain",
+  "bytes": 195111,
+  "file": "images/sti-chlamydia.jpg",
+  "status": "use"
+ },
+ {
+  "id": "bowel-cruk",
+  "section": "13. Newer topics and typical pictures",
+  "title": "Typical bowel with labels",
+  "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Diagram_showing_the_parts_of_the_large_bowel_CRUK_329.svg",
+  "credit": "Cancer Research UK, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_large_bowel_CRUK_329.svg",
+  "license": "CC BY-SA 4.0",
+  "bytes": 85977,
+  "file": "images/bowel-cruk.png",
+  "status": "use"
+ },
+ {
+  "id": "anat-lungs",
+  "section": "13. Newer topics and typical pictures",
+  "title": "Typical lungs and diaphragm",
+  "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Blausen_0770_RespiratorySystem_02.png",
+  "credit": "Blausen.com staff (2014). Medical gallery of Blausen Medical 2014. Via Wikimedia Commons.",
+  "page": "https://commons.wikimedia.org/wiki/File:Blausen_0770_RespiratorySystem_02.png",
+  "license": "CC BY 3.0",
+  "bytes": 967941,
+  "file": "images/anat-lungs.png",
+  "status": "use"
  }
 ]

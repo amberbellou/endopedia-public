@@ -573,7 +573,9 @@ window.CONTENT = {
         photos: [ { cap: "Deep endo", imgs: ["surg-deep-1", "surg-deep-2", "surg-deep-3", "surg-deep-4"] } ] },
       { name: "Outside the pelvis", med: "Extrapelvic endometriosis",
         lines: ["It can grow far from the uterus, like on the diaphragm, in the chest or in the belly wall.", "Symptoms show up in that place and often get worse around your period."],
-        photos: [] }
+        pic: { img: "endo/typical-diaphragm", ratio: "1085/520", alt: "Drawing of typical lungs with the diaphragm, a wide dome of muscle, under them. Labels name the right lung, the alveoli and the diaphragm.", cap: "A typical diaphragm. It is the muscle under your lungs that helps you breathe." },
+        note: "These are real photos from inside the body during surgery. You do not have to look. In the first photo, the endo is the small dark spots. In the second, it is inside the yellow circle.",
+        photos: [{ dir: "explore", ratio: "370/240", cap: "On the diaphragm", imgs: ["diaphragm-cam-1", "diaphragm-cam-2"], alts: ["Surgery photo of small dark spots of endo on the right side of the diaphragm, above the liver.", "Surgery photo of the left side of the diaphragm. A yellow circle marks a spot of endo."] }] }
     ],
     adhesions: {
       heading: "Adhesions", img: "adhesions",
@@ -625,11 +627,13 @@ window.CONTENT = {
         "Do not stop a medicine on your own. Ask your doctor first."
       ]
     },
-    credit: "Typical, organ and side view drawings: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped or with labels added by Arnold Reinhold. Adhesion drawing: Macpherson B et al. (2026), Human Reproduction Update, made in BioRender by E. Greaves, CC BY 4.0, cropped. Surgery photos: Leibetseder A et al. (2022), Multimedia Tools and Applications, CC BY 4.0, cropped.",
+    credit: "Typical, organ, lung and side view drawings: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped or with labels added by Arnold Reinhold. Diaphragm photos: Naem A et al. (2023), J Clin Med, CC BY 4.0, cropped. Adhesion drawing: Macpherson B et al. (2026), Human Reproduction Update, made in BioRender by E. Greaves, CC BY 4.0, cropped. Surgery photos: Leibetseder A et al. (2022), Multimedia Tools and Applications, CC BY 4.0, cropped.",
     creditLinks: [
       { label: "Blausen 1", url: "https://commons.wikimedia.org/wiki/File:Blausen_0349_Endometriosis.png" },
       { label: "Blausen 2", url: "https://commons.wikimedia.org/wiki/File:Blausen_0400_FemaleReproSystem_02b.png" },
       { label: "Blausen 3", url: "https://commons.wikimedia.org/wiki/File:Blausen_0399_FemaleReproSystem_01.png" },
+      { label: "Blausen 4", url: "https://commons.wikimedia.org/wiki/File:Blausen_0770_RespiratorySystem_02.png" },
+      { label: "Naem 2023", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10607902/" },
       { label: "Macpherson 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13731758/" },
       { label: "Leibetseder 2022", url: "https://link.springer.com/article/10.1007/s11042-021-11730-1" },
       { label: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/" },
@@ -1037,6 +1041,9 @@ window.CONTENT = {
     link: "Gut, bowel and diaphragm",
     heading: "Gut, bowel and diaphragm",
     intro: ["Endo can affect your gut and your breathing muscle, not only your period."],
+    pic: { img: "gut/typical-bowel", ratio: "960/666", alt: "Drawing of a typical bowel inside the belly. Labels name the ascending, transverse and descending colon, the appendix, the sigmoid and the rectum.", cap: "A typical bowel. When endo is on the bowel, it is most often on the last parts: the sigmoid and the rectum." },
+    credit: "Typical bowel drawing: Cancer Research UK, Wikimedia Commons, CC BY-SA 4.0. Adhesion drawing: Macpherson B et al. (2026), Human Reproduction Update, made in BioRender by E. Greaves, CC BY 4.0, cropped.",
+    creditLinks: [{ label: "Typical bowel", url: "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_large_bowel_CRUK_329.svg" }, { label: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" }, { label: "Macpherson 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13731758/" }, { label: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0/" }],
     gi: {
       heading: "Gut symptoms",
       items: ["Belly pain", "Bloating and gas", "Constipation", "Diarrhea, or needing to rush to the bathroom", "Pain when you poop", "Feeling like you are not finished", "Feeling sick or throwing up", "Blood in your poop around your period"],

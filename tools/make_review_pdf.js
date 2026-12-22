@@ -13,7 +13,7 @@ const C = window.CONTENT;
 
 // Keys that are not words shown to a reader of the 14 to 18 version.
 const SKIP = new Set(["img", "id", "url", "u", "creditUrl", "creditLinks", "credit", "src", "side", "alt",
-  "younger", "pageDate", "agePrompt", "ages", "topicsFirst", "type", "ratio", "size", "group", "flag", "for", "born",
+  "younger", "pageDate", "agePrompt", "ages", "topicsFirst", "type", "ratio", "size", "dir", "alts", "group", "flag", "for", "born",
   "ref", "one", "hero", "off", "cdc", "consentRef", "studies"]);
 // Sections in the order a reader meets them, with the name shown on the site.
 const SECTIONS = [
