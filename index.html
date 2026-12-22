@@ -587,7 +587,7 @@ main.enter>*{animation:rise .28s ease both}
         <button class="btn btn-primary" type="button" data-side="topics:">${esc(C.end.topics)}</button>
         <button class="btn btn-ghost" type="button" id="restart">${esc(C.end.restart)}</button></div>`;
     }, bind(el){
-      el.querySelector("#restart").onclick=()=>{S.age="older";S.q=0;S.ans={};S.checked.clear();S.places.clear();S.card=0;S.days="";S.pain=0;S.topic=null;S.side=null;S.cycle=null;S.cond=null;S.pick=null;S.exMode="find";S.exFind="endometrioma";S.exType="us";S.exOpen.clear();S.say={};S.horm=null;S.bc=null;S.chk={};S.sexOk=false;idx=0;go(0);};
+      el.querySelector("#restart").onclick=()=>{S.age="older";S.q=0;S.ans={};S.checked.clear();S.places.clear();S.card=0;S.days="";S.pain=0;S.topic=null;S.side=null;S.cycle=null;S.cond=null;S.pick=null;S.exMode="find";S.exFind="typical";S.exType="us";S.exOpen.clear();S.say={};S.horm=null;S.bc=null;S.chk={};S.sexOk=false;idx=0;go(0);};
     }}
   ].filter(s=>s.id!=="voices" || (C.voices.stories||[]).length);
 
@@ -635,12 +635,12 @@ main.enter>*{animation:rise .28s ease both}
   }
   function endoPage(){
     const E=C.endoPics, W=E.where, A=E.adhesions;
-    const photos = k => S.age!=="older" && k.photos.length ? `<p class="muted">${esc(C.explore.camLocked)}</p>` : k.photos.length ? `<details class="photos"><summary>${esc(E.photosShow)}</summary><p class="muted">${esc(E.photosNote)}</p>
-      ${k.photos.map(g=>`<p class="phcap">${esc(g.cap)}</p><div class="shots">${g.imgs.map((m,i)=>zoom(m,"Surgery photo "+(i+1)+". "+g.cap+".","endo","345/194")).join("")}</div>`).join("")}</details>`
+    const photos = k => S.age!=="older" && k.photos.length ? `<p class="muted">${esc(C.explore.camLocked)}</p>` : k.photos.length ? `<details class="photos"><summary>${esc(E.photosShow)}</summary><p class="muted">${esc(k.note||E.photosNote)}</p>
+      ${k.photos.map(g=>`<p class="phcap">${esc(g.cap)}</p><div class="shots">${g.imgs.map((m,i)=>zoom(m,g.alts?g.alts[i]:"Surgery photo "+(i+1)+". "+g.cap+".",g.dir||"endo",g.ratio||"345/194")).join("")}</div>`).join("")}</details>`
       : `<div class="fig none">${esc(E.noPic)}</div>`;
     return `<div class="born">${topicsBack()}<h2>${esc(E.heading)}</h2>${lines(E.intro)}
       <section><figure>${zoomP(C.typical.img,C.typical.alt,C.typical.ratio)}<figcaption>${esc(C.typical.cap)}</figcaption></figure><figure style="margin-top:14px">${zoom(E.organs.img,E.organs.alt,"endo","2340/2280")}<figcaption>${esc(E.organs.cap)}</figcaption></figure><p class="muted" style="margin-top:6px">${esc(E.zoomHint)}</p></section>
-      <section><h3>${esc(E.kindsHeading)}</h3>${E.kinds.map((k,i)=>`<div class="panel kind"><h4>${i+1}. ${esc(k.name)}</h4><p class="med">${esc(C.born.labels.med)}: <b>${esc(k.med)}</b></p>${bullets(k.lines)}${photos(k)}</div>`).join("")}</section>
+      <section><h3>${esc(E.kindsHeading)}</h3>${E.kinds.map((k,i)=>`<div class="panel kind"><h4>${i+1}. ${esc(k.name)}</h4><p class="med">${esc(C.born.labels.med)}: <b>${esc(k.med)}</b></p>${bullets(k.lines)}${k.pic?`<figure style="margin:12px 0">${zoomP(k.pic.img,k.pic.alt,k.pic.ratio)}<figcaption>${esc(k.pic.cap)}</figcaption></figure>`:""}${photos(k)}</div>`).join("")}</section>
       <section><h3>${esc(A.heading)}</h3>${bullets(A.lines)}<div style="margin-top:10px">${zoom(A.img,A.alt,"endo","829/858")}</div></section>
       <section><h3>${esc(W.heading)}</h3><p>${esc(W.intro)}</p><ul class="nums">${W.list.map(x=>`<li><span>${esc(x.place)}</span><b>${esc(x.n)}</b></li>`).join("")}</ul>
         <div style="margin-top:12px">${zoom(W.img,W.alt,"endo","2195/1682")}</div><p class="muted" style="margin-top:6px">${esc(W.note)}</p></section>
@@ -679,13 +679,13 @@ main.enter>*{animation:rise .28s ease both}
   const part = (p,list) => `<section><h3>${esc(p.heading)}</h3>${bullets(list||p.lines)}${p.urgent?`<p class="urgentline">${esc(p.urgent)}</p>`:""}</section>`;
   function gutPage(){
     const G=C.gut, D=G.diaphragm, A=C.endoPics.adhesions;
-    return `<div class="born">${topicsBack()}<h2>${esc(G.heading)}</h2>${lines(G.intro)}
+    return `<div class="born">${topicsBack()}<h2>${esc(G.heading)}</h2>${lines(G.intro)}${onePic(G)}
       <section><h3>${esc(G.gi.heading)}</h3>${bullets(G.gi.items)}${G.gi.lines.map(l=>`<p style="margin-top:8px">${esc(l)}</p>`).join("")}</section>
       ${part(G.ibs)}${part(G.bowel)}${part(G.appendix)}
       <section><h3>${esc(G.adhesions.heading)}</h3>${bullets(G.adhesions.lines)}<div style="margin-top:10px">${zoom(A.img,A.alt,"endo","829/858")}</div><p class="urgentline">${esc(G.adhesions.urgent)}</p></section>
       <section><h3>${esc(D.heading)}</h3>${bullets(D.lines)}<p style="margin-top:12px">${esc(D.ask)}</p>${numsList(D.list)}${bullets(D.more)}<p class="urgentline">${esc(D.urgent)}</p></section>
       <section class="panel"><h3>${esc(G.todo.heading)}</h3>${bullets(G.todo.items)}</section>
-      ${trusted("endo")}${research("gut")}<p class="credit">${esc("Adhesion drawing: Macpherson B et al. (2026), Human Reproduction Update, made in BioRender by E. Greaves, CC BY 4.0, cropped.")}</p></div>`;
+      ${trusted("endo")}${research("gut")}${credit(G)}</div>`;
   }
   function testAnswer(c){
     const L=C.tests.pickLabels;
