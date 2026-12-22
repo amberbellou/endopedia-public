@@ -550,7 +550,7 @@ window.CONTENT = {
       { id: "bathroom", strong: true, text: "It hurts to pee or poop, especially around my period.", card: "Pain when peeing or pooping, especially around my period" },
       { id: "uti", text: "I keep being told I have a UTI or stomach problem, but treatment does not fix it or tests come back clear.", card: "Repeated UTI or stomach diagnoses that treatment does not fix, or clear tests" },
       { id: "long", strong: true, text: "My bleeding lasts much longer than a week, or it does not stop.", card: "Bleeding that lasts much longer than a week or does not stop" },
-      { id: "family", text: "Someone in my family has endometriosis.", card: "Family history of endometriosis" },
+      { id: "family", text: "Someone in my family has endometriosis.", unsure: "I don't know", card: "Family history of endometriosis" },
       { id: "gap", pmos: true, text: "My periods are often more than 6 weeks apart, or I have gone more than 3 months without one.", card: "Periods often more than 6 weeks apart, or more than 3 months without one" },
       { id: "hair", pmos: true, text: "I get thick, dark hair on my face, chest, belly or back.", card: "Thick, dark hair on the face, chest, belly or back" },
       { id: "acne", pmos: true, text: "I have bad acne, or acne that does not get better with creams.", card: "Bad acne, or acne that creams do not help" }
@@ -590,7 +590,7 @@ window.CONTENT = {
       lines: [
         "Some signs count more than others. The ones that count most are pain that makes you miss things, pain that makes you feel sick, pain that painkillers do not help, pain between periods, pain when you pee or poop, and bleeding that lasts much longer than a week.",
         "One yes to any of those is enough for the quiz to say get checked. A sometimes counts for half, so two of them are enough.",
-        "Very heavy periods, a UTI or stomach problem that treatment does not fix, and endometriosis in the family count for half as much. Two yes answers together are enough.",
+        "Very heavy periods, a UTI or stomach problem that treatment does not fix, and endometriosis in the family count for half as much. Two yes answers together are enough. If you do not know about your family, that does not count as a sign.",
         "For PMOS, long gaps between periods are enough alone. Hair and acne are enough when you have both.",
         "We wrote these rules from health advice and studies. Nobody has tested them as a medical test."
       ]
