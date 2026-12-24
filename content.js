@@ -6,8 +6,15 @@ window.CONTENT = {
     tagline: "Is my period pain normal?",
     disclaimer: "This is education, not a diagnosis. Talk to a doctor about your symptoms.",
     copyright: "© 2026 Ambrine Bellou",
-    draftBanner: "Prototype. The medical wording has not been reviewed by a doctor yet.", helpNow: "Get help now", updated: "22 Dec 2026", next: "Next", onPage: "On this page",
-    tabs: { home: "Home", help: "Get help", links: "Links" }
+    draftBanner: "Prototype. The medical wording has not been reviewed by a doctor yet.", helpNow: "Get help now", updated: "23 Dec 2026", next: "Next", onPage: "On this page",
+    tabs: { home: "Home", help: "Get help", links: "Links" },
+    // Fill in email to show a Contact part on the About page. Leave it empty to hide it.
+    contact: {
+      email: "",
+      heading: "Contact",
+      ask: "Found a mistake, a broken link or something hard to understand? Write to",
+      note: "Please do not send private health details. For medical questions, talk to a doctor or a school nurse."
+    }
   },
 
   // Peer-reviewed sources, checked 19 Nov 2026. Shown under 'Read the research'.
@@ -38,9 +45,11 @@ window.CONTENT = {
     ],
     "urgent": [
       { "cite": "NHS (UK). Ectopic pregnancy: symptoms.", "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/symptoms/", "supports": "Belly pain or bleeding with a missed period or possible pregnancy needs urgent care." },
-      { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden pain, often on one side, that can come and go, usually with nausea and vomiting." },
+      { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden belly pain that can come and go, with nausea and vomiting." },
+      { "cite": "Cleveland Clinic. Ovarian torsion (23 Jul 2024).", "url": "https://my.clevelandclinic.org/health/diseases/ovarian-torsion", "supports": "A twisted ovary is an emergency. The pain is most often all over the lower belly. It can also be on one side only." },
       { "cite": "Centers for Disease Control and Prevention (US). About Heavy Menstrual Bleeding.", "url": "https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html", "supports": "Signs of heavy bleeding: soaking through pads or tampons every hour for several hours, periods longer than 7 days, and large clots." },
-      { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 785: Screening and Management of Bleeding Disorders in Adolescents With Heavy Menstrual Bleeding. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31441825/", "supports": "How heavy bleeding in teens is checked, and when it is an emergency." },
+      { "cite": "Cleveland Clinic. Menorrhagia, heavy menstrual bleeding (1 Jul 2024).", "url": "https://my.clevelandclinic.org/health/diseases/17734-menorrhagia-heavy-menstrual-bleeding", "supports": "Soaking a pad or tampon every hour for more than 2 hours in a row is a sign of heavy bleeding. Soaking 2 or more an hour for 2 to 3 hours means see a doctor or go to the emergency room." },
+      { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 785: Screening and Management of Bleeding Disorders in Adolescents With Heavy Menstrual Bleeding. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31441825/", "supports": "How heavy bleeding in teens is checked and treated." },
       { "cite": "NHS (UK). Stroke: symptoms.", "url": "https://www.nhs.uk/conditions/stroke/symptoms/", "supports": "Weakness on one side, trouble speaking and sudden severe headache need an emergency call." },
       { "cite": "US Food and Drug Administration. The Facts on Tampons and Tampon Safety (content current as of 15 Sep 2026).", "url": "https://www.fda.gov/consumers/consumer-updates/facts-tampons-and-how-use-them-safely", "supports": "Signs of toxic shock syndrome during or soon after a period need medical help right away." }
     ],
@@ -89,7 +98,8 @@ window.CONTENT = {
     // quote from the full text of Nickel 2025 and Teede 2023. ACOG 760 and Yuan 2025
     // are used on other pages too and were read earlier.
     "myths": [
-      { "cite": "ACOG Committee Opinion No. 760 (2018). Dysmenorrhea and Endometriosis in the Adolescent. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/30461694/", "supports": "Period pain that gets in the way of life should be checked." },
+      { "cite": "ACOG Committee Opinion No. 760 (2018). Dysmenorrhea and Endometriosis in the Adolescent. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/30461694/", "supports": "If period pain does not get better after 3 to 6 months of treatment, doctors should look for another cause." },
+      { "cite": "NHS (UK). Endometriosis (reviewed 27 August 2024).", "url": "https://www.nhs.uk/conditions/endometriosis/", "supports": "See a doctor if your symptoms affect your everyday life." },
       { "cite": "NHS (UK). Starting your periods (reviewed 5 Jan 2023).", "url": "https://www.nhs.uk/conditions/periods/starting-periods/", "supports": "A tampon cannot get lost inside you, and who can take it out if you cannot." },
       { "cite": "Office on Women's Health (US). Physical activity and your menstrual cycle (updated 16 Feb 2021).", "url": "https://womenshealth.gov/getting-active/physical-activity-menstrual-cycle", "supports": "It is OK to exercise during your period, and some people who exercise often have less painful cramps." },
       { "cite": "World Health Organization (2025). Endometriosis fact sheet.", "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis", "supports": "Endo can affect people from their first period on. There is no cure yet. A hysterectomy is not a cure, and some people still have symptoms after it." },
@@ -99,7 +109,7 @@ window.CONTENT = {
       { "cite": "Girum T, Wasie A (2018). Return of fertility after discontinuation of contraception: a systematic review and meta-analysis. Contracept Reprod Med.", "url": "https://pubmed.ncbi.nlm.nih.gov/30062044/", "supports": "In 22 studies of 14,884 women who stopped birth control to get pregnant, 83 in 100 were pregnant within 12 months. How long they had used the pill made no clear difference." },
       { "cite": "Todd N, Black A (2020). Contraception for Adolescents. J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053440/", "supports": "After the shot, it can take longer to get pregnant." },
       { "cite": "CDC. HPV vaccine safety (6 Mar 2025).", "url": "https://www.cdc.gov/vaccine-safety/vaccines/hpv.html", "supports": "The CDC and FDA have not found proof that HPV vaccines cause problems with having children." },
-      { "cite": "CDC. HPV vaccination.", "url": "https://www.cdc.gov/hpv/vaccines/index.html", "supports": "The vaccine prevents cancers caused by HPV." },
+      { "cite": "CDC. HPV vaccination.", "url": "https://www.cdc.gov/hpv/vaccines/index.html", "supports": "The vaccine could prevent more than 90 in 100 cancers caused by HPV." },
       { "cite": "US Food and Drug Administration. 6 Tip-offs to Rip-offs: Don't Fall for Health Fraud Scams (4 Mar 2021).", "url": "https://www.fda.gov/consumers/consumer-updates/6-tip-offs-rip-offs-dont-fall-health-fraud-scams", "supports": "The warning signs: one product for everything, personal stories, quick fixes, all natural, miracle cures and conspiracy theories. Some all natural products had hidden medicines in them. Reviews can be fake." },
       { "cite": "US Federal Trade Commission. Common Health Scams (Nov 2024).", "url": "https://consumer.ftc.gov/articles/common-health-scams", "supports": "Pressure to act now is a warning sign. Ask a doctor first. Where to report." },
       { "cite": "Cleveland Clinic. Vaginal steaming (19 Apr 2022).", "url": "https://health.clevelandclinic.org/vaginal-steaming", "supports": "No evidence for the claims. It can burn you and lead to infections. The steam does not reach the uterus. People have done it for centuries." },
@@ -123,7 +133,8 @@ window.CONTENT = {
       { "cite": "MedlinePlus, US National Library of Medicine. Evaluating health information (26 Feb 2024).", "url": "https://medlineplus.gov/evaluatinghealthinformation.html", "supports": "Check who runs a site, who pays for it and whether it sells something." }
     ],
     "painPage": [
-      { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden pain, often on one side, that can come and go, usually with nausea and vomiting." },
+      { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden belly pain that can come and go, with nausea and vomiting." },
+      { "cite": "Cleveland Clinic. Ovarian torsion (23 Jul 2024).", "url": "https://my.clevelandclinic.org/health/diseases/ovarian-torsion", "supports": "A twisted ovary is an emergency. The pain is most often all over the lower belly. It can also be on one side only." },
       { "cite": "Sachedina A et al. (2020). Dysmenorrhea, Endometriosis and Chronic Pelvic Pain in Adolescents. J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053437/", "supports": "How common period pain is, the two kinds, prostaglandins, and what helps." },
       { "cite": "ACOG Committee Opinion No. 760 (2018). Dysmenorrhea and Endometriosis in the Adolescent. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/30461694/", "supports": "Look for another cause if treatment has not helped in 3 to 6 months. Endo is the leading one in teens." },
       { "cite": "Maddern J et al. (2020). Pain in Endometriosis. Front Cell Neurosci.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7573391/", "supports": "The bowel, bladder and uterus share nerve routes, and nerves can become more sensitive over time." },
@@ -158,7 +169,9 @@ window.CONTENT = {
       { "cite": "Yang S et al. (2026). Adolescent and Early-Onset Adenomyosis. Int J Med Sci.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685038/", "supports": "What is used for adenomyosis in teens, mostly based on adults." },
       { "cite": "Diaz I et al. (2025). Medical treatment of fibroids: FIGO best practice guidance. Int J Gynaecol Obstet.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12553110/", "supports": "Which kinds make bleeding from fibroids lighter." },
       { "cite": "Bachrach LK (2020). Hormonal Contraception and Bone Health in Adolescents. Front Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7472551/", "supports": "The bone warning on the shot." },
-      { "cite": "Reynolds LM et al. (2026). Depot Medroxyprogesterone Acetate and Cerebral Meningioma: systematic review. Cancers.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13114450/", "supports": "Meningioma was more common with the shot, mostly after 2 years or more." },
+      { "cite": "Reynolds LM et al. (2026). Depot Medroxyprogesterone Acetate and Cerebral Meningioma: systematic review. Cancers.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13114450/", "supports": "Meningioma was more common with the shot. The link was strongest with 2 years or more of use." },
+      { "cite": "CDC (2024). US Medical Eligibility Criteria: combined hormonal contraceptives.", "url": "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html", "supports": "Migraine with aura and combined pills are each linked to more strokes. The patch and ring get the same ratings as the pills." },
+      { "cite": "CDC (2024). US Selected Practice Recommendations: exams and tests before starting birth control.", "url": "https://www.cdc.gov/contraception/hcp/usspr/tests-before-contraception.html", "supports": "An exam inside the body is needed before an IUD. It is not needed before the pill, patch, ring, implant or shot." },
       { "cite": "NHS. Side effects and risks of the combined pill.", "url": "https://www.nhs.uk/contraception/methods-of-contraception/combined-pill/side-effects/", "supports": "Common side effects in the first months, and clots." },
       { "cite": "NHS. Blood clots.", "url": "https://www.nhs.uk/conditions/blood-clots/", "supports": "Warning signs of a clot." },
       { "cite": "NHS. Symptoms of a stroke.", "url": "https://www.nhs.uk/conditions/stroke/symptoms/", "supports": "Warning signs of a stroke." }
@@ -167,9 +180,11 @@ window.CONTENT = {
       { "cite": "ACOG Committee Opinion 651 (2015). Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/26595586/", "supports": "The middle age for a first period is between 12 and 13." },
       { "cite": "Srilanchakon K et al. (2025). Precocious puberty: a comprehensive review. Asian Biomed.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12189176/", "supports": "Early means breast growth before 8 or a period before 9.5. Most have no cause found. Tests and treatment." },
       { "cite": "Smets AM et al. (2025). Abdominal imaging in precocious puberty in girls. Pediatr Radiol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11982095/", "supports": "The kinds of early puberty: central, peripheral and incomplete." },
+      { "cite": "Aftab S et al. (2022). Precocious puberty: clinical profile and etiological classification. Pak J Med Sci.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121963/", "supports": "The central kind is more common. At one children's hospital it was 22 of 26 girls with early puberty." },
       { "cite": "Sophie Gibson ME et al. (2020). Where Have the Periods Gone? J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053439/", "supports": "What counts as late or stopped, and how stress, not eating enough and a lot of exercise can stop periods and weaken bones." },
       { "cite": "Mörö S et al. (2024). Girls referred for amenorrhea: analysis of a patient series from a specialist center. Front Public Health.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10906086/", "supports": "In 423 girls at one specialist clinic in Finland, stress, exercise and low energy (functional hypothalamic amenorrhea) were behind 53% of late first periods and 72% of stopped periods. Late puberty can run in families." },
-      { "cite": "American College of Obstetricians and Gynecologists (2014). Committee Opinion No. 605: Primary Ovarian Insufficiency in Adolescents and Young Women. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/24945456/", "supports": "Ovaries that stop working early are rare, about 1 in 10,000 by age 20." },
+      { "cite": "American College of Obstetricians and Gynecologists (2014). Committee Opinion No. 605: Primary Ovarian Insufficiency in Adolescents and Young Women. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/24945456/", "supports": "What it means when ovaries stop working early, and that it is often found late in teens." },
+      { "cite": "Bakhsh H (2025). Management of Primary Ovarian Insufficiency in Adolescents and Young Women. Life.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12471269/", "supports": "Ovaries that stop working early are rare, about 1 in 10,000 under age 20." },
       { "cite": "Peña AS et al. (2022). Criteria for Diagnosis of Polycystic Ovary Syndrome during Adolescence. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9406411/", "supports": "What is usual for periods by years since the first one." }
     ],
     "fibroids": [
@@ -178,7 +193,9 @@ window.CONTENT = {
       { "cite": "Wang S et al. (2026). The estrogen-progestogen-oxidative stress network in uterine fibroids. Redox Rep.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12879505/", "supports": "Estrogen and progesterone both drive fibroids." },
       { "cite": "Donnez J, Dolmans MM (2016). Uterine fibroid management: from the present to the future. Hum Reprod Update.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5853598/", "supports": "The kinds of fibroids by place, shown on MRI." },
       { "cite": "Morita N et al. (2019). Uterine leiomyoma in a 13-year-old adolescent. Medicine.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6919386/", "supports": "Fibroids are extremely rare in teens. A 13-year-old with one was treated with keyhole surgery." },
-      { "cite": "Foti PV et al. (2019). Cross-sectional imaging of acute gynaecologic disorders, part II. Insights Imaging.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923316/", "supports": "MRI is the most accurate scan for fibroids." }
+      { "cite": "Foti PV et al. (2019). Cross-sectional imaging of acute gynaecologic disorders, part II. Insights Imaging.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923316/", "supports": "MRI is the most accurate scan for fibroids." },
+      { "cite": "Centers for Disease Control and Prevention (US). About Heavy Menstrual Bleeding.", "url": "https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html", "supports": "Bleeding is too heavy if you need a new pad or tampon in less than 2 hours, pass clots the size of a quarter or larger, or bleed for more than 7 days." },
+      { "cite": "Cleveland Clinic. Menorrhagia, heavy menstrual bleeding (1 Jul 2024).", "url": "https://my.clevelandclinic.org/health/diseases/17734-menorrhagia-heavy-menstrual-bleeding", "supports": "Soaking a pad or tampon every hour for more than 2 hours in a row is a sign of heavy bleeding. Soaking 2 or more an hour for 2 to 3 hours means see a doctor or go to the emergency room." }
     ],
     "adenoPage": [
       { "cite": "Martire FG et al. (2024). Adenomyosis and Adolescence. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11544982/", "supports": "Painful and heavy periods, no symptoms in about a third, and endo in about half of cases." },
@@ -189,7 +206,16 @@ window.CONTENT = {
     "tests": [
       { "cite": "NHS (UK). Colposcopy.", "url": "https://www.nhs.uk/tests-and-treatments/colposcopy/", "supports": "What happens at a colposcopy and how long it takes." },
       { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "Signs of a twisted ovary in teens." },
-      { "cite": "NHS (2023 to 2026). Ultrasound scan, MRI scan, CT scan, laparoscopy, hysteroscopy, colonoscopy, gastroscopy, colposcopy.", "url": "https://www.nhs.uk/tests-and-treatments/", "supports": "What each test is, how long it takes, how it feels, and recovery times." },
+      { "cite": "Cleveland Clinic. Ovarian torsion (23 Jul 2024).", "url": "https://my.clevelandclinic.org/health/diseases/ovarian-torsion", "supports": "A twisted ovary is an emergency. The pain is most often all over the lower belly. It can also be on one side only." },
+      { "cite": "NHS (UK). Ultrasound scan (reviewed 25 Feb 2025).", "url": "https://www.nhs.uk/tests-and-treatments/ultrasound-scan/", "supports": "Gel and a probe on the skin, sometimes a full bladder, and 10 to 45 minutes. An internal one uses a probe in the vagina." },
+      { "cite": "NHS (UK). MRI scan (reviewed 11 Sep 2025).", "url": "https://www.nhs.uk/tests-and-treatments/mri-scan/", "supports": "It takes 15 minutes to 1 hour and it is loud. Tell them about metal, or if small spaces scare you." },
+      { "cite": "NHS (UK). CT scan (reviewed 8 Nov 2023).", "url": "https://www.nhs.uk/tests-and-treatments/ct-scan/", "supports": "A large ring moves around you and uses X-rays. It takes 10 to 20 minutes." },
+      { "cite": "NHS (UK). X-ray (reviewed 4 Feb 2026).", "url": "https://www.nhs.uk/tests-and-treatments/x-ray/", "supports": "You keep still for a few seconds while the picture is taken." },
+      { "cite": "NHS (UK). Laparoscopy (reviewed 20 Dec 2023).", "url": "https://www.nhs.uk/tests-and-treatments/laparoscopy/", "supports": "You are asleep. The first cut is near the belly button. If it is only to look, it takes 30 to 60 minutes and up to 10 days to recover. Your shoulder can hurt after." },
+      { "cite": "NHS (UK). Hysteroscopy (reviewed 18 Jan 2024).", "url": "https://www.nhs.uk/tests-and-treatments/hysteroscopy/", "supports": "A camera goes through the vagina and cervix. It takes 10 to 15 minutes, it can hurt, and you can ask to stop." },
+      { "cite": "NHS (UK). Colonoscopy (reviewed 29 Sep 2026).", "url": "https://www.nhs.uk/tests-and-treatments/colonoscopy/", "supports": "You take laxatives first. It takes 30 to 45 minutes, and you can have medicine to relax." },
+      { "cite": "NHS (UK). Gastroscopy (reviewed 13 Aug 2026).", "url": "https://www.nhs.uk/tests-and-treatments/gastroscopy/", "supports": "A camera goes in through the mouth. You can have a numbing spray or medicine to relax." },
+      { "cite": "NHS (UK). Cystoscopy: how it is done (reviewed 29 Jan 2024).", "url": "https://www.nhs.uk/tests-and-treatments/cystoscopy/how-its-done/", "supports": "A camera goes in through the opening you pee from, with numbing gel or while you are asleep." },
       { "cite": "Policriti MA et al. (2026). Ultrasound modalities and age-specific normative findings in pediatric and adolescent gynecology (2026). Front Reprod Health.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13682351/", "supports": "Ultrasound over the belly comes first at every age. Internal ultrasound in teens is only for some, and only with their agreement." },
       { "cite": "Becker CM et al. (2022). ESHRE guideline: endometriosis. Hum Reprod Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/", "supports": "Use ultrasound or MRI, a normal scan does not rule out endo, no blood test finds endo, and laparoscopy is for when scans are normal or treatment has not worked." },
       { "cite": "As-Sanie S et al. (2025). Endometriosis: A Review. JAMA.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13498397/", "supports": "Ultrasound finds endometriomas well, deep endo less well, and surface endo poorly." },
@@ -418,14 +444,17 @@ window.CONTENT = {
         "cite": "Hall EM et al. (2024). Systematic review and meta-analysis of the etiology of heavy menstrual bleeding in 2,770 adolescent females. BMC Womens Health.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10880246/",
         "supports": "Heavy bleeding in teens has several possible causes, so a doctor needs to look into it."
-      }
+      },
+      { "cite": "Centers for Disease Control and Prevention (US). About Heavy Menstrual Bleeding.", "url": "https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html", "supports": "Bleeding is too heavy if you need a new pad or tampon in less than 2 hours, pass clots the size of a quarter or larger, or bleed for more than 7 days." },
+      { "cite": "Cleveland Clinic. Menorrhagia, heavy menstrual bleeding (1 Jul 2024).", "url": "https://my.clevelandclinic.org/health/diseases/17734-menorrhagia-heavy-menstrual-bleeding", "supports": "Soaking a pad or tampon every hour for more than 2 hours in a row is a sign of heavy bleeding. Soaking 2 or more an hour for 2 to 3 hours means see a doctor or go to the emergency room." }
     ],
     "shoulder": [
       {
         "cite": "Piccus R et al. (2021). Diagnosis and treatment of diaphragmatic endometriosis: results of an international patient survey. Eur J Obstet Gynecol Reprod Biol.",
         "url": "https://doi.org/10.1016/j.ejogrb.2021.03.003",
-        "supports": "Over half of patients with diaphragm endo had shoulder pain, and many saw a doctor 5 times before being referred."
+        "supports": "Over half of patients with diaphragm endo had shoulder pain. Half of them waited 2 years or more to find out. The authors say patients and doctors did not know enough about it."
       },
+      { "cite": "Nezhat C et al. (2024). Thoracic Endometriosis Syndrome: A Comprehensive Review. J Clin Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678721/", "supports": "Endo on the diaphragm can irritate the phrenic nerve, and the pain is then felt near the shoulder or neck." },
       {
         "cite": "Lukac S et al. (2022). Extragenital Endometriosis in the Differential Diagnosis of Non-Gynecological Diseases. Dtsch Arztebl Int.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9472266/",
@@ -472,7 +501,7 @@ window.CONTENT = {
       {
         "cite": "Gallagher JS et al. (2018). The Impact of Endometriosis on Quality of Life in Adolescents. J Adolesc Health.",
         "url": "https://doi.org/10.1016/j.jadohealth.2018.06.027",
-        "supports": "Young people with endo had worse physical and mental quality of life, and longer delays made it worse."
+        "supports": "Young people with endo had worse physical and mental quality of life, and longer delays went with worse scores."
       },
       {
         "cite": "DiVasta AD et al. (2018). Spectrum of symptoms in women diagnosed with endometriosis during adolescence vs adulthood. Am J Obstet Gynecol.",
@@ -515,8 +544,9 @@ window.CONTENT = {
     heading: "Is my period pain normal?",
     lines: [
       "Period pain that stops your life is not something you have to just put up with.",
-      "This takes about 5 minutes. It is private: no sign-up, and nothing you tap is saved."
+      "The quiz takes about 3 minutes. It is private: no sign-up, and nothing you tap is saved."
     ],
+    who: "A free guide to endometriosis and other period problems. It is written for ages 14 to 18, and anyone can use it.",
     agePrompt: "Pick your age so the words fit you:",
     ages: [
       { id: "younger", label: "I'm 11 to 13" },
@@ -524,7 +554,7 @@ window.CONTENT = {
     ],
     topicsBtn: "See all topics",
     start: "Start",
-    perks: ["About 5 minutes", "Nothing is saved", "Medical pictures"],
+    perks: ["3-minute quiz", "Nothing is saved", "Medical pictures"],
     topicsSkip: "Skip the quiz and see all topics",
     topicsFirst: "Pick your age first.",
     topicsNote: "Short pages with medical pictures. You can skip the quiz."
@@ -532,6 +562,7 @@ window.CONTENT = {
 
   checklist: {
     heading: "Quiz: should I get this checked?",
+    stepName: "Quiz",
     intro: "Answer one question at a time. This is not a medical test. It looks for signs of endometriosis and PMOS (PCOS) that are worth showing a doctor. Other things can cause them too. Only a doctor can tell you which.",
     answers: [
       { id: "yes", label: "Yes" },
@@ -964,10 +995,10 @@ window.CONTENT = {
       { src: "bleeding", title: "Bleeding that won't stop", quotes: [
           { q: "Sometimes I was bleeding for 6–7 weeks in a row and then I wasn’t for 3 months, and then I was again for a day. I could not make any sense of it", who: "Woman with heavy periods", ref: "Oderkerk et al. 2024", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11295660/" },
           { q: "It’s the bleeding, the constant bleeding that is the most frustrating part because I have to be stocked up with pads, have a spare of everything because I just don’t know when it’s going to happen", who: "Woman with endometriosis", ref: "Moradi et al. 2014", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4287196/" }
-        ], means: "Bleeding that lasts much longer than a usual period, or does not stop, is not normal and can have different causes.", todo: "Don't wait for it to stop on its own; see a doctor about it. If you soak a pad or tampon every hour for 2 hours or more, or feel dizzy or faint, get help right away." },
+        ], means: "Bleeding that lasts much longer than a usual period, or does not stop, is not normal and can have different causes.", todo: "Don't wait for it to stop on its own; see a doctor about it. If you soak a pad or tampon every hour for more than 2 hours in a row, or feel dizzy or faint, get help right away." },
       { src: "shoulder", title: "Shoulder pain", quotes: [
           { q: "I've talked to people online, and they've had it grow up into their lungs and all sorts of things.", who: "Woman with endometriosis, age 28", ref: "Senyel et al. 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13548267/", pre: true }
-        ], means: "The diaphragm is the muscle under your lungs. Its nerve, the phrenic nerve, connects to your shoulder, so the pain shows up there, often around your period. It can take years to find because the pain is so far from your pelvis.", todo: "If your shoulder or chest hurts around your period, tell your doctor it follows your cycle. If you have chest pain or trouble breathing, get help right away." },
+        ], means: "The diaphragm is the muscle under your lungs. Its nerve, the phrenic nerve, connects to your shoulder, so the pain shows up there, often around your period. It can take years to find, because many patients and doctors do not know about it.", todo: "If your shoulder or chest hurts around your period, tell your doctor it follows your cycle. If you have chest pain or trouble breathing, get help right away." },
       { src: "imaging", title: "Normal tests", quotes: [
           { q: "Just because I'd had ultrasounds and MRIs and everything, and everything always came back clear so I thought I was a hypochondriac. I was told I was a hypochondriac.", who: "Woman with endometriosis", ref: "Ilschner et al. 2022", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8984272/" },
           { q: "They thought originally that I might have had Crohn’s, so I’ve had 3 colonoscopies and 2 endoscopies.", who: "Woman with endometriosis", ref: "Lightbourne et al. 2024", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10905982/" }
@@ -991,7 +1022,7 @@ window.CONTENT = {
       { src: "treatment", title: "Treatment is personal", quotes: [
           { q: "they changed my pill and stopped irregular bleeding but…I am still dealing with pain", who: "University student with gynecological pain", ref: "Paddock-Hall 2025", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12229034/", pre: true },
           { q: "Once I bled for over ten days. I was terrified and stopped the medication for several days before daring to ask the doctor", who: "Patient taking dienogest for endometriosis", ref: "Duan et al. 2026", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12901324/" }
-        ], means: "Hormone treatments work in different ways. The one that helps one person can make things worse for someone else, which is why there is no single right answer.", todo: "If a treatment is not working, or your pain gets worse on it, tell your doctor. Do not stop a medicine on your own without asking. You can ask about other options until you find what works for your body." }
+        ], means: "Hormone treatments work in different ways. The one that helps one person may not help someone else, and side effects differ too, so there is no single right answer.", todo: "If a treatment is not working, or your pain gets worse on it, tell your doctor. Do not stop a medicine on your own without asking. You can ask about other options until you find what works for your body." }
     ]
   },
 
@@ -1260,7 +1291,7 @@ window.CONTENT = {
       { id: "born", label: "Born with differences", first: "Ultrasound over your belly. For a closed hymen, a quick look at the outside.", next: "MRI, which shows the shape best. A scan of the kidneys.", miss: "3D ultrasound can help too." },
       { id: "cyst", label: "Ovarian cyst or twisted ovary", first: "Ultrasound over your belly.", next: "Laparoscopy if surgery is needed.", miss: "Sudden pain on one side needs help right away, especially if you feel sick or throw up, and even if it comes and goes. It can be a twisted ovary." },
       { id: "heavy", label: "Heavy bleeding", first: "A pregnancy test and a blood count to check for anemia.", next: "Blood tests for bleeding disorders. Ultrasound. Hysteroscopy for some people.", miss: "Bleeding disorders are one cause of heavy periods in teens." },
-      { id: "bladder", label: "Bladder pain", first: "A urine test for infection.", next: "Ultrasound or MRI. Cystoscopy for some people.", miss: "Blood in pee with your period is a clue, but only about 1 in 5 people with bladder endo have it." },
+      { id: "bladder", label: "Bladder pain", first: "A urine test for infection.", next: "Ultrasound or MRI. Cystoscopy for some people.", miss: "Blood in pee with your period is a clue, but fewer than 1 in 5 people with bladder endo have it." },
       { id: "gut", label: "Gut and bowel symptoms", first: "Talking about your symptoms and when they happen.", next: "Ultrasound or MRI if bowel endo is possible. Colonoscopy to check for other problems, like if you have bleeding.", miss: "A colonoscopy can look normal with bowel endo, because endo usually grows on the outside." },
       { id: "chest", label: "Shoulder or chest pain with periods", first: "A chest X-ray or CT if a collapsed lung is possible.", next: "MRI of the chest and belly. Keyhole surgery to look.", miss: "Chest pain or trouble breathing is an emergency." }
     ],
@@ -1536,7 +1567,7 @@ window.CONTENT = {
     teen: { heading: "A teen with a fibroid", lines: ["A 13-year-old felt bloated. An ultrasound and an MRI found one large fibroid.", "Doctors took it out with keyhole surgery. Cases like this are extremely rare."],
       pics: [{ img: "uterus/fibroid-teen-us", label: "Ultrasound", alt: "Ultrasound of a large gray fibroid, about 10 centimeters wide." }, { img: "uterus/fibroid-teen-mri", label: "MRI", alt: "MRI from the side showing a very large round fibroid that fills the lower belly." }] },
     treat: { heading: "What doctors can do", lines: ["Many fibroids only need to be watched.", "There are medicines for heavy bleeding and pain, and some that shrink fibroids.", "There are also procedures and surgery. The choice depends on size, place, symptoms and what the person wants."] },
-    todo: { heading: "What you can do", items: ["Tell a doctor if you need a new pad or tampon more often than every 2 hours, pass clots bigger than a quarter, or bleed for more than 7 days.", "If you soak one every hour for 2 hours or more, or feel dizzy or faint, get help right away.", "Ask if you should be checked for anemia.", "Ask: \"Could it be fibroids, adenomyosis, or both?\""] },
+    todo: { heading: "What you can do", items: ["Tell a doctor if you need a new pad or tampon more often than every 2 hours, pass clots the size of a quarter or bigger, or bleed for more than 7 days.", "If you soak one every hour for more than 2 hours in a row, or feel dizzy or faint, get help right away.", "Ask if you should be checked for anemia.", "Ask: \"Could it be fibroids, adenomyosis, or both?\""] },
     credit: "Typical uterus: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped. Fibroid drawing: Blausen Medical, CC BY-SA 4.0, cropped. MRI of the kinds: Donnez J and Dolmans MM (2016), Human Reproduction Update, CC BY 4.0, cropped. Teen scans: Morita N et al. (2019), Medicine, CC BY 4.0, cropped.",
     creditLinks: [
       { label: "Typical uterus", url: "https://commons.wikimedia.org/wiki/File:Blausen_0399_FemaleReproSystem_01.png" },
@@ -1744,7 +1775,7 @@ window.CONTENT = {
       { id: "fibroids", group: "help", label: "Fibroids", can: "Combined pills, progestin pills and the hormonal IUD can make bleeding lighter.", limit: "Combined pills do not shrink fibroids much. Fibroids are very rare in teens.", careful: "If a fibroid changes the shape of the space inside the uterus, an IUD may not fit.", ask: "\"Does my fibroid change the shape inside my uterus?\"", cdc: [2,2,1,1,1,1] },
       { id: "mood", group: "help", label: "Mood before periods", can: "Combined pills with a progestin called drospirenone can help PMDD.", limit: "Studies on birth control and mood do not agree. In one large study from Denmark, depression was more common in teens who used it, and other studies did not find that.", careful: "If your mood drops after you start, tell someone and call the doctor. If you feel hopeless, call or text 988 in the US.", ask: "\"Can I write down my mood before and after I start?\"", cdc: [1,1,1,1,1,1], cdcFor: "depression" },
       { id: "teen", group: "safe", label: "I am under 18", limit: "Age alone is not a reason against any kind.", cdc: [2,2,1,2,1,1] },
-      { id: "aura", group: "safe", label: "Migraine with aura", limit: "Aura means changes in sight, feeling or speech around a headache, like zigzag lines or blind spots. Migraine with aura and combined kinds are both linked to a higher risk of stroke.", ask: "\"Are my headaches migraine with aura?\"", cdc: [1,1,1,1,1,4] },
+      { id: "aura", group: "safe", label: "Migraine with aura", limit: "Aura means changes in sight, feeling or speech around a headache, like zigzag lines or blind spots. Migraine with aura and combined pills are both linked to a higher risk of stroke. The CDC rates the patch and ring the same way as the pills.", ask: "\"Are my headaches migraine with aura?\"", cdc: [1,1,1,1,1,4] },
       { id: "migraine", group: "safe", label: "Migraine, no aura", limit: "Tell the doctor about every kind of headache you get, and if it changes.", cdc: [1,1,1,1,1,2] },
       { id: "famclot", group: "safe", label: "Blood clots in my family", limit: "This means a parent, brother or sister.", ask: "\"Should I be tested for a clotting condition?\"", cdc: [1,1,1,1,1,2] },
       { id: "clot", group: "safe", label: "A clotting condition", limit: "The medical word is thrombophilia. Factor V Leiden is one kind.", cdc: [1,2,2,3,2,4] },
@@ -1764,7 +1795,7 @@ window.CONTENT = {
       { name: "Combined pill, patch or ring", med: "Estrogen and progestin", img: "bc/pills", alt: "Drawing of an open round pill pack with numbered days.", cap: "One kind of pill pack. Packs look different.", has: "Estrogen and progestin.", help: "Cramps, endo pain, heavy bleeding, irregular bleeding, acne, extra hair and PMS.", harm: "Bleeding between periods, nausea, headaches, sore breasts and mood changes. These are common in the first few months.", serious: "Blood clots. In a year, about 1 in 10,000 teens gets one without it, and 3 to 4 in 10,000 with it.", preg: "About 7 in 100" },
       { name: "Progestin-only pill", med: "Progestin only", has: "Progestin.", help: "Cramps and endo pain. It can be used by people who should not take estrogen.", harm: "Bleeding that is lighter, irregular or stops. Some people get acne or mood changes.", preg: "About 7 in 100" },
       { name: "Implant", med: "Progestin only", has: "A small rod under the skin of your arm that lets out progestin.", help: "Cramps and endo pain.", harm: "Bleeding at odd times, and acne.", preg: "Fewer than 1 in 100" },
-      { name: "Shot", med: "Progestin only. Depo, DMPA", has: "Progestin, as a shot about every 3 months.", help: "Cramps, endo pain and heavy bleeding. Periods often stop: up to 68 in 100 people had none after 2 years.", harm: "Bleeding at odd times, and weight gain in some teens. It can take longer to get pregnant after stopping.", serious: "Bones can get thinner, and the US label warns about use for more than 2 years. Bone can come back after stopping. A tumor called meningioma, which is usually not cancer, was also found more often in women who used it, mostly for 2 years or more. It is still rare. If you use the shot, do not stop on your own. Ask your doctor how long is right for you.", preg: "About 4 in 100" },
+      { name: "Shot", med: "Progestin only. Depo, DMPA", has: "Progestin, as a shot about every 3 months.", help: "Cramps, endo pain and heavy bleeding. Periods often stop: up to 68 in 100 people had none after 2 years.", harm: "Bleeding at odd times, and weight gain in some teens. It can take longer to get pregnant after stopping.", serious: "Bones can get thinner, and the US label warns about use for more than 2 years. Bone can come back after stopping. A tumor called meningioma, which is usually not cancer, was also found more often in women who used it, most of all after 2 years or more. It is still rare. If you use the shot, do not stop on your own. Ask your doctor how long is right for you.", preg: "About 4 in 100" },
       { name: "Hormonal IUD", med: "Progestin only. LNG-IUD", img: "bc/iud", alt: "Drawing of a uterus cut open with a small T-shaped IUD inside. Its strings hang down through the cervix into the vagina.", cap: "Where an IUD sits. Each brand looks a little different.", has: "A small T-shaped piece a doctor puts in the uterus. It lets out progestin.", help: "Cramps, endo pain and heavy bleeding.", harm: "Bleeding at odd times at first, acne, headaches, sore breasts and mood changes. Ask about pain relief before it is put in.", preg: "Fewer than 1 in 100" },
       { name: "Copper IUD", med: "No hormones", img: "bc/iud", alt: "Drawing of a uterus cut open with a small T-shaped IUD inside. Its strings hang down through the cervix into the vagina.", cap: "Where an IUD sits. Each brand looks a little different.", has: "A small T-shaped piece with copper that a doctor puts in the uterus.", help: "It prevents pregnancy without hormones. It does not treat period problems.", harm: "Heavier bleeding and stronger cramps. Ask about pain relief before it is put in.", preg: "Fewer than 1 in 100" },
       { name: "Condoms", med: "No hormones", has: "A thin cover used during sex.", help: "They help prevent HIV and other infections. Most other kinds do not.", harm: "They do not treat pain or bleeding.", preg: "About 13 in 100" }
@@ -2257,7 +2288,7 @@ window.CONTENT = {
       "Pain with a fever",
       "You faint or feel like you might",
       "Chest pain or trouble breathing",
-      "Soaking through a pad or tampon every hour for 2 hours or more, or heavy bleeding that makes you dizzy, faint or short of breath",
+      "Soaking through a pad or tampon every hour for more than 2 hours in a row, or heavy bleeding that makes you dizzy, faint or short of breath",
       "A sudden high fever, throwing up, dizziness, or a rash like a sunburn while using a tampon or cup, or soon after your period. Take it out first",
       "Sudden weakness on one side, trouble speaking, or a sudden, very bad headache",
       "You feel hopeless or think about hurting yourself (call or text 988 in the US)"
@@ -2472,7 +2503,7 @@ window.CONTENT = {
     intro: [
       "Every quote on Endopedia is real. None was written for this site.",
       "The words come from people who took part in research studies about endometriosis and period problems. The researchers printed their words in medical and health journals that anyone can read for free.",
-      "Each quote was checked word for word against its study on 6 Dec 2026."
+      "Each quote was checked word for word against its source on 23 Dec 2026."
     ],
     facts: [
       "Names are not given, the same as in the studies.",
@@ -2533,6 +2564,11 @@ window.CONTENT = {
     linksBtn: "See the trusted links",
     updatedLabel: "Text last updated:",
     sections: [
+      { id: "who", heading: "Who can use it", items: [
+        "It is written for ages 14 to 18. Anyone can use it, whatever their gender, and you do not need to have periods.",
+        "Friends, parents, teachers and school nurses can use it to learn the signs too.",
+        "If you are under 14, read it with an adult you trust."
+      ]},
       { id: "why", heading: "Why it exists", lines: [
         "Endopedia was started by a survivor of endometriosis and other women's health conditions.",
         "She is building it so girls learn the signs early."
@@ -2550,7 +2586,7 @@ window.CONTENT = {
         "Numbers are given the way the studies give them. Where studies disagree, the page gives a range."
       ]},
       { id: "words", heading: "Quotes and pictures", items: [
-        "Quotes are from patients in published studies, copied word for word. Each one names its study and journal and links to it.",
+        "Quotes are from patients in published studies, and two are from patient stories that hospitals published. All are copied word for word, and each one names its source and links to it.",
         "Medical pictures come from openly licensed papers and are credited on each page.",
         "Photos from surgery stay hidden until you tap to see them."
       ]},
