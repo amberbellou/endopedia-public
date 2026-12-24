@@ -8,6 +8,18 @@
 <title>Endopedia</title>
 <meta name="claude:search" content="Endopedia is a learning tool about period pain and endometriosis for ages 14 to 18. A reader takes a short signs quiz, builds a symptom card to show a doctor, and reads topic pages with medical pictures, patient quotes from published studies and source lists. Mobile-first pages in a soft pink and plum look. A health education prototype.">
 <meta name="description" content="Endopedia: learn the signs of endometriosis and when period pain is worth talking to a doctor about.">
+<!-- What people see when the link is shared. The picture is made by tools/make_share_image.js. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Endopedia">
+<meta property="og:url" content="https://amberbellou.github.io/endopedia-public/">
+<meta property="og:title" content="Is my period pain normal?">
+<meta property="og:description" content="A free guide to endometriosis and other period problems. It is written for ages 14 to 18, and anyone can use it.">
+<meta property="og:image" content="https://amberbellou.github.io/endopedia-public/img/share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Endopedia. Is my period pain normal? A free guide to endometriosis and other period problems.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#9b3d6b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239b3d6b'/%3E%3Ctext x='32' y='45' font-family='system-ui,sans-serif' font-size='38' font-weight='800' text-anchor='middle' fill='%23fff'%3EE%3C/text%3E%3C/svg%3E">
 <style>
@@ -45,7 +57,8 @@ header{display:flex;align-items:center;justify-content:space-between;padding:14p
 .bar span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--sun));border-radius:99px;width:0;transition:width .4s}
 main{flex:1}
 h1{font-size:28px;line-height:1.2;margin:8px 0 14px}
-h2{font-size:22px;margin:0 0 12px}
+h2{font-size:1.17em;margin:1em 0}
+h3{font-size:1em;margin:1.33em 0}
 p{margin:0 0 14px}
 .lead{font-size:20px}
 .muted{color:var(--muted);font-size:15px}
@@ -82,7 +95,7 @@ p{margin:0 0 14px}
 .study .ttl{font-style:italic;margin:4px 0}
 .check .chk{border-top:1px solid var(--line);padding:14px 0 4px;margin-top:12px}
 .check .words{margin:0 0 10px}
-.card h3{font-size:14px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:14px 0 4px}
+.card h2{font-size:14px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:14px 0 4px}
 .dots{display:flex;gap:6px;justify-content:center;margin:14px 0 4px;flex-wrap:wrap}
 .dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
 .dots i.on{background:var(--accent)}
@@ -92,7 +105,6 @@ p{margin:0 0 14px}
 .urgent{background:var(--urgent-soft);border:2px solid var(--urgent);border-radius:var(--radius);padding:18px}
 .urgent ul{margin:0 0 12px;padding-left:20px}
 .urgent li{margin-bottom:6px}
-.urgent h2{color:var(--urgent)}
 .sym ul{padding-left:20px;margin:6px 0 12px}
 .sym .say{font-weight:700;font-size:19px;border-left:4px solid var(--accent);padding-left:12px;margin:0 0 14px}
 .sym label{display:block;font-weight:600;font-size:16px;margin:12px 0 6px}
@@ -101,13 +113,14 @@ p{margin:0 0 14px}
 .range input{flex:1;accent-color:var(--accent)}
 .range output{font-weight:800;font-size:22px;min-width:2ch;text-align:right}
 .topics{margin-bottom:16px}
-.res{display:grid;gap:12px}
+.res{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 .res .panel{display:flex;flex-direction:column;gap:4px}
 .res .tag{align-self:flex-start;font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:99px;margin-bottom:4px}
 .res .name{font-weight:750;font-size:18px;line-height:1.3}
 .res .org{color:var(--muted);font-size:14px}
 .res .what{margin:4px 0 8px}
-.res a.btn{align-self:flex-start;text-decoration:none;display:inline-flex;align-items:center;min-height:46px;padding:10px 18px}
+.res a.btn{align-self:flex-start;max-width:100%;text-decoration:none;display:inline-flex;flex-wrap:wrap;align-items:center;column-gap:6px;min-height:46px;padding:10px 18px}
+.res a.btn span{min-width:0;overflow-wrap:anywhere}
 .res-note{margin-top:16px}
 .res-note p{margin:0 0 6px}
 .stories{display:grid;gap:14px;margin-top:6px}
@@ -134,7 +147,7 @@ footer .copy{font-size:11px;margin-top:6px;opacity:.8}
 .research a{color:var(--ink)}
 .born p{margin:0 0 8px}
 .born section{margin-top:22px}
-.born section h3{font-size:19px;margin:0 0 8px}
+.born section h2{font-size:19px;margin:0 0 8px}
 .born ol,.born section ul{margin:0;padding-left:22px}
 .born li{margin-bottom:6px}
 .born .fig{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:14px;aspect-ratio:4/3}
@@ -174,7 +187,7 @@ footer .copy{font-size:11px;margin-top:6px;opacity:.8}
 .born dl{margin:0;padding:0 14px 14px}
 .born dt{font-weight:700;font-size:14px;color:var(--muted);margin-top:8px}
 .born dd{margin:2px 0 0}
-.born h4{font-size:17px;margin:14px 0 6px}
+.born h3{font-size:17px;margin:14px 0 6px}
 .born .time{list-style:none;padding:0 0 0 18px;border-left:3px solid var(--line);margin-left:8px}
 .born .time li{position:relative;padding:4px 0 14px;margin:0;display:grid;gap:2px}
 .born .time li::before{content:"";position:absolute;left:-26px;top:10px;width:13px;height:13px;border-radius:50%;background:var(--surface);border:3px solid var(--muted)}
@@ -182,7 +195,7 @@ footer .copy{font-size:11px;margin-top:6px;opacity:.8}
 .born .time b{font-size:19px}
 .born .fig.dark{background:#15121a;border-color:#15121a}
 .born .pics{display:grid;gap:14px;margin-top:12px}
-.born .pic h4{margin:2px 0 8px;font-size:18px}
+.born .pic h2{margin:2px 0 8px;font-size:18px}
 .born .pic .answer{margin:4px 0 8px}
 .born .pick select{width:100%;font:inherit;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--ink);min-height:52px;margin:12px 0}
 .born .two{display:grid;gap:14px;align-items:start}
@@ -209,13 +222,14 @@ footer .copy{font-size:11px;margin-top:6px;opacity:.8}
 .born .med{color:var(--muted);font-size:16px;margin-bottom:10px}
 .gatebtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 a.tel{white-space:nowrap;font-weight:650;color:var(--accent)}
+a.mail{font-weight:650;color:var(--accent);overflow-wrap:anywhere}
 .urgentline{background:var(--urgent-soft);border-left:4px solid var(--urgent);border-radius:10px;padding:10px 14px;margin:12px 0 0;font-weight:600}
 .born .credit{font-size:13px;color:var(--muted);margin-top:24px}
 .born .credit a{color:var(--ink)}
 .born .zoom{appearance:none;border:0;background:none;padding:0;width:100%;display:block;cursor:zoom-in;border-radius:14px}
 .born .zoom .fig{display:block}
 .born .kind{margin-top:12px}
-.born .kind h4{font-size:18px;margin:0 0 2px}
+.born .kind h3{font-size:18px;margin:0 0 2px}
 .born .kind .fig.none{aspect-ratio:auto;margin-top:8px}
 .photos{margin-top:8px}
 .photos summary{cursor:pointer;font-weight:650;color:var(--accent);padding:10px 0;min-height:44px}
@@ -241,7 +255,7 @@ h1.h2{font-size:22px;margin:0 0 12px}
 .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:var(--accent-ink);padding:10px 16px;border-radius:0 0 10px 0;z-index:5;font-weight:650}
 .skip:focus{left:0}
 .helpnow{color:var(--urgent);font-weight:700}
-.about section h3{margin-top:0}
+.about section h2{margin-top:0}
 .about .stat{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 0}
 .about .stat span{background:var(--accent-soft);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:650}
 .about .status{background:var(--warn-bg);color:var(--warn-ink);border-radius:12px;padding:12px 14px}
@@ -270,7 +284,12 @@ body.stepping nav.foot{position:sticky;bottom:calc(72px + env(safe-area-inset-bo
 .welcome h1{font-size:28px;text-align:center;margin:0 0 8px}
 .welcome .lead{font-size:18px;margin-bottom:10px}
 body.home .prog{display:none}
+/* Short phone screens: a smaller drawing, so the words fit above the Start button. */
+@media (max-height:720px){.welcome .hero{max-width:150px}}
+@media (max-height:600px){.welcome .hero{max-width:96px}}
+body.home nav.foot{bottom:calc(66px + env(safe-area-inset-bottom));padding-bottom:16px}
 .welcome .lead{text-align:center}
+.welcome .who{text-align:center;font-size:16px;line-height:1.45;color:var(--muted);margin:0 0 12px}
 .perks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:4px 0 6px;padding:0;list-style:none}
 .perks li{display:flex;align-items:center;gap:5px;font-size:14px;font-weight:700;border-radius:99px;padding:6px 11px}
 .perks li:nth-child(1){background:var(--t3)} .perks li:nth-child(2){background:var(--t2)} .perks li:nth-child(3){background:var(--t4)}
@@ -349,7 +368,7 @@ main.enter>*{animation:rise .28s ease both}
   <button id="aboutBtn" type="button" data-tab="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span></span></button>
 </nav>
 <dialog id="zoom" aria-label="Bigger picture"><button class="btn btn-primary" id="zoomClose" type="button"></button><div class="zoomwrap"><img id="zoomImg" alt=""></div></dialog>
-<script src="content.js?v=2026-12-14b"></script>
+<script src="content.js?v=2026-12-23"></script>
 <script>
 (function(){
   const C = window.CONTENT;
@@ -388,7 +407,7 @@ main.enter>*{animation:rise .28s ease both}
   $("disclaimer").textContent = C.meta.disclaimer;
   $("copyright").textContent = C.meta.copyright;
 
-  const HERO = `<svg class="hero" viewBox="0 0 340 210" role="img" aria-label=""><circle class="c2" cx="250" cy="80" r="78"/><circle class="c1" cx="95" cy="120" r="86"/><circle class="c3" cx="285" cy="165" r="34"/>
+  const HERO = `<svg class="hero" viewBox="0 0 340 210" aria-hidden="true"><circle class="c2" cx="250" cy="80" r="78"/><circle class="c1" cx="95" cy="120" r="86"/><circle class="c3" cx="285" cy="165" r="34"/>
 <g filter="drop-shadow(0 6px 10px rgba(60,20,40,.14))"><rect class="card" x="102" y="34" width="136" height="150" rx="18"/></g>
 <rect class="ac" x="102" y="34" width="136" height="32" rx="18"/><rect class="ac" x="102" y="50" width="136" height="16"/>
 <circle cx="126" cy="50" r="4" fill="#fff"/><circle cx="214" cy="50" r="4" fill="#fff"/>
@@ -407,6 +426,7 @@ main.enter>*{animation:rise .28s ease both}
     { id:"welcome", render(){
       return `<div class="welcome">${HERO}<h1>${esc(C.welcome.heading)}</h1>
         <p class="lead">${esc(C.welcome.lines[0])}</p>
+        <p class="who">${esc(C.welcome.who)}</p>
         <ul class="perks">${C.welcome.perks.map((t,i)=>`<li>${PERK[i]||""}${esc(t)}</li>`).join("")}</ul>
         <button class="lnk" type="button" data-side="topics:">${esc(C.welcome.topicsSkip)} ›</button></div>`;
     }, bind(){}, ready:()=>true },
@@ -414,11 +434,11 @@ main.enter>*{animation:rise .28s ease both}
     { id:"checklist", render(){
       const Q=C.checklist, items=Q.items, n=items.length;
       if (S.q>=n){
-        return `<h2>${esc(Q.doneHeading)}</h2><p>${esc(Q.doneText)}</p>
+        return `<h1 class="h2">${esc(Q.doneHeading)}</h1><p>${esc(Q.doneText)}</p>
           <button class="btn btn-ghost" type="button" id="qRedo">${esc(Q.redo)}</button>`;
       }
       const it=items[S.q];
-      return `<h2>${esc(Q.heading)}</h2><p class="muted">${esc(Q.intro)}</p>
+      return `<h1 class="h2">${esc(Q.heading)}</h1><p class="muted">${esc(Q.intro)}</p>
         <div class="card" aria-live="polite">
           <span class="tag">Question ${S.q+1} of ${n}</span>
           <div class="line">${esc(it.text)}</div>
@@ -440,7 +460,7 @@ main.enter>*{animation:rise .28s ease both}
     }, ready:()=>S.q>=C.checklist.items.length },
 
     { id:"where", render(){
-      return `<h2>${esc(C.where.heading)}</h2><p class="muted">${esc(C.where.intro)}</p>
+      return `<h1 class="h2">${esc(C.where.heading)}</h1><p class="muted">${esc(C.where.intro)}</p>
         <div class="chips">${C.where.places.map(p=>
           `<button class="chip" type="button" data-place="${esc(p)}" aria-pressed="${S.places.has(p)}">${esc(p)}</button>`).join("")}</div>`;
     }, bind(el){
@@ -455,19 +475,19 @@ main.enter>*{animation:rise .28s ease both}
       const li = i=>`<li>${esc(i.text)}${S.ans[i.id]==="some"?` <span class="muted">(${esc(R.sometimes)})</span>`:""}</li>`;
       const ul = (label,l)=>l.length?`<p style="margin:10px 0 0"><b>${esc(label)}</b></p><ul style="margin:6px 0 0;padding-left:20px">${l.map(li).join("")}</ul>`:"";
       const first=r.pain.filter(i=>i.strong&&S.ans[i.id]==="yes"), rest=r.pain.filter(i=>!first.includes(i));
-      return `<h2>${esc(tier.heading)}</h2>
+      return `<h1 class="h2">${esc(tier.heading)}</h1>
         <p>${esc(tier.text)}</p>
         ${r.pain.length?`<p><button class="lnk" type="button" data-step="urgent">${esc(R.urgentLink)} ›</button></p>`:""}
         ${S.ans.long==="yes"||S.ans.long==="some"?`<p class="urgentline" style="margin-bottom:14px">${esc(R.bleed)}</p>`:""}
-        ${r.pain.length?`<section class="panel" style="margin-bottom:14px"><h3 style="margin-top:0">${esc(R.pain.heading)}</h3><p style="margin:0">${esc(R.pain.text)}</p>${ul(R.first,first)}${ul(first.length?R.also:R.noticed,rest)}</section>`:""}
-        ${r.pmos.length?`<section class="panel" style="margin-bottom:14px"><h3 style="margin-top:0">${esc(R.pmos.heading)}</h3><p style="margin:0">${esc(R.pmos[r.pmosText])}</p>${ul(R.noticed,r.pmos)}<p style="margin:10px 0 0"><button class="lnk" type="button" data-side="pmos:">${esc(R.pmos.link)} ›</button></p></section>`:""}
+        ${r.pain.length?`<section class="panel" style="margin-bottom:14px"><h2 style="margin-top:0">${esc(R.pain.heading)}</h2><p style="margin:0">${esc(R.pain.text)}</p>${ul(R.first,first)}${ul(first.length?R.also:R.noticed,rest)}</section>`:""}
+        ${r.pmos.length?`<section class="panel" style="margin-bottom:14px"><h2 style="margin-top:0">${esc(R.pmos.heading)}</h2><p style="margin:0">${esc(R.pmos[r.pmosText])}</p>${ul(R.noticed,r.pmos)}<p style="margin:10px 0 0"><button class="lnk" type="button" data-side="pmos:">${esc(R.pmos.link)} ›</button></p></section>`:""}
         <p class="src" style="margin-top:14px">${esc(R.caveat)}</p>
         <details class="research"><summary>${esc(R.how.heading)}</summary><ul>${R.how.lines.map(l=>`<li>${esc(l)}</li>`).join("")}</ul></details>${research("result")}`;
     }},
 
     { id:"whatIs", render(){
       const D=C.whatIs.diagram;
-      return `<h2>${esc(C.whatIs.heading)}</h2>
+      return `<h1 class="h2">${esc(C.whatIs.heading)}</h1>
         ${ageList(C.whatIs).map(l=>`<p>${esc(l)}</p>`).join("")}
         <figure class="born" style="margin:6px 0 14px">${zoomP(C.typical.img,C.typical.alt,C.typical.ratio)}<figcaption>${esc(C.typical.cap)}</figcaption></figure>
         <figure class="born" style="margin:6px 0 14px">${zoom(D.img,D.alt,"endo","800/613")}<figcaption>${esc(S.age==="younger"?D.younger:D.older)}</figcaption></figure>
@@ -477,25 +497,25 @@ main.enter>*{animation:rise .28s ease both}
     }},
 
     { id:"story", render(){
-      return `<h2>${esc(C.story.heading)}</h2><p>${esc(C.story.intro)}</p>
+      return `<h1 class="h2">${esc(C.story.heading)}</h1><p>${esc(C.story.intro)}</p>
         ${qnote()}
         <div class="card">${quotes(C.story.quotes)}</div>`;
     }},
 
     { id:"why", render(){
-      return `<h2>${esc(C.why.heading)}</h2>${ageList(C.why).map(l=>`<p>${esc(l)}</p>`).join("")}
+      return `<h1 class="h2">${esc(C.why.heading)}</h1>${ageList(C.why).map(l=>`<p>${esc(l)}</p>`).join("")}
         <div class="src">Source: ${esc(C.why.source)}</div>${research("why")}`;
     }},
 
     { id:"cards", render(){
       const list = ageList(C.cards); const k = Math.min(S.card, list.length-1); const c = list[k];
-      return `<h2>${esc(C.cards.heading)}</h2><p class="muted">${esc(C.cards.intro)}</p>
+      return `<h1 class="h2">${esc(C.cards.heading)}</h1><p class="muted">${esc(C.cards.intro)}</p>
         ${qnote()}
         <div class="card" aria-live="polite">
           <span class="tag">${k+1} of ${list.length} · ${esc(c.title)}</span>
           ${quotes(c.quotes)}
-          <h3>What it means</h3><p>${esc(c.means)}</p>
-          <h3>What you can do</h3><p style="margin:0">${esc(c.todo)}</p>
+          <h2>What it means</h2><p>${esc(c.means)}</p>
+          <h2>What you can do</h2><p style="margin:0">${esc(c.todo)}</p>
           ${c.born?`<button class="lnk" type="button" data-side="born:${esc(c.born)}">${esc(C.born.cardLink)}</button>`:""}
           ${research(c.src)}
         </div>
@@ -519,7 +539,7 @@ main.enter>*{animation:rise .28s ease both}
     { id:"symptomCard", render(){
       const sc = C.symptomCard;
       const items = C.checklist.items.filter(i=>S.checked.has(i.id));
-      return `<h2>${esc(sc.heading)}</h2><p class="muted noprint">${esc(sc.intro)}</p>
+      return `<h1 class="h2">${esc(sc.heading)}</h1><p class="muted noprint">${esc(sc.intro)}</p>
         <div class="panel sym">
           <p class="say">“${esc(resultOf().onlyPmos?sc.sayPmos:sc.say)}”</p>
           <b>What I have noticed</b>
@@ -539,7 +559,7 @@ main.enter>*{animation:rise .28s ease both}
 
     { id:"whoToTell", render(){
       const w=C.whoToTell;
-      return `<h2>${esc(w.heading)}</h2>
+      return `<h1 class="h2">${esc(w.heading)}</h1>
         <div class="people">${w.people.map(p=>`<div class="panel"><b>${esc(p.who)}</b>${esc(p.how)}</div>`).join("")}</div>
         <div class="panel" style="margin-top:14px;background:var(--accent-soft);border-color:transparent"><b>${esc(w.comfortHeading)}</b><ul style="margin:6px 0 0;padding-left:20px">${w.comfort.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>
         <p style="margin-top:16px;font-weight:600">${esc(w.starterLabel)}</p><p class="lead">${esc(resultOf().onlyPmos?w.starterPmos:w.starter)}</p>`;
@@ -547,13 +567,13 @@ main.enter>*{animation:rise .28s ease both}
 
     { id:"urgent", render(){
       const u=C.urgent;
-      return `<div class="urgent"><h2>${esc(u.heading)}</h2><ul>${u.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul><p style="margin:0;font-weight:600">${esc(u.action)}</p></div>
+      return `<div class="urgent"><h1 class="h2">${esc(u.heading)}</h1><ul>${u.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul><p style="margin:0;font-weight:600">${esc(u.action)}</p></div>
         <p class="src">${esc(u.note)}</p>${research("urgent")}`;
     }},
 
     { id:"resources", render(){
       const R=C.resources, t=R.topics.find(x=>x.id===S.topic)||R.topics[0];
-      return `<h2>${esc(R.heading)}</h2><p class="muted">${esc(R.intro)}</p>
+      return `<h1 class="h2">${esc(R.heading)}</h1><p class="muted">${esc(R.intro)}</p>
         <div class="chips topics" role="group" aria-label="Topics">${R.topics.map(x=>
           `<button class="chip" type="button" data-topic="${esc(x.id)}" aria-pressed="${x.id===t.id}">${esc(x.label)}</button>`).join("")}</div>
         ${t.side&&S.age!=="younger"?`<p><button class="lnk" type="button" data-side="born:">${esc(C.born.listHeading)}</button></p>`:""}
@@ -562,7 +582,7 @@ main.enter>*{animation:rise .28s ease both}
           <span class="name">${esc(r.name)}</span>
           <span class="org">${esc(r.org)}</span>
           <p class="what">${esc(r.line)}</p>
-          <a class="btn btn-ghost" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(R.open)} <span class="muted" style="margin-left:6px">${esc(new URL(r.url).hostname.replace(/^www\./,""))} ↗</span></a>
+          <a class="btn btn-ghost" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(R.open)} <span class="muted">${esc(new URL(r.url).hostname.replace(/^www\./,""))} ↗</span></a>
         </div>`).join("")}</div>
         <div class="res-note muted">${R.note.map(n=>`<p>${esc(n)}</p>`).join("")}<p>${esc(R.checked)}</p></div>`;
     }, bind(el){
@@ -585,7 +605,7 @@ main.enter>*{animation:rise .28s ease both}
           <div class="words"><p>${esc(L.lines)}</p></div>
           <div class="ages"><span>${esc(L.started)}</span><span>${esc(L.diagnosed)}</span></div>
         </div>`;
-      return `<div class="voices"><h2>${esc(v.heading)}</h2><p>${esc(v.intro)}</p>
+      return `<div class="voices"><h1 class="h2">${esc(v.heading)}</h1><p>${esc(v.intro)}</p>
         ${list.length
           ? `<div class="stories">${list.map(card).join("")}</div>`
           : `<div class="placeholder">${esc(v.placeholder)}</div>
@@ -618,32 +638,32 @@ main.enter>*{animation:rise .28s ease both}
   const credit = P => `<p class="credit">${esc(P.credit)}<br>${P.creditLinks.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join(" · ")}</p>`;
   function bornList(){
     const B=C.born;
-    return `<div class="born">${topicsBack()}<h2>${esc(B.heading)}</h2>${lines(B.intro)}
-      <section><h3>${esc(B.howHeading)}</h3><ol>${B.how.map(l=>`<li>${esc(l)}</li>`).join("")}</ol></section>
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(B.heading)}</h1>${lines(B.intro)}
+      <section><h2>${esc(B.howHeading)}</h2><ol>${B.how.map(l=>`<li>${esc(l)}</li>`).join("")}</ol></section>
       <section><figure class="small">${pic(B.typical.img,B.typical.alt)}<figcaption>${esc(B.typical.label)}</figcaption></figure><p class="muted" style="margin-top:8px">${esc(B.key)}</p></section>
-      <section><h3>${esc(B.listHeading)}</h3><p class="muted">${esc(B.listHint)}</p>
+      <section><h2>${esc(B.listHeading)}</h2><p class="muted">${esc(B.listHint)}</p>
         <div class="tiles">${B.types.map(t=>`<button class="tile" type="button" data-side="born:${esc(t.id)}">
           ${pic((t.hero||t.variations[0]).img,"")}<b>${esc(t.name)}</b><span class="muted">${esc(t.med)}</span>
           <span class="kinds">${t.variations.length===1?esc(B.varCount.one):t.variations.length+" "+esc(B.varCount.many)}</span></button>`).join("")}</div>
         <p class="muted" style="margin-top:12px">${esc(B.mix)}</p></section>
-      <section class="panel"><h3>${esc(B.tell.heading)}</h3>${bullets(B.tell.items)}<p class="urgentline">${esc(B.tell.urgent)}</p></section>
+      <section class="panel"><h2>${esc(B.tell.heading)}</h2>${bullets(B.tell.items)}<p class="urgentline">${esc(B.tell.urgent)}</p></section>
       <section><p>${esc(B.endo)}</p></section>
-      <section><h3>${esc(B.check.heading)}</h3>${lines(B.check.lines)}</section>
-      <section class="wide"><h3>${esc(B.scan.heading)}</h3><p class="muted">${esc(B.scan.text)}</p>${pic(B.scan.img,B.scan.alt)}</section>
+      <section><h2>${esc(B.check.heading)}</h2>${lines(B.check.lines)}</section>
+      <section class="wide"><h2>${esc(B.scan.heading)}</h2><p class="muted">${esc(B.scan.text)}</p>${pic(B.scan.img,B.scan.alt)}</section>
       ${trusted("born")}${research("born")}${credit(C.born)}</div>`;
   }
   function bornType(t){
     const B=C.born, L=B.labels, i=B.types.indexOf(t), prev=B.types[i-1], next=B.types[i+1];
     return `<div class="born"><button class="lnk" type="button" data-side="born:">‹ ${esc(B.back)}</button>
-      <h2>${esc(t.name)}</h2><p class="med">${esc(L.med)}: <b>${esc(t.med)}</b></p>
+      <h1 class="h2">${esc(t.name)}</h1><p class="med">${esc(L.med)}: <b>${esc(t.med)}</b></p>
       <div class="pair"><figure>${pic(B.typical.img,B.typical.alt)}<figcaption>${esc(B.typical.label)}</figcaption></figure>
         <figure>${t.hero?pic(t.hero.img,t.hero.alt):pic(t.variations[0].img,"Drawing: "+t.name+". "+t.variations[0].cap)}<figcaption>${esc(t.hero?t.hero.cap:B.thisOne)}</figcaption></figure></div>
-      <section><h3>${esc(L.diff)}</h3>${lines(t.diff)}</section>
-      ${t.common?`<section><h3>${esc(L.common)}</h3><p>${esc(t.common)}.</p></section>`:""}
-      <section><h3>${esc(L.notice)}</h3>${bullets(t.notice)}</section>
-      ${t.blockedImg?`<section><h3>${esc(L.blocked)}</h3><figure class="one">${pic(t.blockedImg.img,t.blockedImg.alt)}<figcaption>${esc(t.blockedImg.cap)}</figcaption></figure></section>`:""}
-      <section><h3>${esc(L.todo)}</h3><p>${esc(t.todo)}</p></section>
-      ${t.variations.length>1?`<section><h3>${esc(L.variations)}</h3><div class="tiles">${t.variations.map(v=>
+      <section><h2>${esc(L.diff)}</h2>${lines(t.diff)}</section>
+      ${t.common?`<section><h2>${esc(L.common)}</h2><p>${esc(t.common)}.</p></section>`:""}
+      <section><h2>${esc(L.notice)}</h2>${bullets(t.notice)}</section>
+      ${t.blockedImg?`<section><h2>${esc(L.blocked)}</h2><figure class="one">${pic(t.blockedImg.img,t.blockedImg.alt)}<figcaption>${esc(t.blockedImg.cap)}</figcaption></figure></section>`:""}
+      <section><h2>${esc(L.todo)}</h2><p>${esc(t.todo)}</p></section>
+      ${t.variations.length>1?`<section><h2>${esc(L.variations)}</h2><div class="tiles">${t.variations.map(v=>
         `<figure>${pic(v.img,"Drawing: "+t.name+". "+v.cap)}<figcaption>${esc(v.cap)}</figcaption></figure>`).join("")}</div></section>`:""}
       <div class="cardnav">${prev?`<button class="btn btn-ghost" type="button" data-side="born:${esc(prev.id)}">‹ ${esc(prev.name)}</button>`:"<span></span>"}
         ${next?`<button class="btn btn-ghost" type="button" data-side="born:${esc(next.id)}">${esc(next.name)} ›</button>`:"<span></span>"}</div>
@@ -654,53 +674,53 @@ main.enter>*{animation:rise .28s ease both}
     const photos = k => S.age!=="older" && k.photos.length ? `<p class="muted">${esc(C.explore.camLocked)}</p>` : k.photos.length ? `<details class="photos"><summary>${esc(E.photosShow)}</summary><p class="muted">${esc(k.note||E.photosNote)}</p>
       ${k.photos.map(g=>`<p class="phcap">${esc(g.cap)}</p><div class="shots">${g.imgs.map((m,i)=>zoom(m,g.alts?g.alts[i]:"Surgery photo "+(i+1)+". "+g.cap+".",g.dir||"endo",g.ratio||"345/194")).join("")}</div>`).join("")}</details>`
       : `<div class="fig none">${esc(E.noPic)}</div>`;
-    return `<div class="born">${topicsBack()}<h2>${esc(E.heading)}</h2>${lines(E.intro)}
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(E.heading)}</h1>${lines(E.intro)}
       <section><figure>${zoomP(C.typical.img,C.typical.alt,C.typical.ratio)}<figcaption>${esc(C.typical.cap)}</figcaption></figure><figure style="margin-top:14px">${zoom(E.organs.img,E.organs.alt,"endo","2340/2280")}<figcaption>${esc(E.organs.cap)}</figcaption></figure><p class="muted" style="margin-top:6px">${esc(E.zoomHint)}</p></section>
-      <section><h3>${esc(E.kindsHeading)}</h3>${E.kinds.map((k,i)=>`<div class="panel kind"><h4>${i+1}. ${esc(k.name)}</h4><p class="med">${esc(C.born.labels.med)}: <b>${esc(k.med)}</b></p>${bullets(k.lines)}${k.pic?`<figure style="margin:12px 0">${zoomP(k.pic.img,k.pic.alt,k.pic.ratio)}<figcaption>${esc(k.pic.cap)}</figcaption></figure>`:""}${photos(k)}</div>`).join("")}</section>
-      <section><h3>${esc(A.heading)}</h3>${bullets(A.lines)}<div style="margin-top:10px">${zoom(A.img,A.alt,"endo","829/858")}</div></section>
-      <section><h3>${esc(W.heading)}</h3><p>${esc(W.intro)}</p><ul class="nums">${W.list.map(x=>`<li><span>${esc(x.place)}</span><b>${esc(x.n)}</b></li>`).join("")}</ul>
+      <section><h2>${esc(E.kindsHeading)}</h2>${E.kinds.map((k,i)=>`<div class="panel kind"><h3>${i+1}. ${esc(k.name)}</h3><p class="med">${esc(C.born.labels.med)}: <b>${esc(k.med)}</b></p>${bullets(k.lines)}${k.pic?`<figure style="margin:12px 0">${zoomP(k.pic.img,k.pic.alt,k.pic.ratio)}<figcaption>${esc(k.pic.cap)}</figcaption></figure>`:""}${photos(k)}</div>`).join("")}</section>
+      <section><h2>${esc(A.heading)}</h2>${bullets(A.lines)}<div style="margin-top:10px">${zoom(A.img,A.alt,"endo","829/858")}</div></section>
+      <section><h2>${esc(W.heading)}</h2><p>${esc(W.intro)}</p><ul class="nums">${W.list.map(x=>`<li><span>${esc(x.place)}</span><b>${esc(x.n)}</b></li>`).join("")}</ul>
         <div style="margin-top:12px">${zoom(W.img,W.alt,"endo","2195/1682")}</div><p class="muted" style="margin-top:6px">${esc(W.note)}</p></section>
-      <section class="panel"><h3>${esc(E.know.heading)}</h3>${bullets(E.know.lines)}</section>
-      <section><h3>${esc(E.treat.heading)}</h3>${bullets(E.treat.lines)}
+      <section class="panel"><h2>${esc(E.know.heading)}</h2>${bullets(E.know.lines)}</section>
+      <section><h2>${esc(E.treat.heading)}</h2>${bullets(E.treat.lines)}
         <p style="margin-top:10px">${esc(E.treat.more)} ${C.bc.off?"":sideLink("bc:")} ${sideLink("pain:")}</p></section>
-      <section class="panel"><h3>${esc(E.todo.heading)}</h3>${bullets(E.todo.items)}</section>
+      <section class="panel"><h2>${esc(E.todo.heading)}</h2>${bullets(E.todo.items)}</section>
       ${trusted("endo")}${research("endoPics")}${credit(E)}</div>`;
   }
   const topicsBack = () => `<button class="lnk" type="button" data-side="topics:">‹ ${esc(C.topics.back)}</button>`;
   const trusted = topic => `<p><button class="lnk" type="button" data-res="${esc(topic)}">${esc(C.topics.links)}</button></p>`;
   function topicsPage(){
     const T=C.topics;
-    return `<div class="born"><h2>${esc(T.heading)}</h2><p>${esc(T.intro)}</p>
+    return `<div class="born"><h1 class="h2">${esc(T.heading)}</h1><p>${esc(T.intro)}</p>
       <div class="tiles topicgrid">${T.items.filter(x=>(S.age!=="younger"||x.ages==="all")&&!(x.side==="bc:"&&C.bc.off)).map(x=>`<button class="tile" type="button" data-side="${esc(x.side)}">
         ${x.img?`<span class="fig"><img src="img/${esc(x.img)}.webp" alt="" loading="lazy"></span>`:`<span class="fig none">${esc(T.noImg)}</span>`}<b>${esc(sidePages[x.side.split(":")[0]].label())}</b><span class="muted">${esc(x.line)}</span></button>`).join("")}</div></div>`;
   }
   function pmosPage(){
     const P=C.pmos, N=P.name, Y=P.cycle, H=P.hormones, c=Y.choices.find(x=>x.id===S.cycle);
-    return `<div class="born">${topicsBack()}<h2>${esc(P.heading)}</h2>${lines(P.intro)}
-      <section><h3>${esc(N.heading)}</h3>${lines(N.lines)}<div class="pair stack">
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(P.heading)}</h1>${lines(P.intro)}
+      <section><h2>${esc(N.heading)}</h2>${lines(N.lines)}<div class="pair stack">
         <figure>${zoom(N.full.img,N.full.alt,"pmos","1.5")}<figcaption>${esc(N.full.cap)}</figcaption></figure>
         <figure>${zoom(N.img,N.alt,"pmos","1.5")}<figcaption>${esc(N.cap)}</figcaption></figure></div></section>
-      <section><h3>${esc(P.signs.heading)}</h3>${bullets(P.signs.items)}<p class="muted" style="margin-top:8px">${esc(P.signs.note)}</p></section>
-      <section class="panel" id="cycle"><h3>${esc(Y.heading)}</h3><p>${esc(Y.ask)}</p>
+      <section><h2>${esc(P.signs.heading)}</h2>${bullets(P.signs.items)}<p class="muted" style="margin-top:8px">${esc(P.signs.note)}</p></section>
+      <section class="panel" id="cycle"><h2>${esc(Y.heading)}</h2><p>${esc(Y.ask)}</p>
         <div class="chips" role="group" aria-label="${esc(Y.ask)}">${Y.choices.map(x=>`<button class="chip" type="button" data-cycle="${esc(x.id)}" aria-pressed="${S.cycle===x.id}">${esc(x.label)}</button>`).join("")}</div>
         <div aria-live="polite" id="cycleOut" class="answer${c?'':' hidden'}">${c?lines(c.lines):""}</div>
         <p class="muted" style="margin:12px 0 0">${esc(Y.note)}</p></section>
-      <section><h3>${esc(H.heading)}</h3><ol>${H.steps.map(l=>`<li>${esc(l)}</li>`).join("")}</ol>
+      <section><h2>${esc(H.heading)}</h2><ol>${H.steps.map(l=>`<li>${esc(l)}</li>`).join("")}</ol>
         <details class="photos"><summary>${esc(H.imgShow)}</summary>${zoom(H.img,H.alt,"pmos","782/469")}<ul style="margin-top:10px">${H.key.map(k=>`<li>${esc(k)}</li>`).join("")}</ul></details></section>
-      <section><h3>${esc(P.teens.heading)}</h3>${bullets(P.teens.lines)}</section>
-      <section class="panel"><h3>${esc(P.todo.heading)}</h3>${bullets(P.todo.items)}</section>
+      <section><h2>${esc(P.teens.heading)}</h2>${bullets(P.teens.lines)}</section>
+      <section class="panel"><h2>${esc(P.todo.heading)}</h2>${bullets(P.todo.items)}</section>
       ${trusted("pmos")}${research("pmos")}${credit(P)}</div>`;
   }
   const numsList = a => `<ul class="nums">${a.map(x=>`<li><span>${esc(x.place)}</span><b>${esc(x.n)}</b></li>`).join("")}</ul>`;
-  const part = (p,list) => `<section><h3>${esc(p.heading)}</h3>${bullets(list||p.lines)}${p.urgent?`<p class="urgentline">${esc(p.urgent)}</p>`:""}</section>`;
+  const part = (p,list) => `<section><h2>${esc(p.heading)}</h2>${bullets(list||p.lines)}${p.urgent?`<p class="urgentline">${esc(p.urgent)}</p>`:""}</section>`;
   function gutPage(){
     const G=C.gut, D=G.diaphragm, A=C.endoPics.adhesions;
-    return `<div class="born">${topicsBack()}<h2>${esc(G.heading)}</h2>${lines(G.intro)}${onePic(G)}
-      <section><h3>${esc(G.gi.heading)}</h3>${bullets(G.gi.items)}${G.gi.lines.map(l=>`<p style="margin-top:8px">${esc(l)}</p>`).join("")}</section>
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(G.heading)}</h1>${lines(G.intro)}${onePic(G)}
+      <section><h2>${esc(G.gi.heading)}</h2>${bullets(G.gi.items)}${G.gi.lines.map(l=>`<p style="margin-top:8px">${esc(l)}</p>`).join("")}</section>
       ${part(G.ibs)}${part(G.bowel)}${part(G.appendix)}
-      <section><h3>${esc(G.adhesions.heading)}</h3>${bullets(G.adhesions.lines)}<div style="margin-top:10px">${zoom(A.img,A.alt,"endo","829/858")}</div><p class="urgentline">${esc(G.adhesions.urgent)}</p></section>
-      <section><h3>${esc(D.heading)}</h3>${bullets(D.lines)}<p style="margin-top:12px">${esc(D.ask)}</p>${numsList(D.list)}${bullets(D.more)}<p class="urgentline">${esc(D.urgent)}</p></section>
-      <section class="panel"><h3>${esc(G.todo.heading)}</h3>${bullets(G.todo.items)}</section>
+      <section><h2>${esc(G.adhesions.heading)}</h2>${bullets(G.adhesions.lines)}<div style="margin-top:10px">${zoom(A.img,A.alt,"endo","829/858")}</div><p class="urgentline">${esc(G.adhesions.urgent)}</p></section>
+      <section><h2>${esc(D.heading)}</h2>${bullets(D.lines)}<p style="margin-top:12px">${esc(D.ask)}</p>${numsList(D.list)}${bullets(D.more)}<p class="urgentline">${esc(D.urgent)}</p></section>
+      <section class="panel"><h2>${esc(G.todo.heading)}</h2>${bullets(G.todo.items)}</section>
       ${trusted("endo")}${research("gut")}${credit(G)}</div>`;
   }
   function testAnswer(c){
@@ -710,13 +730,13 @@ main.enter>*{animation:rise .28s ease both}
   function testsPage(){
     const T=C.tests, L=T.labels, c=T.conditions.find(x=>x.id===S.cond);
     const row=(k,v)=>v?`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`:"";
-    return `<div class="born">${topicsBack()}<h2>${esc(T.heading)}</h2>${lines(T.intro)}
-      <section class="panel"><h3>${esc(T.pickHeading)}</h3><p>${esc(T.pickAsk)}</p>
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(T.heading)}</h1>${lines(T.intro)}
+      <section class="panel"><h2>${esc(T.pickHeading)}</h2><p>${esc(T.pickAsk)}</p>
         <div class="chips" role="group" aria-label="${esc(T.pickHeading)}">${T.conditions.map(x=>`<button class="chip" type="button" data-cond="${esc(x.id)}" aria-pressed="${S.cond===x.id}">${esc(x.label)}</button>`).join("")}</div>
         <div aria-live="polite" id="condOut" class="answer${c?'':' hidden'}">${c?testAnswer(c):""}</div></section>
-      ${T.groups.map(g=>`<section><h3>${esc(g.heading)}</h3>${g.intro?`<p>${esc(g.intro)}</p>`:""}${g.items.map(x=>`<details class="test"><summary><b>${esc(x.name)}</b>${x.med?`<span class="muted">${esc(x.med)}</span>`:""}<span class="tags"><i>${esc(L.xray)} ${esc(x.xray)}</i><i>${esc(L.asleep)} ${esc(x.asleep)}</i></span></summary>
+      ${T.groups.map(g=>`<section><h2>${esc(g.heading)}</h2>${g.intro?`<p>${esc(g.intro)}</p>`:""}${g.items.map(x=>`<details class="test"><summary><b>${esc(x.name)}</b>${x.med?`<span class="muted">${esc(x.med)}</span>`:""}<span class="tags"><i>${esc(L.xray)} ${esc(x.xray)}</i><i>${esc(L.asleep)} ${esc(x.asleep)}</i></span></summary>
         ${x.img?`<div style="padding:0 14px">${zoomP(x.img,x.alt,"4/3")}</div>`:""}<dl>${row(L.how,x.how)}${row(L.feel,x.feel)}${row(L.good,x.good)}${row(L.miss,x.miss)}</dl></details>`).join("")}</section>`).join("")}
-      <section class="panel"><h3>${esc(T.ask.heading)}</h3>${bullets(T.ask.items)}</section>
+      <section class="panel"><h2>${esc(T.ask.heading)}</h2>${bullets(T.ask.items)}</section>
       ${research("tests")}${credit(T)}</div>`;
   }
   function explorePage(){
@@ -728,12 +748,12 @@ main.enter>*{animation:rise .28s ease both}
     const shown = pics.filter(p=>p.type!=="cam"||old);
     const f = X.finds.find(y=>y.id===S.exFind)||X.finds[0], ty = types[S.exType];
     const card = (p,i) => { const s=X.src[p.src], open=S.exOpen.has(p.img), inside=zoomP(p.img, open?p.tell:types[p.type].label+" picture. "+X.ask, "4/3", p.type!=="draw"&&p.type!=="micro");
-      return `<article class="panel pic"><span class="kinds">${esc(types[p.type].label)}</span><h4>${esc(p.head)}</h4>
+      return `<article class="panel pic"><span class="kinds">${esc(types[p.type].label)}</span><h2>${esc(p.head)}</h2>
         ${p.type==="cam"?`<details class="photos"><summary>${esc(X.camShow)}</summary><p class="muted">${esc(X.camNote)}</p>${inside}</details>`:inside}
         <button class="lnk" type="button" data-tell="${esc(p.img)}" aria-expanded="${open}">${esc(open?X.hide:X.ask+" "+X.show)}</button>
         <p class="answer${open?'':' hidden'}">${esc(p.tell)}</p>
         <p class="src"><a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">${esc(s.c)}</a></p></article>`; };
-    return `<div class="born">${topicsBack()}<h2>${esc(X.heading)}</h2>${lines(X.intro)}<p class="muted">${esc(X.younger)}</p>
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(X.heading)}</h1>${lines(X.intro)}<p class="muted">${esc(X.younger)}</p>
       <div class="chips mode" role="group" aria-label="${esc(X.heading)}"><button class="chip" type="button" data-mode="find" aria-pressed="${S.exMode!=="type"}">${esc(X.byFind)}</button><button class="chip" type="button" data-mode="type" aria-pressed="${S.exMode==="type"}">${esc(X.byType)}</button></div>
       <label class="pick">${S.exMode==="type"
         ? `<span class="vh">${esc(X.byType)}</span><select id="exPick">${X.types.filter(y=>old||y.id!=="cam").map(y=>`<option value="${esc(y.id)}"${y.id===S.exType?" selected":""}>${esc(y.label)}</option>`).join("")}</select>`
@@ -745,40 +765,40 @@ main.enter>*{animation:rise .28s ease both}
   }
   function periodsPage(){
     const P=C.periods, y=S.age==="younger", g=o=>y?o.younger:o.older, c=P.picks.find(x=>x.id===S.pick), Y=C.pmos.cycle, cy=Y.choices.find(x=>x.id===S.cycle);
-    return `<div class="born">${topicsBack()}<h2>${esc(P.heading)}</h2>${lines(P.intro)}
-      <section><h3>${esc(P.timeHeading)}</h3><ol class="time">${P.time.map(x=>`<li class="${x.flag?'flag':''}"><b>${esc(x.age)}</b><span>${esc(x.text)}</span></li>`).join("")}</ol></section>
-      <section class="panel"><h3>${esc(P.pickHeading)}</h3><p>${esc(P.pickAsk)}</p><div class="chips" role="group" aria-label="${esc(P.pickHeading)}">${P.picks.map(x=>`<button class="chip" type="button" data-pick="${esc(x.id)}" aria-pressed="${S.pick===x.id}">${esc(x.label)}</button>`).join("")}</div>
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(P.heading)}</h1>${lines(P.intro)}
+      <section><h2>${esc(P.timeHeading)}</h2><ol class="time">${P.time.map(x=>`<li class="${x.flag?'flag':''}"><b>${esc(x.age)}</b><span>${esc(x.text)}</span></li>`).join("")}</ol></section>
+      <section class="panel"><h2>${esc(P.pickHeading)}</h2><p>${esc(P.pickAsk)}</p><div class="chips" role="group" aria-label="${esc(P.pickHeading)}">${P.picks.map(x=>`<button class="chip" type="button" data-pick="${esc(x.id)}" aria-pressed="${S.pick===x.id}">${esc(x.label)}</button>`).join("")}</div>
         <div aria-live="polite" id="pickOut" class="answer${c?'':' hidden'}">${c?lines(c.lines):""}</div></section>
-      <section><h3>${esc(P.early.heading)}</h3>${bullets(g(P.early))}${y?"":`<h4>${esc(P.early.kindsHeading)}</h4>${bullets(P.early.kinds)}`}<h4>${esc(P.early.testsHeading)}</h4>${bullets(P.early.tests)}</section>
-      <section><h3>${esc(P.late.heading)}</h3>${bullets(g(P.late))}${y?"":`<p><button class="lnk" type="button" data-side="born:">${esc(C.born.link)}</button></p>`}</section>
-      <section><h3>${esc(P.stop.heading)}</h3>${bullets(g(P.stop))}<p style="margin-top:10px">${esc(P.kind)}</p></section>
-      <section class="panel"><h3>${esc(Y.heading)}</h3><p>${esc(Y.ask)}</p><div class="chips" role="group" aria-label="${esc(Y.ask)}">${Y.choices.map(x=>`<button class="chip" type="button" data-cycle="${esc(x.id)}" aria-pressed="${S.cycle===x.id}">${esc(x.label)}</button>`).join("")}</div>
+      <section><h2>${esc(P.early.heading)}</h2>${bullets(g(P.early))}${y?"":`<h3>${esc(P.early.kindsHeading)}</h3>${bullets(P.early.kinds)}`}<h3>${esc(P.early.testsHeading)}</h3>${bullets(P.early.tests)}</section>
+      <section><h2>${esc(P.late.heading)}</h2>${bullets(g(P.late))}${y?"":`<p><button class="lnk" type="button" data-side="born:">${esc(C.born.link)}</button></p>`}</section>
+      <section><h2>${esc(P.stop.heading)}</h2>${bullets(g(P.stop))}<p style="margin-top:10px">${esc(P.kind)}</p></section>
+      <section class="panel"><h2>${esc(Y.heading)}</h2><p>${esc(Y.ask)}</p><div class="chips" role="group" aria-label="${esc(Y.ask)}">${Y.choices.map(x=>`<button class="chip" type="button" data-cycle="${esc(x.id)}" aria-pressed="${S.cycle===x.id}">${esc(x.label)}</button>`).join("")}</div>
         <div aria-live="polite" id="cycleOut" class="answer${cy?'':' hidden'}">${cy?lines(cy.lines):""}</div></section>
-      <section class="panel"><h3>${esc(P.todo.heading)}</h3>${bullets(P.todo.items)}</section>
+      <section class="panel"><h2>${esc(P.todo.heading)}</h2>${bullets(P.todo.items)}</section>
       ${trusted("pain")}${research("periods")}</div>`;
   }
   const picPair = a => `<div class="pair">${a.map(p=>`<figure>${zoomP(p.img,p.alt,"1",true)}<figcaption>${esc(p.label)}</figcaption></figure>`).join("")}</div>`;
   const kindTiles = (a,dark) => `<div class="tiles">${a.map(k=>`<figure>${zoomP(k.img,k.name+". "+k.tell,dark?"1":"4/3",dark)}<figcaption><b>${esc(k.name)}</b>${k.med?`<br><span class="muted">${esc(k.med)}</span>`:""}<br>${esc(k.tell)}</figcaption></figure>`).join("")}</div>`;
-  const signsBlock = s => `<section><h3>${esc(s.heading)}</h3>${bullets(s.items)}<p class="muted" style="margin-top:8px">${esc(s.note)}</p></section>`;
-  const top = P => `${topicsBack()}<h2>${esc(P.heading)}</h2>${lines(P.intro)}<section><figure>${zoomP(C.typical.img,C.typical.alt,C.typical.ratio)}<figcaption>${esc(C.typical.cap)}</figcaption></figure><figure style="margin-top:14px">${zoomP(P.drawing.img,P.drawing.alt,"4/3")}<figcaption>${esc(P.drawing.cap)}</figcaption></figure></section>`;
+  const signsBlock = s => `<section><h2>${esc(s.heading)}</h2>${bullets(s.items)}<p class="muted" style="margin-top:8px">${esc(s.note)}</p></section>`;
+  const top = P => `${topicsBack()}<h1 class="h2">${esc(P.heading)}</h1>${lines(P.intro)}<section><figure>${zoomP(C.typical.img,C.typical.alt,C.typical.ratio)}<figcaption>${esc(C.typical.cap)}</figcaption></figure><figure style="margin-top:14px">${zoomP(P.drawing.img,P.drawing.alt,"4/3")}<figcaption>${esc(P.drawing.cap)}</figcaption></figure></section>`;
   function fibroidsPage(){
     const F=C.fibroids;
     return `<div class="born">${top(F)}
-      <section><h3>${esc(F.kindsHeading)}</h3>${kindTiles(F.kinds,true)}<p class="muted" style="margin-top:8px">${esc(F.kindsNote)}</p></section>
+      <section><h2>${esc(F.kindsHeading)}</h2>${kindTiles(F.kinds,true)}<p class="muted" style="margin-top:8px">${esc(F.kindsNote)}</p></section>
       ${signsBlock(F.signs)}
-      <section><h3>${esc(F.commonHeading)}</h3><p>${esc(F.commonAsk)}</p>${numsList(F.common)}<p style="margin-top:10px">${esc(F.commonNote)}</p></section>
+      <section><h2>${esc(F.commonHeading)}</h2><p>${esc(F.commonAsk)}</p>${numsList(F.common)}<p style="margin-top:10px">${esc(F.commonNote)}</p></section>
       ${part(F.why)}
-      <section><h3>${esc(F.teen.heading)}</h3>${bullets(F.teen.lines)}${picPair(F.teen.pics)}</section>
-      ${part(F.treat)}<section class="panel"><h3>${esc(F.todo.heading)}</h3>${bullets(F.todo.items)}</section>
+      <section><h2>${esc(F.teen.heading)}</h2>${bullets(F.teen.lines)}${picPair(F.teen.pics)}</section>
+      ${part(F.treat)}<section class="panel"><h2>${esc(F.todo.heading)}</h2>${bullets(F.todo.items)}</section>
       ${trusted("heavy")}${research("fibroids")}${credit(F)}</div>`;
   }
   function adenoPage(){
     const A=C.adeno;
     return `<div class="born">${top(A)}
-      <section><h3>${esc(A.kindsHeading)}</h3>${kindTiles(A.kinds,false)}</section>
+      <section><h2>${esc(A.kindsHeading)}</h2>${kindTiles(A.kinds,false)}</section>
       ${signsBlock(A.signs)}${part(A.teens)}
-      <section><h3>${esc(A.diff.heading)}</h3>${bullets(A.diff.lines)}${picPair(A.diff.pics)}</section>
-      ${part(A.tests)}${part(A.treat)}<section class="panel"><h3>${esc(A.todo.heading)}</h3>${bullets(A.todo.items)}</section>
+      <section><h2>${esc(A.diff.heading)}</h2>${bullets(A.diff.lines)}${picPair(A.diff.pics)}</section>
+      ${part(A.tests)}${part(A.treat)}<section class="panel"><h2>${esc(A.todo.heading)}</h2>${bullets(A.todo.items)}</section>
       ${trusted("heavy")}${research("adenoPage")}${credit(A)}</div>`;
   }
   const sideLink = key => `<button class="lnk" type="button" data-side="${esc(key)}">${esc(sidePages[key.split(":")[0]].label())} ›</button>`;
@@ -799,18 +819,18 @@ main.enter>*{animation:rise .28s ease both}
   }
   function painPage(){
     const P=C.painPage, y=S.age==="younger", g=o=>y?o.younger:o.older, Y=P.say, N=P.nerves;
-    return `<div class="born">${topicsBack()}<h2>${esc(P.heading)}</h2>${lines(P.intro)}
-      <section><h3>${esc(P.commonHeading)}</h3>${numsList(P.common)}<p class="muted" style="margin-top:8px">${esc(P.commonNote)}</p></section>
-      <section><h3>${esc(P.kindsHeading)}</h3>${P.kinds.map(k=>`<div class="panel kind"><h4>${esc(k.name)}</h4>${y?"":`<p class="med">${esc(C.born.labels.med)}: <b>${esc(k.med)}</b></p>`}${bullets(k.lines)}</div>`).join("")}<p style="margin-top:10px">${esc(P.kindsNote)}</p></section>
-      <section class="panel"><h3>${esc(Y.heading)}</h3><p>${esc(Y.ask)}</p>${Y.groups.map(q=>`<p class="grp">${esc(q.label)}</p><div class="chips" role="group" aria-label="${esc(q.label)}">${q.opts.map((o,i)=>`<button class="chip" type="button" data-say="${esc(q.id)}:${i}" aria-pressed="${(S.say[q.id]||[]).includes(i)}">${esc(o.t)}</button>`).join("")}</div>`).join("")}
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(P.heading)}</h1>${lines(P.intro)}
+      <section><h2>${esc(P.commonHeading)}</h2>${numsList(P.common)}<p class="muted" style="margin-top:8px">${esc(P.commonNote)}</p></section>
+      <section><h2>${esc(P.kindsHeading)}</h2>${P.kinds.map(k=>`<div class="panel kind"><h3>${esc(k.name)}</h3>${y?"":`<p class="med">${esc(C.born.labels.med)}: <b>${esc(k.med)}</b></p>`}${bullets(k.lines)}</div>`).join("")}<p style="margin-top:10px">${esc(P.kindsNote)}</p></section>
+      <section class="panel"><h2>${esc(Y.heading)}</h2><p>${esc(Y.ask)}</p>${Y.groups.map(q=>`<p class="grp">${esc(q.label)}</p><div class="chips" role="group" aria-label="${esc(q.label)}">${q.opts.map((o,i)=>`<button class="chip" type="button" data-say="${esc(q.id)}:${i}" aria-pressed="${(S.say[q.id]||[]).includes(i)}">${esc(o.t)}</button>`).join("")}</div>`).join("")}
         <div aria-live="polite" id="sayOut" class="answer">${sayText()}</div></section>
-      <section><h3>${esc(P.why.heading)}</h3>${bullets(g(P.why))}</section>
-      <section><h3>${esc(N.heading)}</h3><figure class="one tall">${zoomP(N.img,N.alt,"744/1222")}<figcaption>${esc(N.cap)}</figcaption></figure><div style="margin-top:10px">${bullets(g(N))}</div></section>
-      <section><h3>${esc(P.helps.heading)}</h3>${bullets(g(P.helps))}${y||C.bc.off?"":`<p>${sideLink("bc:")}</p>`}</section>
-      <section><h3>${esc(P.better.heading)}</h3>${bullets(g(P.better))}</section>
-      ${y?"":`<section><h3>${esc(P.causes.heading)}</h3>${linkList(P.causes.list)}</section>`}
+      <section><h2>${esc(P.why.heading)}</h2>${bullets(g(P.why))}</section>
+      <section><h2>${esc(N.heading)}</h2><figure class="one tall">${zoomP(N.img,N.alt,"744/1222")}<figcaption>${esc(N.cap)}</figcaption></figure><div style="margin-top:10px">${bullets(g(N))}</div></section>
+      <section><h2>${esc(P.helps.heading)}</h2>${bullets(g(P.helps))}${y||C.bc.off?"":`<p>${sideLink("bc:")}</p>`}</section>
+      <section><h2>${esc(P.better.heading)}</h2>${bullets(g(P.better))}</section>
+      ${y?"":`<section><h2>${esc(P.causes.heading)}</h2>${linkList(P.causes.list)}</section>`}
       <section><p class="urgentline">${esc(P.urgent)}</p></section>
-      <section class="panel"><h3>${esc(P.todo.heading)}</h3>${bullets(P.todo.items)}</section>
+      <section class="panel"><h2>${esc(P.todo.heading)}</h2>${bullets(P.todo.items)}</section>
       ${trusted("pain")}${research("painPage")}${credit(P)}</div>`;
   }
   // One picture with a caption, for the newer topic pages (P.pic).
@@ -822,86 +842,86 @@ main.enter>*{animation:rise .28s ease both}
     const figs = a => a.length===2&&a[0].ratio!=="1000/378" ? `<div class="pair">${a.map(fig).join("")}</div>` : `<div class="pics">${a.map(fig).join("")}</div>`;
     const tile = i => { const t=by(i.id); return `<button class="tile" type="button" data-side="born:${esc(i.id)}">
       <span class="fig"><img src="img/${esc(i.img||"born/"+(t.hero||t.variations[0]).img)}.webp" alt="" loading="lazy"></span><b>${esc(t.name)}</b><span class="muted">${esc(t.med)}</span><span>${esc(i.line)}</span></button>`; };
-    return `<div class="born">${topicsBack()}<h2>${esc(B.heading)}</h2>${lines(B.intro)}
-      <section><h3>${esc(B.place.heading)}</h3>${fig(B.place.pic)}</section>
-      <section><h3>${esc(B.parts.heading)}</h3><figure>${zoomP(C.typical.img,C.typical.alt,C.typical.ratio)}<figcaption>${esc(C.typical.cap)}</figcaption></figure>${defList(B.parts.list)}<p>${sideLink("vulva:")}</p></section>
-      <section><h3>${esc(B.beside.heading)}</h3>${fig(B.beside.pic)}<div style="margin-top:10px">${bullets(B.beside.lines)}</div></section>
-      <section><h3>${esc(M.heading)}</h3>${lines(M.intro)}
-        ${M.steps.map((s,i)=>`<div class="panel kind"><h4>${i+1}. ${esc(s.name)}</h4>${figs(s.pics)}<div style="margin-top:10px">${bullets(s.lines)}</div></div>`).join("")}
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(B.heading)}</h1>${lines(B.intro)}
+      <section><h2>${esc(B.place.heading)}</h2>${fig(B.place.pic)}</section>
+      <section><h2>${esc(B.parts.heading)}</h2><figure>${zoomP(C.typical.img,C.typical.alt,C.typical.ratio)}<figcaption>${esc(C.typical.cap)}</figcaption></figure>${defList(B.parts.list)}<p>${sideLink("vulva:")}</p></section>
+      <section><h2>${esc(B.beside.heading)}</h2>${fig(B.beside.pic)}<div style="margin-top:10px">${bullets(B.beside.lines)}</div></section>
+      <section><h2>${esc(M.heading)}</h2>${lines(M.intro)}
+        ${M.steps.map((s,i)=>`<div class="panel kind"><h3>${i+1}. ${esc(s.name)}</h3>${figs(s.pics)}<div style="margin-top:10px">${bullets(s.lines)}</div></div>`).join("")}
         <div style="margin-top:14px">${fig(M.all)}</div><p class="muted" style="margin-top:8px">${esc(M.note)} ${esc(C.endoPics.zoomHint)}</p><p>${sideLink("hormones:")}</p></section>
       ${part(B.usual)}<p>${sideLink("periods:")} ${sideLink("pain:")}</p>
       ${part(B.endo)}<p>${sideLink("endo:")}</p>
-      <section><h3>${esc(W.heading)}</h3><p class="med">${esc(C.born.labels.med)}: <b>${esc(W.med)}</b></p><p>${esc(W.intro)}</p>
+      <section><h2>${esc(W.heading)}</h2><p class="med">${esc(C.born.labels.med)}: <b>${esc(W.med)}</b></p><p>${esc(W.intro)}</p>
         <div class="pair">${fig({img:"born/normal",alt:C.born.typical.alt,ratio:"4/3",cap:W.typicalCap})}${fig({img:"born/didelphys-1",alt:W.twoAlt,ratio:"4/3",cap:W.twoCap})}</div>
         <p class="muted">${esc(C.born.key)}</p>${bullets(W.lines)}
         <div style="margin-top:12px">${fig({...by("didelphys").blockedImg,img:"born/"+by("didelphys").blockedImg.img,ratio:"4/3",size:"one"})}</div>
         <p><button class="lnk" type="button" data-side="born:didelphys">${esc(C.born.cardLink)} ›</button></p></section>
-      <section><h3>${esc(X.heading)}</h3>${lines(X.intro)}<p class="muted">${esc(X.hint)}</p>
-        ${X.groups.map(g=>`<h4>${esc(g.heading)}</h4><div class="tiles">${g.items.map(tile).join("")}</div>${g.note?`<p style="margin-top:10px">${esc(g.note)}</p>`:""}${g.urgent?`<p class="urgentline">${esc(g.urgent)}</p>`:""}`).join("")}
+      <section><h2>${esc(X.heading)}</h2>${lines(X.intro)}<p class="muted">${esc(X.hint)}</p>
+        ${X.groups.map(g=>`<h3>${esc(g.heading)}</h3><div class="tiles">${g.items.map(tile).join("")}</div>${g.note?`<p style="margin-top:10px">${esc(g.note)}</p>`:""}${g.urgent?`<p class="urgentline">${esc(g.urgent)}</p>`:""}`).join("")}
         <p style="margin-top:10px">${sideLink("born:")}</p></section>
-      <section class="panel"><h3>${esc(B.todo.heading)}</h3>${bullets(B.todo.items)}</section>
+      <section class="panel"><h2>${esc(B.todo.heading)}</h2>${bullets(B.todo.items)}</section>
       ${trusted("pain")}${research("body")}${credit(B)}</div>`;
   }
   function tssPage(){
     const T=C.tss;
-    return `<div class="born">${topicsBack()}<h2>${esc(T.heading)}</h2>${lines(T.intro)}${onePic(T)}
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(T.heading)}</h1>${lines(T.intro)}${onePic(T)}
       ${part(T.who)}${part(T.safe)}${part(T.signs)}${part(T.after)}
-      <section class="panel"><h3>${esc(T.todo.heading)}</h3>${bullets(T.todo.items)}</section>
+      <section class="panel"><h2>${esc(T.todo.heading)}</h2>${bullets(T.todo.items)}</section>
       ${trusted("tss")}${research("tss")}${credit(T)}</div>`;
   }
   function vulvaPage(){
     const V=C.vulva, H=V.hormones;
-    return `<div class="born">${topicsBack()}<h2>${esc(V.heading)}</h2>${lines(V.intro)}${onePic(V)}
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(V.heading)}</h1>${lines(V.intro)}${onePic(V)}
       ${part(V.feel)}${part(V.common)}${part(V.cause)}
-      <section><h3>${esc(H.heading)}</h3>${bullets(H.lines)}<p style="margin-top:10px">${esc(H.ask)}</p>${C.bc.off?"":`<p>${sideLink("bc:")}</p>`}</section>
+      <section><h2>${esc(H.heading)}</h2>${bullets(H.lines)}<p style="margin-top:10px">${esc(H.ask)}</p>${C.bc.off?"":`<p>${sideLink("bc:")}</p>`}</section>
       ${part(V.helps)}
-      <section class="panel"><h3>${esc(V.todo.heading)}</h3>${bullets(V.todo.items)}</section>
+      <section class="panel"><h2>${esc(V.todo.heading)}</h2>${bullets(V.todo.items)}</section>
       ${trusted("vulva")}${research("vulva")}${credit(V)}</div>`;
   }
   // Pages that talk about sex open only after a tap on a gentle note (S.sexOk).
   // The safety lines show both before and after the tap.
   // Phone numbers become tap-to-call links that never break across lines.
   const telLine = l => esc(l).replace(/\b(\d{3})-(\d{3})-(\d{4})\b/g, (m,x,y,z)=>`<a class="tel" href="tel:+1${x}${y}${z}">${m}</a>`);
-  const sexSafe = () => { const N=C.sexNote; return `<section class="panel"><h3>${esc(N.safeHeading)}</h3><ul>${N.safe.map(l=>`<li>${telLine(l)}</li>`).join("")}</ul></section>`; };
+  const sexSafe = () => { const N=C.sexNote; return `<section class="panel"><h2>${esc(N.safeHeading)}</h2><ul>${N.safe.map(l=>`<li>${telLine(l)}</li>`).join("")}</ul></section>`; };
   function sexGate(heading){
     const N=C.sexNote;
-    return `<div class="born">${topicsBack()}<h2>${esc(heading)}</h2>
-      <section class="panel"><h3>${esc(N.heading)}</h3>${lines(N.lines)}
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(heading)}</h1>
+      <section class="panel"><h2>${esc(N.heading)}</h2>${lines(N.lines)}
         <div class="gatebtns"><button class="btn btn-primary" type="button" data-sexok="1">${esc(N.open)}</button>
         <button class="btn btn-ghost" type="button" data-side="topics:">${esc(N.back)}</button></div></section>
       ${sexSafe()}</div>`;
   }
   function sexpainPage(){
     const X=C.sexpain; if(!S.sexOk) return sexGate(X.heading);
-    return `<div class="born">${topicsBack()}<h2>${esc(X.heading)}</h2>${lines(X.intro)}${onePic(X)}
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(X.heading)}</h1>${lines(X.intro)}${onePic(X)}
       ${part(X.common)}${part(X.where)}${part(X.tight)}
-      <section><h3>${esc(X.endo.heading)}</h3>${bullets(X.endo.lines)}<p>${sideLink("endo:")} ${sideLink("vulva:")} ${sideLink("sti:")}</p></section>
-      <section class="panel"><h3>${esc(X.todo.heading)}</h3>${bullets(X.todo.items)}</section>
+      <section><h2>${esc(X.endo.heading)}</h2>${bullets(X.endo.lines)}<p>${sideLink("endo:")} ${sideLink("vulva:")} ${sideLink("sti:")}</p></section>
+      <section class="panel"><h2>${esc(X.todo.heading)}</h2>${bullets(X.todo.items)}</section>
       ${sexSafe()}${trusted("sex")}${research("sexpain")}${credit(X)}</div>`;
   }
   function stiPage(){
     const X=C.sti; if(!S.sexOk) return sexGate(X.heading);
-    return `<div class="born">${topicsBack()}<h2>${esc(X.heading)}</h2>${lines(X.intro)}${onePic(X)}
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(X.heading)}</h1>${lines(X.intro)}${onePic(X)}
       ${part(X.signs)}${part(X.test)}${part(X.protect)}${part(X.pid)}
-      <section class="panel"><h3>${esc(X.todo.heading)}</h3>${bullets(X.todo.items)}</section>
+      <section class="panel"><h2>${esc(X.todo.heading)}</h2>${bullets(X.todo.items)}</section>
       <p>${sideLink("sexpain:")}</p>
       ${sexSafe()}${trusted("sex")}${research("sti")}${credit(X)}</div>`;
   }
   // Myths and scams. The true sentence is the big one, with the myth under it.
   function mythsPage(){
     const M=C.myths, T=M.spot, P=M.products, L=P.labels, U=M.used;
-    return `<div class="born">${topicsBack()}<h2>${esc(M.heading)}</h2>${lines(M.intro)}${onePic(M)}
-      <section><h3>${esc(M.mythsHeading)}</h3>${M.groups.map(g=>`<div class="panel kind"><h4>${esc(g.heading)}</h4><dl class="defs truths">${g.items.map(x=>
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(M.heading)}</h1>${lines(M.intro)}${onePic(M)}
+      <section><h2>${esc(M.mythsHeading)}</h2>${M.groups.map(g=>`<div class="panel kind"><h3>${esc(g.heading)}</h3><dl class="defs truths">${g.items.map(x=>
         `<dt>${esc(x.fact)}</dt><dd class="muted">${esc(M.mythLabel)} ${esc(x.myth)}</dd><dd>${esc(x.why)}</dd>`).join("")}</dl></div>`).join("")}
         <p style="margin-top:12px">${esc(M.more)} ${sideLink("pain:")} ${sideLink("endo:")} ${sideLink("pmos:")} ${C.bc.off?"":sideLink("bc:")}</p></section>
-      <section><h3>${esc(T.heading)}</h3><p>${esc(T.intro)}</p>${bullets(T.items)}
-        <div class="panel kind"><h4>${esc(T.tryHeading)}</h4><p>${esc(T.tryIntro)}</p>${bullets(T.quotes)}<p style="margin-top:10px"><b>${esc(T.tryAsk)}</b></p>
+      <section><h2>${esc(T.heading)}</h2><p>${esc(T.intro)}</p>${bullets(T.items)}
+        <div class="panel kind"><h3>${esc(T.tryHeading)}</h3><p>${esc(T.tryIntro)}</p>${bullets(T.quotes)}<p style="margin-top:10px"><b>${esc(T.tryAsk)}</b></p>
           <details class="photos"><summary>${esc(T.tryShow)}</summary>${bullets(T.answers)}</details></div></section>
-      <section><h3>${esc(P.heading)}</h3>${lines(P.intro)}${P.items.map(x=>`<details class="test"><summary><b>${esc(x.name)}</b><span class="tags"><i class="${esc(x.flag)}">${esc(x.tag)}</i></span></summary>
+      <section><h2>${esc(P.heading)}</h2>${lines(P.intro)}${P.items.map(x=>`<details class="test"><summary><b>${esc(x.name)}</b><span class="tags"><i class="${esc(x.flag)}">${esc(x.tag)}</i></span></summary>
         <dl><dt>${esc(L.say)}</dt><dd>${esc(x.say)}</dd><dt>${esc(L.known)}</dt><dd>${bullets(x.lines)}</dd><dt>${esc(L.instead)}</dt><dd>${esc(x.instead)}</dd>${x.side?`<dd>${sideLink(x.side)}</dd>`:""}</dl></details>`).join("")}</section>
       ${part(M.who)}
-      <section><h3>${esc(U.heading)}</h3><ul>${U.lines.map(l=>`<li>${telLine(l)}</li>`).join("")}</ul><p class="urgentline">${esc(U.urgent)}</p></section>
-      <section class="panel"><h3>${esc(M.todo.heading)}</h3>${bullets(M.todo.items)}</section>
+      <section><h2>${esc(U.heading)}</h2><ul>${U.lines.map(l=>`<li>${telLine(l)}</li>`).join("")}</ul><p class="urgentline">${esc(U.urgent)}</p></section>
+      <section class="panel"><h2>${esc(M.todo.heading)}</h2>${bullets(M.todo.items)}</section>
       <section><p>${esc(M.sexMore)}</p><p>${sideLink("sexpain:")} ${sideLink("sti:")}</p></section>
       ${trusted("myths")}${research("myths")}${credit(M)}</div>`;
   }
@@ -912,15 +932,15 @@ main.enter>*{animation:rise .28s ease both}
   }
   function hormonesPage(){
     const H=C.hormones, c=H.picks.find(x=>x.id===S.horm);
-    return `<div class="born">${topicsBack()}<h2>${esc(H.heading)}</h2>${lines(H.intro)}
-      <section><h3>${esc(H.mainHeading)}</h3>${defList(H.main)}</section>
-      <section><h3>${esc(H.month.heading)}</h3><ol>${H.month.steps.map(l=>`<li>${esc(l)}</li>`).join("")}</ol>
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(H.heading)}</h1>${lines(H.intro)}
+      <section><h2>${esc(H.mainHeading)}</h2>${defList(H.main)}</section>
+      <section><h2>${esc(H.month.heading)}</h2><ol>${H.month.steps.map(l=>`<li>${esc(l)}</li>`).join("")}</ol>
         <figure style="margin-top:12px">${zoomP(H.month.img,H.month.alt,"644/270")}<figcaption>${esc(H.month.cap)}</figcaption></figure><ul style="margin-top:8px">${H.month.keys.map(k=>`<li>${esc(k)}</li>`).join("")}</ul><p class="muted" style="margin-top:6px">${esc(C.endoPics.zoomHint)}</p></section>
-      <section><h3>${esc(H.vary.heading)}</h3>${lines(H.vary.lines)}<div class="two">${H.vary.pics.map(p=>`<figure>${zoomP(p.img,p.alt,p.ratio)}<figcaption>${esc(p.cap)}</figcaption></figure>`).join("")}</div><p class="muted" style="margin-top:8px">${esc(H.vary.note)}</p><p>${sideLink("periods:")}</p></section>
-      <section class="panel"><h3>${esc(H.dom.heading)}</h3>${bullets(H.dom.lines)}</section>
-      <section class="panel"><h3>${esc(H.pickHeading)}</h3><p>${esc(H.pickAsk)}</p>${chipRow(H.pickHeading,H.picks,"horm",S.horm)}
+      <section><h2>${esc(H.vary.heading)}</h2>${lines(H.vary.lines)}<div class="two">${H.vary.pics.map(p=>`<figure>${zoomP(p.img,p.alt,p.ratio)}<figcaption>${esc(p.cap)}</figcaption></figure>`).join("")}</div><p class="muted" style="margin-top:8px">${esc(H.vary.note)}</p><p>${sideLink("periods:")}</p></section>
+      <section class="panel"><h2>${esc(H.dom.heading)}</h2>${bullets(H.dom.lines)}</section>
+      <section class="panel"><h2>${esc(H.pickHeading)}</h2><p>${esc(H.pickAsk)}</p>${chipRow(H.pickHeading,H.picks,"horm",S.horm)}
         <div aria-live="polite" id="hormOut" class="answer${c?'':' hidden'}">${c?hormAnswer(c):""}</div></section>
-      <section class="panel"><h3>${esc(H.todo.heading)}</h3>${bullets(H.todo.items)}</section>
+      <section class="panel"><h2>${esc(H.todo.heading)}</h2>${bullets(H.todo.items)}</section>
       ${trusted("pmos")}${research("hormones")}${credit(H)}</div>`;
   }
   function bcAnswer(c){
@@ -932,25 +952,26 @@ main.enter>*{animation:rise .28s ease both}
   function bcPage(){
     const B=C.bc, c=B.picks.find(x=>x.id===S.bc), R=B.rows;
     const row=(k,v)=>v?`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`:"";
-    return `<div class="born">${topicsBack()}<h2>${esc(B.heading)}</h2>${lines(B.intro)}
-      <section><h3>${esc(B.famHeading)}</h3>${defList(B.fam)}</section>
-      <section class="panel"><h3>${esc(B.pickHeading)}</h3><p>${esc(B.pickAsk)}</p>${B.groups.map(g=>`<p class="grp">${esc(g.label)}</p>${chipRow(g.label,B.picks.filter(x=>x.group===g.id),"bc",S.bc)}`).join("")}
+    return `<div class="born">${topicsBack()}<h1 class="h2">${esc(B.heading)}</h1>${lines(B.intro)}
+      <section><h2>${esc(B.famHeading)}</h2>${defList(B.fam)}</section>
+      <section class="panel"><h2>${esc(B.pickHeading)}</h2><p>${esc(B.pickAsk)}</p>${B.groups.map(g=>`<p class="grp">${esc(g.label)}</p>${chipRow(g.label,B.picks.filter(x=>x.group===g.id),"bc",S.bc)}`).join("")}
         <div aria-live="polite" id="bcOut" class="answer${c?'':' hidden'}">${c?bcAnswer(c):""}</div></section>
-      <section><h3>${esc(B.kindsHeading)}</h3><p class="muted">${esc(B.kindsHint)}</p>${B.kinds.map(x=>`<details class="test"><summary><b>${esc(x.name)}</b><span class="muted">${esc(x.med)}</span></summary>${x.img?`<figure style="padding:0 14px">${zoomP(x.img,x.alt,"4/3")}<figcaption class="muted">${esc(x.cap)}</figcaption></figure>`:""}<dl>${row(R.has,x.has)}${row(R.help,x.help)}${row(R.harm,x.harm)}${row(R.serious,x.serious)}${row(R.preg,x.preg)}</dl></details>`).join("")}<p class="muted" style="margin-top:8px">${esc(B.pregNote)}</p><p>${esc(B.ec)}</p></section>
-      <section><h3>${esc(B.clot.heading)}</h3>${bullets(B.clot.lines)}<p class="urgentline">${esc(B.clot.urgent)}</p></section>
-      <section><h3>${esc(B.myths.heading)}</h3><dl class="defs">${B.myths.list.map(m=>`<dt>${esc(m.say)}</dt><dd>${esc(m.fact)}</dd>`).join("")}</dl></section>
-      ${part(B.privacy)}<section class="panel"><h3>${esc(B.todo.heading)}</h3>${bullets(B.todo.items)}</section>
+      <section><h2>${esc(B.kindsHeading)}</h2><p class="muted">${esc(B.kindsHint)}</p>${B.kinds.map(x=>`<details class="test"><summary><b>${esc(x.name)}</b><span class="muted">${esc(x.med)}</span></summary>${x.img?`<figure style="padding:0 14px">${zoomP(x.img,x.alt,"4/3")}<figcaption class="muted">${esc(x.cap)}</figcaption></figure>`:""}<dl>${row(R.has,x.has)}${row(R.help,x.help)}${row(R.harm,x.harm)}${row(R.serious,x.serious)}${row(R.preg,x.preg)}</dl></details>`).join("")}<p class="muted" style="margin-top:8px">${esc(B.pregNote)}</p><p>${esc(B.ec)}</p></section>
+      <section><h2>${esc(B.clot.heading)}</h2>${bullets(B.clot.lines)}<p class="urgentline">${esc(B.clot.urgent)}</p></section>
+      <section><h2>${esc(B.myths.heading)}</h2><dl class="defs">${B.myths.list.map(m=>`<dt>${esc(m.say)}</dt><dd>${esc(m.fact)}</dd>`).join("")}</dl></section>
+      ${part(B.privacy)}<section class="panel"><h2>${esc(B.todo.heading)}</h2>${bullets(B.todo.items)}</section>
       ${research("bc")}${credit(B)}</div>`;
   }
   // About this tool: what it is, where the facts come from, review status, privacy.
   function aboutPage(){
     const A=C.about, src=C.sources||{};
     const urls=new Set(); Object.values(src).forEach(l=>l.forEach(r=>urls.add(r.url)));
-    const links=C.resources.topics.reduce((n,t)=>n+t.items.length,0);
-    return `<div class="born about"><h2>${esc(A.heading)}</h2>${lines(A.intro)}
-      <section class="status"><h3>${esc(A.review.heading)}</h3>${lines(A.review.lines)}</section>
-      ${A.sections.map(x=>`<section><h3>${esc(x.heading)}</h3>${x.lines?lines(x.lines):""}${x.items?bullets(x.items):""}
+    const links=C.resources.topics.reduce((n,t)=>n+t.items.length,0), M=C.meta.contact;
+    return `<div class="born about"><h1 class="h2">${esc(A.heading)}</h1>${lines(A.intro)}
+      <section class="status"><h2>${esc(A.review.heading)}</h2>${lines(A.review.lines)}</section>
+      ${A.sections.map(x=>`<section><h2>${esc(x.heading)}</h2>${x.lines?lines(x.lines):""}${x.items?bullets(x.items):""}
         ${x.id==="facts"?`<div class="stat"><span>${urls.size} ${esc(A.statSources)}</span><span>${links} ${esc(A.statLinks)}</span></div>`:""}</section>`).join("")}
+      ${M.email?`<section><h2>${esc(M.heading)}</h2><p>${esc(M.ask)} <a class="mail" href="mailto:${esc(M.email)}">${esc(M.email)}</a>.</p><p>${esc(M.note)}</p></section>`:""}
       <section><p><button class="lnk" type="button" data-step="urgent">${esc(C.meta.helpNow)} ›</button></p>
         <p><button class="lnk" type="button" data-res="endo">${esc(A.linksBtn)} ›</button></p></section>
       <p class="credit">${esc(A.updatedLabel)} ${esc(C.meta.updated)}</p></div>`;
@@ -958,13 +979,13 @@ main.enter>*{animation:rise .28s ease both}
   function quotesPage(){
     const Q=C.quoteSources, all=[...C.story.quotes, ...C.cards.older.flatMap(c=>c.quotes||[])];
     const seen=new Map(); all.forEach(x=>{ const e=seen.get(x.url)||{ref:x.ref,url:x.url,n:0}; e.n++; seen.set(x.url,e); });
-    return `<div class="born about"><h2>${esc(Q.heading)}</h2>${lines(Q.intro)}${bullets(Q.facts)}
-      <section><h3>${esc(Q.listHeading)}</h3><div class="res">${[...seen.values()].map(e=>{ const m=Q.studies[e.url]||{};
+    return `<div class="born about"><h1 class="h2">${esc(Q.heading)}</h1>${lines(Q.intro)}${bullets(Q.facts)}
+      <section><h2>${esc(Q.listHeading)}</h2><div class="res">${[...seen.values()].map(e=>{ const m=Q.studies[e.url]||{};
         return `<div class="panel study"><span class="name">${esc(e.ref)}</span>
           <span class="ttl">${esc(m.story?Q.storyTitle:m.title||"")}</span>
           <span class="org">${esc([m.journal,m.year].filter(Boolean).join(", "))}</span>
           <span class="org">${e.n} ${esc(e.n===1?Q.one:Q.many)}</span>
-          <a class="btn btn-ghost" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(Q.open)} <span class="muted" style="margin-left:6px">${esc(new URL(e.url).hostname.replace(/^www\./,""))} ↗</span></a></div>`; }).join("")}</div></section></div>`;
+          <a class="btn btn-ghost" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(Q.open)} <span class="muted">${esc(new URL(e.url).hostname.replace(/^www\./,""))} ↗</span></a></div>`; }).join("")}</div></section></div>`;
   }
   // Myth or fact questions at the end of a topic page. Answers live in memory only.
   function checkOne(page,i){
@@ -976,7 +997,7 @@ main.enter>*{animation:rise .28s ease both}
   function checkBlock(page){
     const K=C.check, list=K.topics[page]; if(!list) return "";
     const a=S.chk[page]||{}, done=Object.keys(a).length, ok=list.filter((q,i)=>a[i]===q.is).length;
-    return `<section class="panel check" id="check"><h3>${esc(K.heading)}</h3><p class="muted">${esc(K.intro)}</p>
+    return `<section class="panel check" id="check"><h2>${esc(K.heading)}</h2><p class="muted">${esc(K.intro)}</p>
       ${list.map((q,i)=>`<div class="chk" data-q="${i}">${checkOne(page,i)}</div>`).join("")}
       <p class="muted" id="chkScore" aria-live="polite" style="margin:12px 0 0">${done?`${ok} / ${list.length} ${esc(K.score)}`:""}</p></section>`;
   }
@@ -999,10 +1020,10 @@ main.enter>*{animation:rise .28s ease both}
   // Long topic pages get a row of jump buttons made from their own section headings.
   function addMenu(el){
     const host=el.querySelector(".born"); if(!host || S.side.id) return;
-    const secs=[...host.querySelectorAll(":scope > section")].filter(x=>x.querySelector(":scope > h3"));
+    const secs=[...host.querySelectorAll(":scope > section")].filter(x=>x.querySelector(":scope > h2"));
     if (secs.length<4) return;
     const nav=document.createElement("nav"); nav.className="onpage"; nav.setAttribute("aria-label",C.meta.onPage);
-    secs.forEach((x,i)=>{ x.id=x.id||"sec"+i; const b=document.createElement("button"); b.type="button"; b.textContent=x.querySelector("h3").textContent;
+    secs.forEach((x,i)=>{ x.id=x.id||"sec"+i; const b=document.createElement("button"); b.type="button"; b.textContent=x.querySelector("h2").textContent;
       b.onclick=()=>{ x.scrollIntoView({behavior:"smooth",block:"start"}); }; nav.appendChild(b); });
     host.insertBefore(nav, secs[0]);
   }
@@ -1120,9 +1141,7 @@ main.enter>*{animation:rise .28s ease both}
     else { S.side=null; idx=0; }
   }
   function after(el){
-    // One main heading per page for screen readers, and a page title for tabs and history.
-    const h = el.querySelector("h1,h2");
-    if (h && h.tagName==="H2"){ const n=document.createElement("h1"); n.className="h2"; n.innerHTML=h.innerHTML; h.replaceWith(n); }
+    // Each page has one h1. Its text is also the page title for tabs and history.
     const name = (el.querySelector("h1")||{}).textContent;
     document.title = (name && (S.side||idx>0)) ? name+" | "+C.meta.title : C.meta.title+": "+C.meta.tagline;
     if (popping) return;
@@ -1160,7 +1179,7 @@ main.enter>*{animation:rise .28s ease both}
     addTerms(el); tabs();
     $("next").textContent = idx===0 ? C.welcome.start : C.meta.next;
     if (delta!==0){ el.classList.remove("enter"); void el.offsetWidth; el.classList.add("enter"); }
-    $("step").textContent = idx===0 ? "" : `Step ${idx} of ${screens.length-1}`;
+    $("step").textContent = idx===0 ? "" : sc.id==="checklist" ? `Step ${idx}: ${C.checklist.stepName}` : `Step ${idx} of ${screens.length-1}`;
     $("bar").style.width = (idx/(screens.length-1)*100)+"%";
     $("back").classList.toggle("hidden", idx===0);
     $("next").classList.toggle("hidden", idx===screens.length-1);

@@ -4,6 +4,10 @@ Checked 30 Nov 2026. Pictures are in `images/` and shown in `gallery.html`, with
 
 **How far the checking went.** Every picture in the gallery was opened and looked at, and its license was read on the article or file page. Paper text was not read in full: only the passages quoted or numbered below. Nothing has been reviewed by a doctor yet.
 
+**Source check, 23 Dec 2026.** Every source on the site was opened and compared with the sentence it backs. There were 156 different sources before the check and 169 after it. Of the 156, 69 are papers with free full text (searched for the passages behind our sentences, not read page by page), 32 are papers where only the abstract could be read, and 55 are web pages. All 33 patient quotes match their sources word for word, and all 17 CDC ratings on the birth control page match the CDC chart. The sentences that changed are in the git history for that day.
+
+Only the abstract was read for: ACOG Committee Opinions 605, 651, 728, 760, 783, 785, 795; Bouchard C et al. 2002; Chapron C et al. 2003; Chiaffarino F et al. 2021; Davenport S et al. 2023; DiVasta AD et al. 2018; Ebert AD et al. 2017; Exacoustos C et al. 2022; Fraga MV et al. 2021; Gallagher JS et al. 2018; Hersh JE 2018; Hirsch M et al. 2020; Janssen EB et al. 2013; Landry T, Bergeron S 2009; Leeners B et al. 2018; Lukac S et al. 2022; Meuleman C et al. 2009; Panay N et al. 2024; Pattanittum P et al. 2016; Piccus R et al. 2021; Robert M 2019; Schlievert PM, Davis CC 2020; Schneider MP et al. 2020; Sherman AK, MacLachlan LS 2022; Silva de Barros A et al. 2024; van Barneveld E et al. 2022.
+
 **Medical sources only.** Since 30 Nov 2026 the site uses only pictures from peer-reviewed papers or from medical and scientific publishers (Blausen Medical, Cancer Research UK, NIMH, DBCLS). Two Wikimedia drawings were dropped: the fibroid types drawing, and the labeled endo drawing adapted by a Wikipedia editor. The 37 explorer and test pictures are listed in `images.json` and are not in `gallery.html`.
 
 ## 1. Books and full sources

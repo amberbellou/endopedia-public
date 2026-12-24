@@ -86,7 +86,7 @@ ol.src{font-size:8.5pt;padding-left:16pt;margin:0} ol.src li{margin-bottom:3pt} 
 </style></head><body>
 <h1>Endopedia: medical wording for review</h1>
 <p>Text as of ${esc(C.meta.updated)}. ${total} numbered lines.</p>
-<div class="box"><p><b>What this is.</b> Endopedia is a free learning tool for ages 14 to 18 about period pain, endometriosis and related conditions. It helps a teen notice signs and take them to a doctor. It does not diagnose and does not tell anyone which medicine to take. It has not been made public.</p>
+<div class="box"><p><b>What this is.</b> Endopedia is a free learning tool for ages 14 to 18 about period pain, endometriosis and related conditions. It helps a teen notice signs and take them to a doctor. It does not diagnose and does not tell anyone which medicine to take. It is online with a notice that no doctor has reviewed it yet, and it is hidden from search engines.</p>
 <p><b>What is in this file.</b> Every sentence the tool shows, copied by a script from the tool's own text file, in the order below. Each line has a number, for example 1.3. The sources the tool gives are listed under each part.</p>
 <p><b>What would help most.</b></p><ul>
 <li>Anything that is wrong or out of date.</li>
