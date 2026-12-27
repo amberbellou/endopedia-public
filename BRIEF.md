@@ -258,6 +258,7 @@ Yes/no questions, each reviewed by the medical advisor. Draft list:
 - My period pain makes me miss school, sports or plans.
 - Painkillers from the store do not really help.
 - The pain is so bad I feel sick or throw up.
+- I faint or feel like I might faint during my period. (Added 26 Dec 2026, from Chapron et al. 2024.)
 - I have pain in my lower belly or back even when I am not on my period.
 - My periods are very heavy.
 - It hurts to pee or poop, especially around my period.
@@ -272,9 +273,11 @@ Yes/no questions, each reviewed by the medical advisor. Draft list:
 
 **Rules for the medical advisor to check:**
 
-- Strong signs: missing school, sports or plans, painkillers not helping, feeling sick or throwing up from pain, pain between periods, pain when peeing or pooping, and bleeding much longer than a week. One yes, or two sometimes, gives "get checked".
+- Strong signs: missing school, sports or plans, painkillers not helping, feeling sick or throwing up from pain, fainting or nearly fainting, pain between periods, pain when peeing or pooping, and bleeding much longer than a week. One yes, or two sometimes, gives "get checked".
 - Other signs count for half as much: very heavy periods, a UTI or stomach problem that treatment does not fix, and family history. Two yes answers give "get checked". "I don't know" on the family question does not count as a sign and is not put on the card.
 - PMOS: long gaps between periods are enough alone. Hair and acne are enough when she has both.
+- Fainting, yes or sometimes, also shows a red line: see a doctor soon, and get help right away if it happens again or feels close now.
+- The UK guideline (NICE NG73, 1.3.1) also says one sign is enough to suspect endo, also at 17 and under.
 - The 6-week line is close to the 45-day limit in the 2023 PCOS guideline for 1 to 3 years after the first period. After 3 years the guideline limit is 35 days, so the quiz can miss some gaps.
 
 ## 8. The symptom card
@@ -374,7 +377,7 @@ The Learn more links (checked 24 Nov 2026) live in `site/content.js` under `reso
 - OHVIRA (uterus didelphys with obstructed hemivagina), review: https://www.mdpi.com/2673-3897/5/4/18
 - Diaphragmatic endometriosis diagnosed late, patient survey: https://mdedge.com/content/diaphragmatic-endometriosis-diagnosed-many-years-after-symptom-onset
 - Diaphragmatic endometriosis patient survey (Piccus et al. 2021): https://doi.org/10.1016/j.ejogrb.2021.03.003
-- ACOG Committee Opinion 760, Dysmenorrhea and Endometriosis in the Adolescent (2018): https://pubmed.ncbi.nlm.nih.gov/30461694/
+- ACOG Committee Opinion 760, Dysmenorrhea and Endometriosis in the Adolescent (2018): withdrawn by ACOG, do not cite. Replaced in March 2026 by ACOG Clinical Practice Guideline 11: https://www.acog.org/clinical/guidance/clinical-practice-guideline/2026/03/diagnosis-of-endometriosis/
 - Dienogest regulatory status (secondary source, confirm on Drugs@FDA): https://endometriosisnews.com/visanne-dienogest
 - PCOS renamed PMOS, Endocrine Society press release, 12 May 2026: https://www.endocrine.org/news-and-advocacy/news-room/2026/pcos-name-change
 

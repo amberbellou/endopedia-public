@@ -368,7 +368,7 @@ main.enter>*{animation:rise .28s ease both}
   <button id="aboutBtn" type="button" data-tab="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span></span></button>
 </nav>
 <dialog id="zoom" aria-label="Bigger picture"><button class="btn btn-primary" id="zoomClose" type="button"></button><div class="zoomwrap"><img id="zoomImg" alt=""></div></dialog>
-<script src="content.js?v=2026-12-26"></script>
+<script src="content.js?v=2026-12-26b"></script>
 <script>
 (function(){
   const C = window.CONTENT;
@@ -478,6 +478,7 @@ main.enter>*{animation:rise .28s ease both}
       return `<h1 class="h2">${esc(tier.heading)}</h1>
         <p>${esc(tier.text)}</p>
         ${r.pain.length?`<p><button class="lnk" type="button" data-step="urgent">${esc(R.urgentLink)} ›</button></p>`:""}
+        ${S.ans.faint==="yes"||S.ans.faint==="some"?`<p class="urgentline" style="margin-bottom:14px">${esc(R.faint)}</p>`:""}
         ${S.ans.long==="yes"||S.ans.long==="some"?`<p class="urgentline" style="margin-bottom:14px">${esc(R.bleed)}</p>`:""}
         ${r.pain.length?`<section class="panel" style="margin-bottom:14px"><h2 style="margin-top:0">${esc(R.pain.heading)}</h2><p style="margin:0">${esc(R.pain.text)}</p>${ul(R.first,first)}${ul(first.length?R.also:R.noticed,rest)}</section>`:""}
         ${r.pmos.length?`<section class="panel" style="margin-bottom:14px"><h2 style="margin-top:0">${esc(R.pmos.heading)}</h2><p style="margin:0">${esc(R.pmos[r.pmosText])}</p>${ul(R.noticed,r.pmos)}<p style="margin:10px 0 0"><button class="lnk" type="button" data-side="pmos:">${esc(R.pmos.link)} ›</button></p></section>`:""}
@@ -951,7 +952,7 @@ main.enter>*{animation:rise .28s ease both}
   }
   function bcPage(){
     const B=C.bc, c=B.picks.find(x=>x.id===S.bc), R=B.rows;
-    const row=(k,v)=>v?`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`:"";
+    const row=(k,v)=>v?`<dt>${esc(k)}</dt><dd>${Array.isArray(v)?bullets(v):esc(v)}</dd>`:"";
     return `<div class="born">${topicsBack()}<h1 class="h2">${esc(B.heading)}</h1>${lines(B.intro)}
       <section><h2>${esc(B.famHeading)}</h2>${defList(B.fam)}</section>
       <section class="panel"><h2>${esc(B.pickHeading)}</h2><p>${esc(B.pickAsk)}</p>${B.groups.map(g=>`<p class="grp">${esc(g.label)}</p>${chipRow(g.label,B.picks.filter(x=>x.group===g.id),"bc",S.bc)}`).join("")}

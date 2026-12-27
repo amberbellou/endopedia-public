@@ -5,6 +5,10 @@
 // Run:  node tools/make_review_pdf.js
 // The text is read from content.js and never retyped, so the PDF always
 // matches the site. Rerun after any wording change.
+//
+// Add --since <commit> to also make review/Endopedia_new_lines.pdf, which has
+// only the lines that are new or changed since that commit:
+//   node tools/make_review_pdf.js --since f0f84ab
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const root = path.join(__dirname, "..");
 global.window = {};
@@ -40,9 +44,8 @@ function walk(node, trail, out) {
 // Name a list item by its own title when it has one, so the doctor sees "Hormonal IUD", not "3".
 const label = (x, i) => (x && typeof x === "object" && (x.name || x.title || x.label || x.heading || x.who || x.place)) || String(i + 1);
 
-let html = "", total = 0;
-SECTIONS.forEach(([key, name], si) => {
-  if (!C[key]) return;
+// Every line of one part of the site, with the place it is shown.
+function rowsFor(C, key) {
   const rows = []; walk(C[key], [], rows);
   // The birth control page shows CDC ratings as numbers in the file. Spell them out.
   if (key === "bc") C.bc.picks.filter(p => p.cdc).forEach(p => {
@@ -56,6 +59,13 @@ SECTIONS.forEach(([key, name], si) => {
     if (/› myth$/.test(r.where)) r.text = C.myths.mythLabel + " " + r.text;
     if (/items › .*› say$/.test(r.where)) r.text = C.myths.products.labels.say + ": " + r.text;
   });
+  return rows;
+}
+
+let html = "", total = 0;
+SECTIONS.forEach(([key, name], si) => {
+  if (!C[key]) return;
+  const rows = rowsFor(C, key);
   // Cards for 14 to 18 only; resources show name, organisation and line.
   const n = si + 1;
   html += `<section><h2>${n}. ${esc(name)}</h2><table><thead><tr><th>No.</th><th>Where</th><th>Words on the site</th><th>Reviewer notes</th></tr></thead><tbody>`;
@@ -71,7 +81,7 @@ const used = new Set(SECTIONS.flatMap(([k]) => SRC_FOR[k] || [k]));
 const rest = Object.keys(C.sources).filter(k => !used.has(k));
 if (rest.length) html += `<section><h2>Other source lists</h2>${rest.map(k => `<h3>${esc(k)}</h3><ol class="src">${C.sources[k].map(s => `<li>${esc(s.cite)} <i>${esc(s.supports)}</i><br><span class="u">${esc(s.url)}</span></li>`).join("")}</ol>`).join("")}</section>`;
 
-const page = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Endopedia: medical wording for review</title><style>
+const CSS = `
 @page{size:Letter;margin:16mm 14mm}
 body{font:10.5pt/1.4 -apple-system,"Helvetica Neue",Arial,sans-serif;color:#1d1a20}
 h1{font-size:22pt;margin:0 0 4pt;color:#9b3d6b} h2{font-size:14pt;margin:18pt 0 6pt;color:#9b3d6b;break-after:avoid}
@@ -83,7 +93,8 @@ th{background:#f6e3ec;font-size:9pt} thead{display:table-header-group} tr{break-
 th:nth-child(1){width:9%} th:nth-child(2){width:17%} th:nth-child(3){width:50%} th:nth-child(4){width:24%}
 td.n{font-weight:700;white-space:nowrap} td.w{color:#6b5f70;font-size:8.5pt}
 ol.src{font-size:8.5pt;padding-left:16pt;margin:0} ol.src li{margin-bottom:3pt} .u{color:#6b5f70}
-</style></head><body>
+`;
+const page = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Endopedia: medical wording for review</title><style>${CSS}</style></head><body>
 <h1>Endopedia: medical wording for review</h1>
 <p>Text as of ${esc(C.meta.updated)}. ${total} numbered lines.</p>
 <div class="box"><p><b>What this is.</b> Endopedia is a free learning tool for ages 14 to 18 about period pain, endometriosis and related conditions. It helps a teen notice signs and take them to a doctor. It does not diagnose and does not tell anyone which medicine to take. It is online with a notice that a doctor has reviewed it, and it is hidden from search engines.</p>
@@ -103,7 +114,48 @@ const htmlPath = path.join(outDir, "Endopedia_medical_review.html"), pdfPath = p
 fs.writeFileSync(htmlPath, page);
 console.log(total + " lines written to " + htmlPath);
 const chrome = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
-if (fs.existsSync(chrome)) {
-  execFileSync(chrome, ["--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--print-to-pdf=" + pdfPath, "file://" + encodeURI(htmlPath)], { stdio: "ignore" });
-  console.log("PDF written to " + pdfPath);
+const print = (from, to) => { execFileSync(chrome, ["--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--print-to-pdf=" + to, "file://" + encodeURI(from)], { stdio: "ignore" }); console.log("PDF written to " + to); };
+if (fs.existsSync(chrome)) print(htmlPath, pdfPath);
+
+// The short version: only lines that are new or changed since a commit.
+const si = process.argv.indexOf("--since");
+if (si > 0) {
+  const ref = process.argv[si + 1], os = require("os");
+  const oldFile = path.join(os.tmpdir(), "endopedia-content-" + ref + ".js");
+  fs.writeFileSync(oldFile, execFileSync("git", ["show", ref + ":site/content.js"], { cwd: root, maxBuffer: 1e8 }));
+  global.window = {}; require(oldFile); const O = window.CONTENT;
+  const words = s => new Set(s.toLowerCase().match(/[a-z0-9]+/g) || []);
+  const alike = (a, b) => { const x = words(a), y = words(b), both = [...x].filter(w => y.has(w)).length; return both / Math.max(1, Math.min(x.size, y.size)); };
+  let out = "", count = 0;
+  SECTIONS.forEach(([key, name]) => {
+    const now = C[key] ? rowsFor(C, key) : [], was = O[key] ? rowsFor(O, key) : [];
+    const nowSet = new Set(now.map(r => r.text)), wasSet = new Set(was.map(r => r.text));
+    const fresh = now.filter(r => !wasSet.has(r.text)), gone = was.filter(r => !nowSet.has(r.text));
+    const keys = SRC_FOR[key] || [key], list = c => keys.flatMap(k => c.sources[k] || []);
+    const had = new Set(list(O).map(s => s.url)), src = list(C).filter(s => !had.has(s.url));
+    if (!fresh.length && !gone.length && !src.length) return;
+    // Pair each new line with the old line it replaces: same place, or most words in common.
+    const rows = fresh.map(r => {
+      const near = gone.filter(g => !g.used).map(g => ({ g, s: alike(g.text, r.text) + (g.where === r.where ? .3 : 0) })).sort((a, b) => b.s - a.s)[0];
+      if (near && near.s >= .55) { near.g.used = true; return { ...r, before: near.g.text }; }
+      return r;
+    });
+    out += `<section><h2>${esc(name)}</h2>`;
+    if (rows.length || gone.some(g => !g.used)) out += `<table class="new"><thead><tr><th>No.</th><th>Where</th><th>New words</th><th>Before</th><th>Reviewer notes</th></tr></thead><tbody>`
+      + rows.map(r => `<tr><td class="n">${++count}</td><td class="w">${esc(r.where)}</td><td>${esc(r.text)}</td><td class="old">${r.before ? esc(r.before) : "(new line)"}</td><td></td></tr>`).join("")
+      + gone.filter(g => !g.used).map(g => `<tr><td class="n">${++count}</td><td class="w">${esc(g.where)}</td><td>(taken out)</td><td class="old">${esc(g.text)}</td><td></td></tr>`).join("") + `</tbody></table>`;
+    if (src.length) out += `<h3>New sources for this part</h3><ol class="src">${src.map(s => `<li>${esc(s.cite)} <i>${esc(s.supports)}</i><br><span class="u">${esc(s.url)}</span></li>`).join("")}</ol>`;
+    out += `</section>`;
+  });
+  const short = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Endopedia: new and changed lines</title><style>${CSS}
+table.new th:nth-child(1){width:6%} table.new th:nth-child(2){width:15%} table.new th:nth-child(3){width:36%} table.new th:nth-child(4){width:25%} table.new th:nth-child(5){width:18%} td.old{color:#6b5f70}
+</style></head><body><h1>Endopedia: new and changed lines</h1>
+<p>Text as of ${esc(C.meta.updated)}. ${count} lines.</p>
+<div class="box"><p><b>What this is.</b> Only the lines that were added or changed since the medical review. The tool is written for ages 14 to 18.</p>
+<p><b>How to answer.</b> Write in the notes column, or reply with the number and your note, for example "5: change to ...".</p></div>
+${out}</body></html>`;
+  const tmp = path.join(os.tmpdir(), "endopedia-new-lines.html"), to = path.join(outDir, "Endopedia_new_lines.pdf");
+  fs.writeFileSync(tmp, short); console.log(count + " new or changed lines since " + ref);
+  if (fs.existsSync(chrome)) print(tmp, to);
+  fs.rmSync(tmp); fs.rmSync(oldFile);
 }
