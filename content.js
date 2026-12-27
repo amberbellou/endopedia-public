@@ -18,11 +18,15 @@ window.CONTENT = {
   },
 
   // Peer-reviewed sources, checked 19 Nov 2026. Shown under 'Read the research'.
+  // 26 Dec 2026: ACOG has withdrawn Committee Opinions 760 and 605. They were replaced
+  // here by NICE NG73, the Australian guideline, ACOG guideline 11 and Panay 2024.
   sources: {
     result: [
       { "cite": "NHS (UK). Period pain (reviewed 18 March 2026).", "url": "https://www.nhs.uk/symptoms/period-pain/", "supports": "See a doctor if period pain stops you doing usual activities, or if it hurts to pee or poop. Get help fast if the pain is bad or worse than usual and painkillers have not helped." },
       { "cite": "NHS (UK). Endometriosis (reviewed 27 August 2024).", "url": "https://www.nhs.uk/conditions/endometriosis/", "supports": "Signs of endometriosis, including pain that stops normal activities, pain at any time in the lower belly and back, pain when peeing or pooping, and heavy periods." },
-      { "cite": "American College of Obstetricians and Gynecologists (2018). Committee Opinion No. 760: Dysmenorrhea and Endometriosis in the Adolescent. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/30461694/", "supports": "Doctors should think about endometriosis in teens when period pain stays bad after treatment." },
+      { "cite": "NICE (UK). Endometriosis: diagnosis and management, guideline NG73 (updated 11 Nov 2024).", "url": "https://www.nice.org.uk/guidance/ng73/chapter/recommendations", "supports": "One sign is enough for a doctor to suspect endometriosis, also at 17 and under. The list includes period pain that affects daily life, lasting pelvic pain, and pain when pooping or peeing with periods. Doctors should ask if it runs in the family." },
+      { "cite": "American College of Obstetricians and Gynecologists (2026). Clinical Practice Guideline No. 11: Diagnosis of Endometriosis.", "url": "https://www.acog.org/clinical/guidance/clinical-practice-guideline/2026/03/diagnosis-of-endometriosis/", "supports": "The US guideline for doctors on finding endometriosis. Its advice applies to teens too, unless it says otherwise." },
+      { "cite": "Chapron C et al. (2024). Questionnaire-based screening of adolescents and young adult women can identify markers associated with endometriosis. Hum Reprod.", "url": "https://pubmed.ncbi.nlm.nih.gov/38901867/", "supports": "In 262 patients aged 24 or younger at one hospital in Paris, fainting during periods, missing school and endometriosis in the family were more common in those who had endometriosis." },
       { "cite": "Verket NJ et al. (2019). Development of a prediction model to aid primary care physicians in early identification of women at high risk of developing endometriosis. BMJ Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6924695/", "supports": "Missing school because of period pain and having endometriosis in the family had the strongest links with endometriosis in this study of 313 women." },
       { "cite": "Mishra GD et al. (2026). Development of an early prediction model for endometriosis risk: the simplified adolescent factors for endometriosis (SAFE) score. EClinicalMedicine.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13043476/", "supports": "Six things from the teen years linked with endometriosis later: pelvic pain that comes often, getting treatment for it, taking painkillers for it, painful periods, heavy periods and family history. Our quiz is not the SAFE score." },
       { "cite": "Centers for Disease Control and Prevention (US). About Heavy Menstrual Bleeding.", "url": "https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html", "supports": "Periods longer than 7 days are a sign of heavy bleeding." },
@@ -57,7 +61,9 @@ window.CONTENT = {
     // those pages was checked against the text of these sources. Reed 2013 and
     // Schlievert 2020: abstract only (full text would not download).
     "tss": [
-      { "cite": "US Food and Drug Administration. The Facts on Tampons and Tampon Safety (content current as of 15 Sep 2026).", "url": "https://www.fda.gov/consumers/consumer-updates/facts-tampons-and-how-use-them-safely", "supports": "TSS is rare. The signs, what to do, using the lowest absorbency, and changing tampons every 4 to 8 hours." },
+      { "cite": "US Food and Drug Administration. The Facts on Tampons and Tampon Safety (content current as of 15 Sep 2026).", "url": "https://www.fda.gov/consumers/consumer-updates/facts-tampons-and-how-use-them-safely", "supports": "TSS is rare. The signs, what to do, using the lowest absorbency, changing tampons every 4 to 8 hours, and never wearing one for more than 8." },
+      { "cite": "Anses, the French health safety agency (11 May 2023). Choc toxique menstruel (in French, on Santé.fr).", "url": "https://www.sante.fr/node/7005479", "supports": "Tampons and cups should stay in for 6 hours at most, and pads are the better choice at night. The risk goes up the longer they stay in." },
+      { "cite": "Billon A et al. (2020). Association of characteristics of tampon use with menstrual toxic shock syndrome in France. EClinicalMedicine.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7201028/", "supports": "55 people who had TSS were compared with 126 who did not. Wearing a tampon for more than 6 hours went with about twice the risk. More of those with TSS had slept with one in." },
       { "cite": "NHS (UK). Toxic shock syndrome (reviewed 6 Jun 2023).", "url": "https://www.nhs.uk/conditions/toxic-shock-syndrome/", "supports": "It can happen with tampons or menstrual cups. Take it out and say you were using one. The chance is higher if you have had it before." },
       { "cite": "Atchade E et al. (2024). Toxic Shock Syndrome: A Literature Review. Antibiotics (Basel).", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10812596/", "supports": "Period-related TSS mostly affects healthy young women (middle age 18 in 102 cases in France). Tampons help the bacteria make the toxin, and cups have been linked too. Cases fell after tampons changed in the 1980s. Deaths are rare." },
       { "cite": "Schlievert PM, Davis CC (2020). Device-Associated Menstrual Toxic Shock Syndrome. Clin Microbiol Rev.", "url": "https://pubmed.ncbi.nlm.nih.gov/32461307/", "supports": "Tampon use is a known risk, which led to the warning labels in tampon boxes. Cases still happen." }
@@ -95,10 +101,10 @@ window.CONTENT = {
       { "cite": "Office on Women's Health (US). Douching (updated 8 Dec 2026).", "url": "https://womenshealth.gov/a-z-topics/douching", "supports": "Douching does not prevent STIs and can raise the chance of getting one." }
     ],
     // Read on 22 Dec 2026 on the official pages. Studies: abstract, plus the parts we
-    // quote from the full text of Nickel 2025 and Teede 2023. ACOG 760 and Yuan 2025
-    // are used on other pages too and were read earlier.
+    // quote from the full text of Nickel 2025 and Teede 2023. Yuan 2025 is used on
+    // another page too and was read earlier. NICE NG73 was read on 26 Dec 2026.
     "myths": [
-      { "cite": "ACOG Committee Opinion No. 760 (2018). Dysmenorrhea and Endometriosis in the Adolescent. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/30461694/", "supports": "If period pain does not get better after 3 to 6 months of treatment, doctors should look for another cause." },
+      { "cite": "NICE (UK). Endometriosis: diagnosis and management, guideline NG73 (updated 11 Nov 2024).", "url": "https://www.nice.org.uk/guidance/ng73/chapter/recommendations", "supports": "Period pain that affects daily life is a reason for a doctor to suspect endo, also at 17 and under." },
       { "cite": "NHS (UK). Endometriosis (reviewed 27 August 2024).", "url": "https://www.nhs.uk/conditions/endometriosis/", "supports": "See a doctor if your symptoms affect your everyday life." },
       { "cite": "NHS (UK). Starting your periods (reviewed 5 Jan 2023).", "url": "https://www.nhs.uk/conditions/periods/starting-periods/", "supports": "A tampon cannot get lost inside you, and who can take it out if you cannot." },
       { "cite": "Office on Women's Health (US). Physical activity and your menstrual cycle (updated 16 Feb 2021).", "url": "https://womenshealth.gov/getting-active/physical-activity-menstrual-cycle", "supports": "It is OK to exercise during your period, and some people who exercise often have less painful cramps." },
@@ -135,8 +141,10 @@ window.CONTENT = {
     "painPage": [
       { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden belly pain that can come and go, with nausea and vomiting." },
       { "cite": "Cleveland Clinic. Ovarian torsion (23 Jul 2024).", "url": "https://my.clevelandclinic.org/health/diseases/ovarian-torsion", "supports": "A twisted ovary is an emergency. The pain is most often all over the lower belly. It can also be on one side only." },
-      { "cite": "Sachedina A et al. (2020). Dysmenorrhea, Endometriosis and Chronic Pelvic Pain in Adolescents. J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053437/", "supports": "How common period pain is, the two kinds, prostaglandins, and what helps." },
-      { "cite": "ACOG Committee Opinion No. 760 (2018). Dysmenorrhea and Endometriosis in the Adolescent. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/30461694/", "supports": "Look for another cause if treatment has not helped in 3 to 6 months. Endo is the leading one in teens." },
+      { "cite": "Sachedina A et al. (2020). Dysmenorrhea, Endometriosis and Chronic Pelvic Pain in Adolescents. J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053437/", "supports": "How common period pain is, the two kinds, prostaglandins, and what helps. When something else is behind the pain, endo is the most common cause." },
+      { "cite": "NICE (UK). Endometriosis: diagnosis and management, guideline NG73 (updated 11 Nov 2024).", "url": "https://www.nice.org.uk/guidance/ng73/chapter/recommendations", "supports": "Pain medicine can be tried first, for example for 3 months. If it does not help enough, doctors should think about other treatment and more checks. Under-18s who may have endo should be sent to a teen gynecology service or an endo center." },
+      { "cite": "RANZCOG (2025). Australian Living Evidence Guideline: Endometriosis.", "url": "https://ranzcog.edu.au/womens-health/endometriosis/", "supports": "Hormone treatment should be looked at again after 3 months, and changed if it has not helped. Teens with bad period pain should be taken seriously, checked for a cause and treated promptly." },
+      { "cite": "Burnett M (2025). SOGC Guideline No. 345: Primary Dysmenorrhea (Canada). J Obstet Gynaecol Can.", "url": "https://pubmed.ncbi.nlm.nih.gov/40216328/", "supports": "Period pain can be treated without an exam inside the body, and treatment should not wait until the cause is certain." },
       { "cite": "Maddern J et al. (2020). Pain in Endometriosis. Front Cell Neurosci.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7573391/", "supports": "The bowel, bladder and uterus share nerve routes, and nerves can become more sensitive over time." },
       { "cite": "Yuan D et al. (2025). Heat therapy for primary dysmenorrhea: a systematic review and meta-analysis. Front Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12876241/", "supports": "Heat worked as well as pain medicines, or slightly better, with fewer side effects." }
     ],
@@ -170,6 +178,13 @@ window.CONTENT = {
       { "cite": "Diaz I et al. (2025). Medical treatment of fibroids: FIGO best practice guidance. Int J Gynaecol Obstet.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12553110/", "supports": "Which kinds make bleeding from fibroids lighter." },
       { "cite": "Bachrach LK (2020). Hormonal Contraception and Bone Health in Adolescents. Front Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7472551/", "supports": "The bone warning on the shot." },
       { "cite": "Reynolds LM et al. (2026). Depot Medroxyprogesterone Acetate and Cerebral Meningioma: systematic review. Cancers.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13114450/", "supports": "Meningioma was more common with the shot. The link was strongest with 2 years or more of use." },
+      { "cite": "European Medicines Agency (July 2026). Safety committee (PRAC) meeting highlights, 6 to 9 July 2026.", "url": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-6-9-july-2026", "supports": "A small added risk of meningioma after more than a year of use of desogestrel (in some pills) or etonogestrel (in the implant and the ring). About 1 more case for every 67,300 women. Not for anyone who has, or has had, a meningioma." },
+      { "cite": "MHRA, the UK medicines agency (7 Dec 2026). Progestogen containing medicines: be aware of a small increased risk of meningioma with certain products.", "url": "https://www.gov.uk/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products", "supports": "The same warning in the UK, and for the shot too. The risk goes up with longer use. Ask before you stop." },
+      { "cite": "Roland N et al. (2025). Oral contraceptives with progestogens desogestrel or levonorgestrel and risk of intracranial meningioma: national case-control study. BMJ.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12153057/", "supports": "The study behind the new warning, with 8,391 women in France who had surgery for a meningioma. The added risk with desogestrel pills came mostly after 5 years of use. Pills with levonorgestrel showed no added risk." },
+      { "cite": "CDC (2024). US Selected Practice Recommendations: progestin-only pills.", "url": "https://www.cdc.gov/contraception/hcp/usspr/progestin-only-pills.html", "supports": "Progestin-only pills sold in the US have norethindrone, norgestrel or drospirenone in them." },
+      { "cite": "Lacy B et al. (2025). NASPAG Clinical Consensus: Use of Tranexamic Acid in the Treatment of Heavy Menstrual Bleeding. J Pediatr Adolesc Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/40651840/", "supports": "US teen gynecology doctors on using tranexamic acid for heavy periods in teens." },
+      { "cite": "US label for tranexamic acid tablets (DailyMed, US National Library of Medicine, Dec 2026).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5a52dad-e328-48f2-9182-4df46f5572ef", "supports": "For heavy periods, taken only during the period and for up to 5 days. Not with the combined pill, patch or ring, and not for people who have had blood clots or have a high risk of them." },
+      { "cite": "Bryant-Smith AC et al. (2018). Antifibrinolytics for heavy menstrual bleeding. Cochrane Database Syst Rev.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6494516/", "supports": "In trials, tranexamic acid lowered blood loss more than a placebo did." },
       { "cite": "CDC (2024). US Medical Eligibility Criteria: combined hormonal contraceptives.", "url": "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html", "supports": "Migraine with aura and combined pills are each linked to more strokes. The patch and ring get the same ratings as the pills." },
       { "cite": "CDC (2024). US Selected Practice Recommendations: exams and tests before starting birth control.", "url": "https://www.cdc.gov/contraception/hcp/usspr/tests-before-contraception.html", "supports": "An exam inside the body is needed before an IUD. It is not needed before the pill, patch, ring, implant or shot." },
       { "cite": "NHS. Side effects and risks of the combined pill.", "url": "https://www.nhs.uk/contraception/methods-of-contraception/combined-pill/side-effects/", "supports": "Common side effects in the first months, and clots." },
@@ -183,7 +198,7 @@ window.CONTENT = {
       { "cite": "Aftab S et al. (2022). Precocious puberty: clinical profile and etiological classification. Pak J Med Sci.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121963/", "supports": "The central kind is more common. At one children's hospital it was 22 of 26 girls with early puberty." },
       { "cite": "Sophie Gibson ME et al. (2020). Where Have the Periods Gone? J Clin Res Pediatr Endocrinol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053439/", "supports": "What counts as late or stopped, and how stress, not eating enough and a lot of exercise can stop periods and weaken bones." },
       { "cite": "Mörö S et al. (2024). Girls referred for amenorrhea: analysis of a patient series from a specialist center. Front Public Health.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10906086/", "supports": "In 423 girls at one specialist clinic in Finland, stress, exercise and low energy (functional hypothalamic amenorrhea) were behind 53% of late first periods and 72% of stopped periods. Late puberty can run in families." },
-      { "cite": "American College of Obstetricians and Gynecologists (2014). Committee Opinion No. 605: Primary Ovarian Insufficiency in Adolescents and Young Women. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/24945456/", "supports": "What it means when ovaries stop working early, and that it is often found late in teens." },
+      { "cite": "Panay N et al. (2024). Evidence-based guideline: premature ovarian insufficiency (ESHRE, ASRM, CREWHIRL and IMS). Climacteric.", "url": "https://pubmed.ncbi.nlm.nih.gov/39647506/", "supports": "What it means when ovaries stop working early, and that doctors should check for it when periods stop or are irregular." },
       { "cite": "Bakhsh H (2025). Management of Primary Ovarian Insufficiency in Adolescents and Young Women. Life.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12471269/", "supports": "Ovaries that stop working early are rare, about 1 in 10,000 under age 20." },
       { "cite": "Peña AS et al. (2022). Criteria for Diagnosis of Polycystic Ovary Syndrome during Adolescence. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9406411/", "supports": "What is usual for periods by years since the first one." }
     ],
@@ -306,7 +321,9 @@ window.CONTENT = {
         "cite": "Sachedina A, Todd N (2020). Dysmenorrhea, Endometriosis and Chronic Pelvic Pain in Adolescents. J Clin Res Pediatr Endocrinol.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053437/",
         "supports": "Endo is a chronic disease. Most hormone treatments work by lightening or stopping periods, and treatment should not wait for an exam or tests. Stronger hormone medicines can lower bone density, so add-back is given. Teens should be offered support for school and mental health."
-      }
+      },
+      { "cite": "American College of Obstetricians and Gynecologists (20 Feb 2026). ACOG Publishes New Endometriosis Clinical Guidance (news release).", "url": "https://www.acog.org/news/2026/02/acog-publishes-new-endometriosis-clinical-guidance-aiming-shorten-time-diagnosis-improve-access-care/", "supports": "Doctors can go by symptoms and an exam, and start medicine while scans are still being done." },
+      { "cite": "Burghaus S et al. (2026). Diagnosis and Therapy of Endometriosis: guideline of the German, Austrian and Swiss societies (DGGG, OEGGG, SGGG). Geburtshilfe Frauenheilkd.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12893799/", "supports": "For teens who may have endo, medicine comes first. Keyhole surgery is for pain that medicine does not help." }
     ],
     "born": [
       {
@@ -345,7 +362,8 @@ window.CONTENT = {
         "cite": "Janssen EB et al. (2013). Prevalence of endometriosis diagnosed by laparoscopy in adolescents with dysmenorrhea or chronic pelvic pain: a systematic review. Hum Reprod Update.",
         "url": "https://doi.org/10.1093/humupd/dmt016",
         "supports": "Endometriosis was found in about 7 in 10 girls with painful periods who had surgery; the true figure may be lower."
-      }
+      },
+      { "cite": "RANZCOG (2025). Australian Living Evidence Guideline: Endometriosis.", "url": "https://ranzcog.edu.au/womens-health/endometriosis/", "supports": "When teens still have bad pain after the first treatments, the chance of finding endo at keyhole surgery is about half. It is lower in those who already take medicine to stop their periods." }
     ],
     "why": [
       { "cite": "World Health Organization (2025). Endometriosis fact sheet.", "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis", "supports": "On average it takes between 4 and 12 years to be diagnosed." },
@@ -358,7 +376,8 @@ window.CONTENT = {
         "cite": "As-Sanie S et al. (2025). Endometriosis: A Review. JAMA.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13498397/",
         "supports": "Diagnosis takes 5 to 12 years on average, and most patients see 3 or more clinicians first."
-      }
+      },
+      { "cite": "Bergus KC et al. (2025). Characteristics and Preoperative Management of Adolescent Patients with Pathology-Confirmed Endometriosis: A Multi-Institutional Study. J Pediatr Adolesc Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/40318750/", "supports": "In 305 US teens with confirmed endo, 55% had missed school or activities because of period pain. Only 4.3% had the diagnosis before their first visit to a teen gynecologist." }
     ],
     "bathroom": [
       {
@@ -523,9 +542,14 @@ window.CONTENT = {
     ],
     "treatment": [
       {
-        "cite": "ACOG Committee Opinion No. 760 (2018). Dysmenorrhea and Endometriosis in the Adolescent. Obstet Gynecol.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/30461694/",
-        "supports": "Treatment for teens should be chosen for each person, weighing choice, needs and side effects."
+        "cite": "NICE (UK). Endometriosis: diagnosis and management, guideline NG73 (updated 11 Nov 2024).",
+        "url": "https://www.nice.org.uk/guidance/ng73/chapter/recommendations",
+        "supports": "Treatment should follow the person's symptoms, wishes and priorities."
+      },
+      {
+        "cite": "RANZCOG (2025). Australian Living Evidence Guideline: Endometriosis.",
+        "url": "https://ranzcog.edu.au/womens-health/endometriosis/",
+        "supports": "All the hormone options can be used in young people. If the first one does not help or has side effects, another one should be tried."
       },
       {
         "cite": "Ebert AD et al. (2017). Dienogest 2 mg Daily in the Treatment of Adolescents with Clinically Suspected Endometriosis (VISADO). J Pediatr Adolesc Gynecol.",
@@ -576,6 +600,7 @@ window.CONTENT = {
       { id: "miss", strong: true, text: "My period pain makes me miss school, sports or plans.", card: "Period pain makes me miss school, sports or plans" },
       { id: "meds", strong: true, text: "Painkillers from the store do not really help.", card: "Over-the-counter painkillers do not relieve the pain" },
       { id: "sick", strong: true, text: "The pain is so bad I feel sick or throw up.", card: "Pain bad enough to cause nausea or vomiting" },
+      { id: "faint", strong: true, text: "I faint or feel like I might faint during my period.", card: "Fainting or nearly fainting during periods" },
       { id: "between", strong: true, text: "I have pain in my lower belly or back even when I am not on my period.", card: "Pelvic or lower back pain between periods" },
       { id: "heavy", text: "My periods are very heavy.", card: "Very heavy periods" },
       { id: "bathroom", strong: true, text: "It hurts to pee or poop, especially around my period.", card: "Pain when peeing or pooping, especially around my period" },
@@ -604,6 +629,7 @@ window.CONTENT = {
     none: { heading: "None of the signs on this quiz.", text: "Mild cramps that get better with painkillers are common. If things change, come back and take the quiz again." },
     urgentLink: "Is it very bad right now? See when to get help right away",
     bleed: "Bleeding that lasts much longer than a week, or does not stop, should be checked by a doctor soon, even if it is your only sign.",
+    faint: "Fainting should be checked by a doctor soon, even if it is your only sign. If you faint again, or feel like you might right now, get help right away.",
     first: "Tell the doctor this first",
     also: "Also mention",
     noticed: "What you noticed",
@@ -619,8 +645,9 @@ window.CONTENT = {
     how: {
       heading: "How we worked this out",
       lines: [
-        "Some signs count more than others. The ones that count most are pain that makes you miss things, pain that makes you feel sick, pain that painkillers do not help, pain between periods, pain when you pee or poop, and bleeding that lasts much longer than a week.",
+        "Some signs count more than others. The ones that count most are pain that makes you miss things, pain that makes you feel sick, fainting, pain that painkillers do not help, pain between periods, pain when you pee or poop, and bleeding that lasts much longer than a week.",
         "One yes to any of those is enough for the quiz to say get checked. A sometimes counts for half, so two of them are enough.",
+        "The UK guideline for doctors also says one sign is enough to think of endo, even if you are under 18. Its list includes period pain that gets in the way of daily life, pelvic pain that does not go away, and pain when you pee or poop around your period.",
         "Very heavy periods, a UTI or stomach problem that treatment does not fix, and endometriosis in the family count for half as much. Two yes answers together are enough. If you do not know about your family, that does not count as a sign.",
         "For PMOS, long gaps between periods are enough alone. Hair and acne are enough when you have both.",
         "We wrote these rules from health advice and studies. Nobody has tested them as a medical test."
@@ -640,7 +667,7 @@ window.CONTENT = {
       "Endometriosis (endo) is when tissue similar to the lining of the uterus grows outside the uterus.",
       "It causes inflammation and pain, and it can start from your first period.",
       "It affects about 1 in 10 women and girls of reproductive age.",
-      "In studies of teens with bad pelvic pain who had keyhole surgery, about 2 in 3 had endometriosis."
+      "When teens with bad pelvic pain have keyhole surgery, doctors find endometriosis in about half to 2 in 3 of them."
     ],
     diagram: {
       img: "areas",
@@ -954,9 +981,10 @@ window.CONTENT = {
     older: [
       "On average it takes between 4 and 12 years to be diagnosed with endometriosis.",
       "A big reason is that period pain gets brushed off as normal, by other people and sometimes by us.",
+      "In a US study of 305 teens with endo, more than half had missed school or activities because of period pain. Only about 4 in 100 had a diagnosis before they saw a gynecologist who treats teens.",
       "Knowing the signs early is how that wait gets shorter."
     ],
-    source: "WHO endometriosis fact sheet, 2025"
+    source: "WHO endometriosis fact sheet, 2025, and Bergus et al. 2025"
   },
 
   cards: {
@@ -1566,7 +1594,7 @@ window.CONTENT = {
     why: { heading: "Why they grow", lines: ["Estrogen and progesterone both make fibroids grow.", "Doctors are still learning why some people get them."] },
     teen: { heading: "A teen with a fibroid", lines: ["A 13-year-old felt bloated. An ultrasound and an MRI found one large fibroid.", "Doctors took it out with keyhole surgery. Cases like this are extremely rare."],
       pics: [{ img: "uterus/fibroid-teen-us", label: "Ultrasound", alt: "Ultrasound of a large gray fibroid, about 10 centimeters wide." }, { img: "uterus/fibroid-teen-mri", label: "MRI", alt: "MRI from the side showing a very large round fibroid that fills the lower belly." }] },
-    treat: { heading: "What doctors can do", lines: ["Many fibroids only need to be watched.", "There are medicines for heavy bleeding and pain, and some that shrink fibroids.", "There are also procedures and surgery. The choice depends on size, place, symptoms and what the person wants."] },
+    treat: { heading: "What doctors can do", lines: ["Many fibroids only need to be watched.", "There are medicines for heavy bleeding and pain, and some that shrink fibroids. One for heavy bleeding, tranexamic acid, has no hormones in it.", "There are also procedures and surgery. The choice depends on size, place, symptoms and what the person wants."] },
     todo: { heading: "What you can do", items: ["Tell a doctor if you need a new pad or tampon more often than every 2 hours, pass clots the size of a quarter or bigger, or bleed for more than 7 days.", "If you soak one every hour for more than 2 hours in a row, or feel dizzy or faint, get help right away.", "Ask if you should be checked for anemia.", "Ask: \"Could it be fibroids, adenomyosis, or both?\""] },
     credit: "Typical uterus: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped. Fibroid drawing: Blausen Medical, CC BY-SA 4.0, cropped. MRI of the kinds: Donnez J and Dolmans MM (2016), Human Reproduction Update, CC BY 4.0, cropped. Teen scans: Morita N et al. (2019), Medicine, CC BY 4.0, cropped.",
     creditLinks: [
@@ -1657,8 +1685,8 @@ window.CONTENT = {
     },
     better: {
       heading: "If it does not get better",
-      younger: ["Go back to the doctor.", "If treatment has not helped in 3 to 6 months, they should look for another cause.", "You can say: \"It still hurts. What else could it be?\""],
-      older: ["If treatment has not helped in 3 to 6 months, doctors should look for another cause.", "In teens, the one they find most is endo.", "You usually do not need an exam inside your body to start treatment for cramps.", "You can say: \"I have tried this for 3 months and it still hurts. What else could it be?\""]
+      younger: ["Go back to the doctor.", "If treatment has not helped after 3 months, they should try something else or look for another cause.", "You can say: \"It still hurts. What else could it be?\""],
+      older: ["If treatment has not helped after 3 months, go back to your doctor. They should try something else or look for another cause.", "In teens, the cause they find most is endo.", "You usually do not need an exam inside your body to start treatment for cramps.", "You can say: \"I have tried this for 3 months and it still hurts. What else could it be?\"", "You can also ask to see a gynecologist who treats teens. The UK guideline for doctors says under-18s who may have endo should be sent to one, or to an endo center."]
     },
     causes: {
       heading: "Where else it can come from",
@@ -1767,9 +1795,9 @@ window.CONTENT = {
     cdcNote: "The rating is about how safe each kind is with this. It does not say how well it treats it.",
     cdcNone: "The CDC list has no rating for this one.",
     picks: [
-      { id: "cramps", group: "help", label: "Painful periods", can: "All the kinds with hormones can ease cramps.", careful: "The copper IUD can make cramps and bleeding worse.", limit: "Pain medicine is usually tried first.", ask: "\"If this does not help in 3 to 6 months, could it be endo?\"", cdc: [2,1,1,1,1,1] },
+      { id: "cramps", group: "help", label: "Painful periods", can: "All the kinds with hormones can ease cramps.", careful: "The copper IUD can make cramps and bleeding worse.", limit: "Pain medicine is usually tried first.", ask: "\"If this does not help in 3 months, could it be endo?\"", cdc: [2,1,1,1,1,1] },
       { id: "endo", group: "help", label: "Endo", can: "Combined kinds, progestin pills and the hormonal IUD are the first hormone treatments doctors use for teens.", limit: "They do not help everyone. Depending on the study, 11 to 33 in 100 people got no relief, and progesterone resistance is one reason. They calm endo and do not remove it, so pain can come back after stopping.", careful: "The copper IUD can make cramps and bleeding worse.", ask: "\"If this one does not help, what would we try next, and when?\"", cdc: [2,1,1,1,1,1] },
-      { id: "heavy", group: "help", label: "Heavy bleeding", can: "Combined kinds, the hormonal IUD and the shot can make bleeding lighter.", limit: "Bleeding at odd times is common at first with the kinds that have only progestin.", careful: "The copper IUD can make bleeding heavier.", ask: "\"Should I be checked for low iron or a bleeding problem first?\"", cdc: [2,[1,2],2,2,2,1] },
+      { id: "heavy", group: "help", label: "Heavy bleeding", can: "Combined kinds, the hormonal IUD and the shot can make bleeding lighter. So can tranexamic acid, a medicine with no hormones in it that you take only during your period.", limit: "Bleeding at odd times is common at first with the kinds that have only progestin.", careful: "The copper IUD can make bleeding heavier. Tranexamic acid is not for people who have had blood clots, and the US label says not to take it with the combined pill, patch or ring.", ask: "\"Should I be checked for low iron or a bleeding problem first?\"", cdc: [2,[1,2],2,2,2,1] },
       { id: "pmos", group: "help", label: "PMOS, acne or extra hair", can: "Combined kinds lower androgens. They are a first choice for acne and extra hair, and make bleeding regular.", careful: "Progestin-only kinds can cause acne in some people.", ask: "\"If I should not take estrogen, how do we protect the lining of my uterus?\"" },
       { id: "adeno", group: "help", label: "Adenomyosis", can: "Combined kinds and progestins are commonly used.", limit: "Most of what doctors know about this comes from adults.", ask: "\"How will we know if it is working?\"" },
       { id: "fibroids", group: "help", label: "Fibroids", can: "Combined pills, progestin pills and the hormonal IUD can make bleeding lighter.", limit: "Combined pills do not shrink fibroids much. Fibroids are very rare in teens.", careful: "If a fibroid changes the shape of the space inside the uterus, an IUD may not fit.", ask: "\"Does my fibroid change the shape inside my uterus?\"", cdc: [2,2,1,1,1,1] },
@@ -1792,9 +1820,9 @@ window.CONTENT = {
     rows: { has: "What is in it", help: "Can help", harm: "Can cause", serious: "Serious, to know about", preg: "Pregnancies in a year" },
     pregNote: "Pregnancies are for every 100 people who use it for a year, the way people really use it.",
     kinds: [
-      { name: "Combined pill, patch or ring", med: "Estrogen and progestin", img: "bc/pills", alt: "Drawing of an open round pill pack with numbered days.", cap: "One kind of pill pack. Packs look different.", has: "Estrogen and progestin.", help: "Cramps, endo pain, heavy bleeding, irregular bleeding, acne, extra hair and PMS.", harm: "Bleeding between periods, nausea, headaches, sore breasts and mood changes. These are common in the first few months.", serious: "Blood clots. In a year, about 1 in 10,000 teens gets one without it, and 3 to 4 in 10,000 with it.", preg: "About 7 in 100" },
-      { name: "Progestin-only pill", med: "Progestin only", has: "Progestin.", help: "Cramps and endo pain. It can be used by people who should not take estrogen.", harm: "Bleeding that is lighter, irregular or stops. Some people get acne or mood changes.", preg: "About 7 in 100" },
-      { name: "Implant", med: "Progestin only", has: "A small rod under the skin of your arm that lets out progestin.", help: "Cramps and endo pain.", harm: "Bleeding at odd times, and acne.", preg: "Fewer than 1 in 100" },
+      { name: "Combined pill, patch or ring", med: "Estrogen and progestin", img: "bc/pills", alt: "Drawing of an open round pill pack with numbered days.", cap: "One kind of pill pack. Packs look different.", has: "Estrogen and progestin.", help: "Cramps, endo pain, heavy bleeding, irregular bleeding, acne, extra hair and PMS.", harm: "Bleeding between periods, nausea, headaches, sore breasts and mood changes. These are common in the first few months.", serious: ["Blood clots. In a year, about 1 in 10,000 teens gets one without it, and 3 to 4 in 10,000 with it.", "For the ring, and for pills with a progestin called desogestrel, there is a very small added risk of meningioma after more than a year of use. This is a tumor in the lining around the brain. It is usually not cancer.", "It is about 1 more case for every 67,300 women who use them. People who have had a meningioma should not use them.", "Drug agencies in Europe and the UK added this warning in 2026, so a US leaflet may not have it yet.", "Do not stop on your own. Ask your doctor first."], preg: "About 7 in 100" },
+      { name: "Progestin-only pill", med: "Progestin only", has: "Progestin.", help: "Cramps and endo pain. It can be used by people who should not take estrogen.", harm: "Bleeding that is lighter, irregular or stops. Some people get acne or mood changes.", serious: ["For pills with a progestin called desogestrel, there is a very small added risk of meningioma after more than a year of use. This is a tumor in the lining around the brain. It is usually not cancer.", "It is about 1 more case for every 67,300 women who use them. People who have had a meningioma should not use them.", "Progestin-only pills sold in the US use other progestins.", "If yours has desogestrel in it, do not stop on your own. Ask your doctor first."], preg: "About 7 in 100" },
+      { name: "Implant", med: "Progestin only", has: "A small rod under the skin of your arm that lets out progestin.", help: "Cramps and endo pain.", harm: "Bleeding at odd times, and acne.", serious: ["There is a very small added risk of meningioma after more than a year of use. This is a tumor in the lining around the brain. It is usually not cancer.", "It is about 1 more case for every 67,300 women who use it. People who have had a meningioma should not use it.", "Drug agencies in Europe and the UK added this warning in 2026, so a US leaflet may not have it yet.", "If you use the implant, talk to your doctor before you have it taken out."], preg: "Fewer than 1 in 100" },
       { name: "Shot", med: "Progestin only. Depo, DMPA", has: "Progestin, as a shot about every 3 months.", help: "Cramps, endo pain and heavy bleeding. Periods often stop: up to 68 in 100 people had none after 2 years.", harm: "Bleeding at odd times, and weight gain in some teens. It can take longer to get pregnant after stopping.", serious: "Bones can get thinner, and the US label warns about use for more than 2 years. Bone can come back after stopping. A tumor called meningioma, which is usually not cancer, was also found more often in women who used it, most of all after 2 years or more. It is still rare. If you use the shot, do not stop on your own. Ask your doctor how long is right for you.", preg: "About 4 in 100" },
       { name: "Hormonal IUD", med: "Progestin only. LNG-IUD", img: "bc/iud", alt: "Drawing of a uterus cut open with a small T-shaped IUD inside. Its strings hang down through the cervix into the vagina.", cap: "Where an IUD sits. Each brand looks a little different.", has: "A small T-shaped piece a doctor puts in the uterus. It lets out progestin.", help: "Cramps, endo pain and heavy bleeding.", harm: "Bleeding at odd times at first, acne, headaches, sore breasts and mood changes. Ask about pain relief before it is put in.", preg: "Fewer than 1 in 100" },
       { name: "Copper IUD", med: "No hormones", img: "bc/iud", alt: "Drawing of a uterus cut open with a small T-shaped IUD inside. Its strings hang down through the cervix into the vagina.", cap: "Where an IUD sits. Each brand looks a little different.", has: "A small T-shaped piece with copper that a doctor puts in the uterus.", help: "It prevents pregnancy without hormones. It does not treat period problems.", harm: "Heavier bleeding and stronger cramps. Ask about pain relief before it is put in.", preg: "Fewer than 1 in 100" },
@@ -1847,9 +1875,10 @@ window.CONTENT = {
       lines: [
         "Use the lowest absorbency you need.",
         "If one tampon can stay in for 8 hours without leaking, it may be too absorbent. Try a lighter one.",
-        "Change each tampon every 4 to 8 hours. Never leave one in for more than 8 hours.",
-        "If you will sleep more than 8 hours, use a pad at night.",
-        "Do not leave a cup in longer than its instructions say.",
+        "Change each tampon every 4 to 6 hours. Never leave one in for more than 8 hours.",
+        "8 hours is the US limit. France's health safety agency says 6 at most, because the risk goes up the longer one stays in.",
+        "At night, use a pad instead.",
+        "Do not leave a cup in longer than its instructions say. The French agency says 6 hours at most for cups too.",
         "Wash your hands, and follow the instructions that come with tampons and cups."
       ]
     },
@@ -2263,7 +2292,7 @@ window.CONTENT = {
     people: [
       { who: "A parent or carer", how: "Pick a calm moment and show them your card." },
       { who: "Your school nurse", how: "They are trained to help with this and can talk to your family with you." },
-      { who: "A doctor", how: "Bring your card and read the line at the top out loud." },
+      { who: "A doctor", how: "Bring your card and read the line at the top out loud. Some gynecologists specialize in teens, and you can ask to see one." },
       { who: "Another adult you trust", how: "An aunt, older sister, coach or teacher can help you get to a doctor." }
     ],
     comfortHeading: "If this feels awkward",
@@ -2302,7 +2331,7 @@ window.CONTENT = {
   resources: {
     heading: "Learn more",
     intro: "Trusted places to read more. Pick a topic.",
-    forLabels: { teens: "For teens", adults: "For parents and teachers", everyone: "For everyone" },
+    forLabels: { teens: "For teens", adults: "For parents and teachers", everyone: "For everyone", doctors: "For doctors" },
     open: "Open",
     note: [
       "These are other websites. They can teach you, but only a doctor can tell what is going on in your body.",
@@ -2314,7 +2343,9 @@ window.CONTENT = {
         { name: "Endometriosis guides", org: "Center for Young Women's Health, Boston Children's Hospital", url: "https://youngwomenshealth.org/endometriosis-all-guides/", for: "teens", line: "Guides for teens, from what endo is to coping with pain.", pageDate: "General Information guide updated 23 Nov 2022" },
         { name: "Endometriosis fact sheet", org: "World Health Organization", url: "https://www.who.int/news-room/fact-sheets/detail/endometriosis", for: "adults", line: "The key facts about endo around the world.", pageDate: "15 Oct 2025" },
         { name: "Endometriosis FAQ", org: "American College of Obstetricians and Gynecologists (ACOG)", url: "https://www.acog.org/womens-health/faqs/endometriosis", for: "adults", line: "Plain answers about endo from US women's health doctors.", pageDate: "Updated Aug 2026, reviewed Jun 2026" },
-        { name: "ENPOWR", org: "Endometriosis Foundation of America", url: "https://www.endofound.org/enpowr", for: "adults", line: "A free endo education program for middle schools, high schools and colleges.", pageDate: "Checked 24 Nov 2026 (no page date)" }
+        { name: "ENPOWR", org: "Endometriosis Foundation of America", url: "https://www.endofound.org/enpowr", for: "adults", line: "A free endo education program for middle schools, high schools and colleges.", pageDate: "Checked 24 Nov 2026 (no page date)" },
+        { name: "Endométriose", org: "Inserm, France's national institute for health research", url: "https://www.inserm.fr/dossier/endometriose/", for: "everyone", line: "In French. What endo is, its signs, and how it is found and treated.", pageDate: "Updated 1 Jul 2024, checked 26 Dec 2026" },
+        { name: "Prise en charge de l'endométriose", org: "Haute Autorité de Santé (HAS), France's health authority", url: "https://www.has-sante.fr/jcms/c_2819733/fr/prise-en-charge-de-l-endometriose", for: "doctors", line: "In French. The guideline for doctors in France, from 2018. Its part on scans was updated in 2025.", pageDate: "Updated 6 Dec 2018, checked 26 Dec 2026" }
       ]},
       { id: "pain", label: "Painful periods", items: [
         { name: "Painful periods", org: "Center for Young Women's Health, Boston Children's Hospital", url: "https://youngwomenshealth.org/guides/painful-periods/", for: "teens", line: "What period pain is common, and when to see a doctor.", pageDate: "Updated 15 Sep 2025" },
@@ -2408,7 +2439,7 @@ window.CONTENT = {
       pain: [
         { say: "Bad period pain is just part of having periods.", is: "Myth", why: "Some cramping is common. Pain that keeps you from school, sleep or things you enjoy should be checked." },
         { say: "Heat can work about as well as ibuprofen for cramps.", is: "Fact", why: "In two trials, heat worked about as well as ibuprofen." },
-        { say: "If treatment has not helped after 3 to 6 months, doctors should look for another cause.", is: "Fact", why: "In teens, the cause they find most is endo." }
+        { say: "If treatment has not helped after 3 months, it is time to go back to the doctor.", is: "Fact", why: "They should try something else or look for another cause. In teens, the cause they find most is endo." }
       ],
       periods: [
         { say: "Gaps between periods are common in the first year.", is: "Fact", why: "In the first year, gaps are common. Tell a doctor if you go more than 3 months without one." },
@@ -2467,7 +2498,7 @@ window.CONTENT = {
       ],
       tss: [
         { say: "Only tampons can cause TSS.", is: "Myth", why: "It has also happened with menstrual cups." },
-        { say: "It is fine to leave a tampon in for 10 hours while you sleep.", is: "Myth", why: "Never leave one in for more than 8 hours. If you will sleep longer than that, use a pad." },
+        { say: "It is fine to leave a tampon in for 10 hours while you sleep.", is: "Myth", why: "That is too long. The US limit is 8 hours, and France's health safety agency says 6. At night, use a pad." },
         { say: "A sudden high fever while you have a tampon in means get help right away.", is: "Fact", why: "Take out the tampon or cup and get medical help. TSS is rare, but it is an emergency." }
       ],
       vulva: [
@@ -2578,7 +2609,7 @@ window.CONTENT = {
         "It does not replace a visit, and it does not tell you which medicine to take."
       ]},
       { id: "facts", heading: "Where the facts come from", items: [
-        "Health bodies: the World Health Organization, ACOG (US women's health doctors), the NHS (UK) and the CDC (US).",
+        "Health bodies: the World Health Organization, the CDC and FDA (US), ACOG (US women's health doctors), the NHS and NICE (UK), and guidelines or health agencies from France, Germany, Canada and Australia.",
         "Peer-reviewed studies, most of them free for anyone to read.",
         "Each page has a Read the research list. Every item links to the source and says which fact it supports.",
         "Numbers are given the way the studies give them. Where studies disagree, the page gives a range."
