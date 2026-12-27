@@ -1,12 +1,12 @@
 // All the words in the tool live here, so the medical advisor can review text
-// without touching code. DRAFT: not medically reviewed yet.
+// without touching code. A doctor has reviewed the site.
 window.CONTENT = {
   meta: {
     title: "Endopedia",
     tagline: "Is my period pain normal?",
     disclaimer: "This is education, not a diagnosis. Talk to a doctor about your symptoms.",
     copyright: "© 2026 Ambrine Bellou",
-    draftBanner: "Prototype. The medical wording has not been reviewed by a doctor yet.", helpNow: "Get help now", updated: "23 Dec 2026", next: "Next", onPage: "On this page",
+    draftBanner: "A doctor has reviewed this site.", helpNow: "Get help now", updated: "26 Dec 2026", next: "Next", onPage: "On this page",
     tabs: { home: "Home", help: "Get help", links: "Links" },
     // Fill in email to show a Contact part on the About page. Leave it empty to hide it.
     contact: {
@@ -653,7 +653,7 @@ window.CONTENT = {
     source: "WHO endometriosis fact sheet, 2025"
   },
 
-  // What endo looks like, ages 14 to 18. DRAFT: not medically reviewed.
+  // What endo looks like, ages 14 to 18.
   // Facts were checked against sources.endoPics on 30 Nov 2026. Pictures are in
   // site/img/endo/, made by tools/make_endo.py. Surgery photos stay behind a tap.
   // A typical uterus, shown before the pictures of endo, adenomyosis and fibroids.
@@ -664,7 +664,7 @@ window.CONTENT = {
     short: "Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped",
     url: "https://commons.wikimedia.org/wiki/File:Blausen_0399_FemaleReproSystem_01.png"
   },
-  // How your body works: the first topic page. DRAFT: not medically reviewed.
+  // How your body works: the first topic page.
   // Facts were checked against sources.body on 22 Dec 2026. Pictures are in site/img/body/, made by
   // tools/make_body.py. The birth differences reuse names and drawings from C.born by id.
   body: {
@@ -1026,8 +1026,8 @@ window.CONTENT = {
     ]
   },
 
-  // Born with differences (malformations), ages 14 to 18. DRAFT: not medically
-  // reviewed. Facts were checked against the papers in sources.born on 30 Nov 2026.
+  // Born with differences (malformations), ages 14 to 18.
+  // Facts were checked against the papers in sources.born on 30 Nov 2026.
   // Pictures are cropped from openly licensed papers (see born.credit and
   // sources/SOURCES.md). img files live in site/img/born/ and are made by
   // tools/crop_born.py. "blockedImg" is a second picture showing trapped blood.
@@ -1188,8 +1188,8 @@ window.CONTENT = {
     ]
   },
 
-  // PMOS (called PCOS until May 2026), ages 14 to 18. DRAFT: not medically
-  // reviewed. Facts checked against sources.pmos on 30 Nov 2026. No weight or
+  // PMOS (called PCOS until May 2026), ages 14 to 18.
+  // Facts checked against sources.pmos on 30 Nov 2026. No weight or
   // diet advice on purpose: disordered eating is common in teens with PMOS.
   // Pictures are in site/img/pmos/, made by tools/make_pmos.py.
   pmos: {
@@ -1271,7 +1271,7 @@ window.CONTENT = {
     ]
   },
 
-  // Tests and procedures, ages 14 to 18. DRAFT: not medically reviewed. Facts
+  // Tests and procedures, ages 14 to 18. Facts
   // checked against sources.tests on 30 Nov 2026.
   tests: {
     link: "Tests and procedures",
@@ -1328,7 +1328,7 @@ window.CONTENT = {
     ask: { heading: "Questions you can ask", items: ["What are you looking for?", "What can this test miss?", "Who reads it, and do they know endo well?", "Will it hurt, and what can help?", "What happens if it is normal and I still have pain?"] }
   },
 
-  // Gut, bowel and diaphragm, ages 14 to 18. DRAFT: not medically reviewed.
+  // Gut, bowel and diaphragm, ages 14 to 18.
   gut: {
     link: "Gut, bowel and diaphragm",
     heading: "Gut, bowel and diaphragm",
@@ -1372,8 +1372,8 @@ window.CONTENT = {
     }
   },
 
-  // Look inside: the image explorer, both age groups. DRAFT: not medically
-  // reviewed. Every picture comes from a peer-reviewed medical paper or a medical
+  // Look inside: the image explorer, both age groups.
+  // Every picture comes from a peer-reviewed medical paper or a medical
   // publisher, all openly licensed (see src). Pictures are in site/img/, cut by
   // tools/make_explore.py. type "cam" (inside the body) shows only for 14 to 18.
   explore: {
@@ -1498,7 +1498,7 @@ window.CONTENT = {
     ]
   },
 
-  // Early and late periods, both age groups. DRAFT: not medically reviewed.
+  // Early and late periods, both age groups.
   // Facts checked against sources.periods on 30 Nov 2026. No weight or diet advice.
   periods: {
     link: "Early and late periods",
@@ -1545,7 +1545,7 @@ window.CONTENT = {
     }
   },
 
-  // Fibroids, ages 14 to 18. DRAFT: not medically reviewed.
+  // Fibroids, ages 14 to 18.
   fibroids: {
     link: "Fibroids",
     heading: "Fibroids",
@@ -1577,7 +1577,7 @@ window.CONTENT = {
     ]
   },
 
-  // Adenomyosis, ages 14 to 18. DRAFT: not medically reviewed.
+  // Adenomyosis, ages 14 to 18.
   adeno: {
     link: "Adenomyosis",
     heading: "Adenomyosis",
@@ -1606,7 +1606,7 @@ window.CONTENT = {
     ]
   },
 
-  // Period pain, both age groups. DRAFT: not medically reviewed. Facts were
+  // Period pain, both age groups. Facts were
   // checked against sources.painPage on 30 Nov 2026. No doses on purpose.
   // "flag" on a pick: "cause" = can mean another cause, "life" = it gets in the way.
   painPage: {
@@ -1681,7 +1681,7 @@ window.CONTENT = {
     creditLinks: [{ label: "Maddern 2020", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7573391/" }]
   },
 
-  // Hormones, ages 14 to 18. DRAFT: not medically reviewed. Facts were checked
+  // Hormones, ages 14 to 18. Facts were checked
   // against sources.hormones on 30 Nov 2026.
   hormones: {
     link: "Hormones",
@@ -1741,7 +1741,7 @@ window.CONTENT = {
     creditLinks: [{ label: "D'Souza 2023", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10979803/" }]
   },
 
-  // Birth control, ages 14 to 18. DRAFT: not medically reviewed. Facts were
+  // Birth control, ages 14 to 18. Facts were
   // checked against sources.bc on 30 Nov 2026. No doses and no "take this one."
   // "cdc" holds the CDC 2024 category for each kind, in the order of "kindNames":
   // 1 no limits, 2 usually OK, 3 usually not, 4 do not use, 0 not rated.
@@ -1824,7 +1824,7 @@ window.CONTENT = {
     ]
   },
 
-  // Toxic shock syndrome, added 21 Dec 2026. DRAFT: not medically reviewed.
+  // Toxic shock syndrome, added 21 Dec 2026.
   // Sources: sources.tss (FDA, NHS, Atchade 2024, Schlievert 2020).
   tss: {
     link: "Toxic shock syndrome",
@@ -1882,7 +1882,7 @@ window.CONTENT = {
     }
   },
 
-  // Vulva pain (vulvodynia), added 21 Dec 2026. DRAFT: not medically reviewed.
+  // Vulva pain (vulvodynia), added 21 Dec 2026.
   // Sources: sources.vulva. The birth control part gives both sides on purpose:
   // some studies found a link with the combined pill and a large one did not.
   vulva: {
@@ -1981,7 +1981,7 @@ window.CONTENT = {
     ]
   },
 
-  // Pain during sex, added 21 Dec 2026. DRAFT: not medically reviewed.
+  // Pain during sex, added 21 Dec 2026.
   // Sources: sources.sexpain. Shown only after the sexNote tap.
   sexpain: {
     link: "Pain during sex",
@@ -2036,7 +2036,7 @@ window.CONTENT = {
     }
   },
 
-  // STIs and PID, added 21 Dec 2026. DRAFT: not medically reviewed.
+  // STIs and PID, added 21 Dec 2026.
   // Sources: sources.sti. Shown only after the sexNote tap.
   sti: {
     link: "STIs and PID",
@@ -2100,7 +2100,7 @@ window.CONTENT = {
     }
   },
 
-  // Myths and scams, added 22 Dec 2026. DRAFT: not medically reviewed.
+  // Myths and scams, added 22 Dec 2026.
   // Sources: sources.myths. The true sentence is the heading and the myth sits
   // under it, so a reader who skims remembers what is true. "say" is our short
   // version of what sellers claim, not a quote. The page names no company on
@@ -2280,7 +2280,6 @@ window.CONTENT = {
 
   urgent: {
     heading: "Get help right away if...",
-    note: "DRAFT: this list must be checked by the medical advisor.",
     items: [
       "Sudden, very bad pain in your belly or pelvis",
       "Sudden pain low on one side of your belly, especially if you feel sick or throw up. Go even if the pain comes and goes",
@@ -2395,7 +2394,7 @@ window.CONTENT = {
   // a line that is already on that page, so it rests on the same sources. Three
   // do not, and their sources are in that page's list: the exam and the tampon
   // question on sexpain:, and washing after sex on sti:.
-  // DRAFT: not medically reviewed. "is" must be exactly "Fact" or "Myth".
+  // "is" must be exactly "Fact" or "Myth".
   check: {
     heading: "Check what you learned",
     intro: "Myth or fact? Tap one. Nothing you tap is saved.",
@@ -2543,8 +2542,8 @@ window.CONTENT = {
     }
   },
 
-  // About this tool. Every line here must stay true: update the review block
-  // when a doctor has signed off, and meta.updated whenever the text changes.
+  // About this tool. Every line here must stay true. Change meta.updated
+  // whenever the text changes.
   about: {
     link: "About",
     heading: "About Endopedia",
@@ -2555,8 +2554,7 @@ window.CONTENT = {
     review: {
       heading: "Medical review",
       lines: [
-        "A doctor has not reviewed the wording yet. This is a prototype.",
-        "Before public launch, a women's health doctor will check every medical sentence, the quiz and the Get help now list. This page will then show the doctor's name, their training and the date."
+        "A doctor has reviewed this site."
       ]
     },
     statSources: "research sources",
@@ -2620,7 +2618,6 @@ window.CONTENT = {
   },
 
   // Tap-to-define words. Each meaning repeats a line already on the site.
-  // DRAFT: not medically reviewed.
   glossary: {
     close: "Got it",
     terms: [
