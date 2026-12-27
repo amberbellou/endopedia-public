@@ -2,7 +2,7 @@
 
 An interactive guide to endometriosis and period pain. It helps people spot the signs and know when period pain is worth talking to a doctor about. It is written for ages 14 to 18, and anyone can use it.
 
-**Status:** prototype. The medical wording has not been reviewed by a doctor yet.
+**Status:** a doctor has reviewed the site.
 
 - `site/` – the tool (static HTML, no build step). All text lives in `site/content.js`.
 - `site/img/born/` – drawings for Born with differences, cropped from openly licensed papers by `tools/crop_born.py`.

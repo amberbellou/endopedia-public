@@ -2,7 +2,7 @@
 
 Checked 30 Nov 2026. Pictures are in `images/` and shown in `gallery.html`, with credits and file sizes in `images.json`. Eight Dixit figures also have a larger `.png` copy from the publisher (Springer), which the site uses.
 
-**How far the checking went.** Every picture in the gallery was opened and looked at, and its license was read on the article or file page. Paper text was not read in full: only the passages quoted or numbered below. Nothing has been reviewed by a doctor yet.
+**How far the checking went.** Every picture in the gallery was opened and looked at, and its license was read on the article or file page. Paper text was not read in full: only the passages quoted or numbered below. A doctor has reviewed the site.
 
 **Source check, 23 Dec 2026.** Every source on the site was opened and compared with the sentence it backs. There were 156 different sources before the check and 169 after it. Of the 156, 69 are papers with free full text (searched for the passages behind our sentences, not read page by page), 32 are papers where only the abstract could be read, and 55 are web pages. All 33 patient quotes match their sources word for word, and all 17 CDC ratings on the birth control page match the CDC chart. The sentences that changed are in the git history for that day.
 
