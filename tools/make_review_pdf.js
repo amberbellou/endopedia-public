@@ -28,7 +28,7 @@ const SECTIONS = [
   ["welcome", "Welcome screen"], ["where", "Where does it hurt?"], ["whatIs", "What is endometriosis?"], ["typical", "Typical uterus picture (shown before endo, adenomyosis and fibroid pictures)"],
   ["story", "Told it was normal (patient quotes)"], ["why", "Why it takes so long to find"],
   ["cards", "In their own words (cards)"], ["symptomCard", "Symptom card"], ["whoToTell", "Who to tell"],
-  ["body", "Topic: How your body works"],
+  ["body", "Topic: How your body works"], ["ways", "Words on every treatment card"],
   ["painPage", "Topic: Period pain"], ["periods", "Topic: Early and late periods"], ["endoPics", "Topic: What endo looks like"],
   ["gut", "Topic: Gut, bowel and diaphragm"], ["born", "Topic: Born with differences"], ["pmos", "Topic: PMOS (PCOS)"],
   ["fibroids", "Topic: Fibroids"], ["adeno", "Topic: Adenomyosis"], ["hormones", "Topic: Hormones"],
@@ -43,6 +43,10 @@ const box = t => String(t).includes("\n") ? String(t).split("\n").map(x => `<div
 
 function walk(node, trail, out) {
   if (typeof node === "string") { if (node.trim()) out.push({ where: trail.join(" › "), text: node }); return; }
+  // A treatment card is one numbered box, with its lines in the order the site shows them.
+  if (node && node.name && node.how && !node.has && C.ways) {
+    out.push({ where: trail.join(" › "), text: [node.name + (node.med ? " (" + node.med + ")" : ""), ...["how", "help", "watch", "day"].filter(k => node[k]).map(k => C.ways[k] + ": " + [].concat(node[k]).join(" "))].join("\n") }); return;
+  }
   if (Array.isArray(node)) { node.forEach((x, i) => walk(x, typeof x === "string" ? trail : trail.concat(label(x, i)), out)); return; }
   if (node && typeof node === "object") for (const k of Object.keys(node)) { if (!SKIP.has(k)) walk(node[k], trail.concat(k), out); }
 }
@@ -51,7 +55,8 @@ const label = (x, i) => (x && typeof x === "object" && (x.name || x.title || x.l
 
 // Every line of one part of the site, with the place it is shown.
 function rowsFor(C, key) {
-  const rows = []; if (key !== "learn") walk(C[key], [], rows);
+  const rows = []; if (key !== "learn" && key !== "ways") walk(C[key], [], rows);
+  if (key === "ways") rows.push({ where: "Labels", text: Object.values(C.ways).join(" / ") });
   // Each practice card is one numbered box: the question, the right answer, why, and what a wrong pick is told.
   if (key === "learn") {
     const L = C.learn;
@@ -153,7 +158,7 @@ if (si > 0) {
   global.window = {}; require(oldFile); const O = window.CONTENT;
   const words = s => new Set(s.toLowerCase().match(/[a-z0-9]+/g) || []);
   const alike = (a, b) => { const x = words(a), y = words(b), both = [...x].filter(w => y.has(w)).length; return both / Math.max(1, Math.min(x.size, y.size)); };
-  let out = "", count = 0; const first = { fine: [], now: [] };
+  let out = "", count = 0, boxes = 0; const first = { fine: [], now: [] };
   SECTIONS.forEach(([key, name]) => {
     const now = C[key] ? rowsFor(C, key) : [], was = O[key] ? rowsFor(O, key) : [];
     const nowSet = new Set(now.map(r => r.text)), wasSet = new Set(was.map(r => r.text));
@@ -164,7 +169,8 @@ if (si > 0) {
     // Pair each new line with the old line it replaces: same place, or most words in common.
     // Very short lines, like headings, share words with too many others, so they are not paired.
     const rows = fresh.map(r => {
-      const near = gone.filter(g => !g.used).map(g => ({ g, s: alike(g.text, r.text) + (g.where === r.where ? .3 : 0) })).sort((a, b) => b.s - a.s)[0];
+      if (r.text.includes("\n" + (C.ways || {}).how + ": ")) boxes++;
+      const near = gone.filter(g => !g.used).map(g => ({ g, s: alike(g.text, r.text) + (g.where === r.where ? .15 : 0) })).sort((a, b) => b.s - a.s)[0];
       if (near && near.s >= .55 && words(r.text).size > 5) { near.g.used = true; return { ...r, before: near.g.text }; }
       return r;
     });
@@ -185,7 +191,8 @@ table.new th:nth-child(1){width:6%} table.new th:nth-child(2){width:15%} table.n
 <p>Text as of ${esc(C.meta.updated)}. ${count} lines.</p>
 <div class="box"><p><b>What this is.</b> Only the lines that are new or changed since the version of ${esc(when)}. The tool is written for ages 14 to 18.</p>
 <p><b>How to answer.</b> Write in the notes column, or reply with the number and your note, for example "5: change to ...".</p>${first.fine.length ? `
-<p><b>If time is short.</b> The practice cards are a short quiz at the end of each topic page. Please check these answers first. Marked "usually fine": lines ${first.fine.join(", ")}. Marked "get help right away": lines ${first.now.join(", ")}.</p>` : ""}</div>
+<p><b>If time is short.</b> The practice cards are a short quiz at the end of each topic page. Please check these answers first. Marked "usually fine": lines ${first.fine.join(", ")}. Marked "get help right away": lines ${first.now.join(", ")}.</p>` : ""}${boxes ? `
+<p><b>If time is short.</b> The ${boxes} boxes with "How it works" are treatment cards. Please check what they say under "What to watch for" first, and then the parts called "If you wait".</p>` : ""}</div>
 ${out}</body></html>`;
   const tmp = path.join(os.tmpdir(), "endopedia-new-lines.html"), to = path.join(outDir, name + ".pdf");
   fs.writeFileSync(tmp, short); console.log(count + " new or changed lines since " + ref);

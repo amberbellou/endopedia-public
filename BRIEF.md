@@ -271,6 +271,19 @@ Choices to keep:
 
 **For the medical advisor to check in 6r:** every card marked usually fine or get help right away. `tools/make_review_pdf.js` lists them at the top of its short PDF.
 
+## 6s. Treatment cards
+
+Built 28 Dec 2026, to fill the gaps that a check with DISCERN found. DISCERN is a list of 15 questions from the University of Oxford on how well written information explains treatment choices. The pages named treatments, but did not say how they work, how well they work, or what happens without them.
+
+- Six pages have treatment cards: Period pain, What endo looks like, Adenomyosis, Fibroids, PMOS and Vulva pain. The cards on Birth control got the lines they did not have: how each kind works, and what it means day to day.
+- Every card opens with a tap and has the same lines in the same order: how it works, how it can help, what to watch for, day to day. A line is left out when no good source says it.
+- Born with differences has a "How it is treated" part on each of its ten detail pages. Pain during sex and STIs and PID have a short list, because the treatment depends on the cause.
+- Every page says what can happen if you wait. Where doctors do not know, the page says so.
+- Numbers come with a comparison, like "about half got good relief, compared with 2 in 10 who took a dummy pill." Small studies are called small.
+- No doses, and no "take this one." The words are in `ways` and in each page's own part of content.js.
+
+**For the medical advisor to check in 6s:** all of it. `tools/make_review_pdf.js` prints each treatment as one box.
+
 ## 7. The "Is this normal?" checklist
 
 Yes/no questions, each reviewed by the medical advisor. Draft list:

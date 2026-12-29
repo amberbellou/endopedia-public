@@ -71,6 +71,11 @@ window.CONTENT = {
       { "cite": "Schlievert PM, Davis CC (2020). Device-Associated Menstrual Toxic Shock Syndrome. Clin Microbiol Rev.", "url": "https://pubmed.ncbi.nlm.nih.gov/32461307/", "supports": "Tampon use is a known risk, which led to the warning labels in tampon boxes. Cases still happen." }
     ],
     "vulva": [
+      { "cite": "US label for gabapentin (DailyMed, Apr 2024).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01b810b7-f4c8-4412-bbc5-b9220d8770d8", "supports": "It can make you sleepy or dizzy, the warning about suicidal thoughts, and not to stop it suddenly." },
+      { "cite": "Morin M et al. (2021). Multimodal physical therapy versus topical lidocaine for provoked vestibulodynia: a randomized trial. Am J Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/32818475/", "supports": "79% of women felt much better after physical therapy, and 39% after a numbing cream." },
+      { "cite": "Reed BD et al. (2016). Remission, Relapse, and Persistence of Vulvodynia. J Womens Health.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4790209/", "supports": "Of 239 women, 51% got better and stayed better, 40% got better and it came back, and 10% had it the whole time." },
+      { "cite": "American College of Obstetricians and Gynecologists. Vulvodynia (FAQ, reviewed Apr 2024).", "url": "https://www.acog.org/womens-health/faqs/vulvodynia", "supports": "How each treatment works, that it can take a few months, and when surgery is used." },
+      { "cite": "US label for amitriptyline (DailyMed, Jun 2024).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0067b698-ee1d-4524-b1cc-af1028d13736", "supports": "It can make you sleepy or dizzy, and the warning about suicidal thoughts in young people." },
       { "cite": "Schlaeger JM et al. (2023). Evaluation and Treatment of Vulvodynia: State of the Science. J Midwifery Womens Health.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107324/", "supports": "About 7% of US women have it. Pain for 3 months or more, what it feels like, what sets it off, and being mistaken for an infection. Doctors ask if the pain started on the combined pill." },
       { "cite": "Vasileva P et al. (2020). Aetiology, diagnosis, and clinical management of vulvodynia. Prz Menopauzalny.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7258372/", "supports": "It affects girls and women of any age, and the cause is unknown. For some it started with a hormone change, such as starting birth control pills. Gentle care, CBT, physical therapy and creams. Ordinary pain pills have not proven helpful." },
       { "cite": "Bouchard C et al. (2002). Use of oral contraceptive pills and vulvar vestibulitis: a case-control study. Am J Epidemiol.", "url": "https://pubmed.ncbi.nlm.nih.gov/12142260/", "supports": "In 138 women with vulva pain and 309 without, pain was more common in pill users, more so if they started before 16, and with pills lower in estrogen and stronger in progestin." },
@@ -82,6 +87,8 @@ window.CONTENT = {
     // Pain during sex and STIs/PID, added 21 Dec 2026. Landry 2009 and Schneider 2020:
     // abstract only. Hotline numbers: CDC (RAINN), childhelphotline.org, loveisrespect.org.
     "sexpain": [
+      { "cite": "Zulfikaroglu E (2026). Vaginismus treatment: a systematic review and meta-analysis. J Sex Med.", "url": "https://pubmed.ncbi.nlm.nih.gov/41148166/", "supports": "Talking therapy, physical therapy and trainers worked for 78 to 86 in 100 people." },
+      { "cite": "American College of Obstetricians and Gynecologists. When Sex Is Painful (FAQ, reviewed May 2026).", "url": "https://www.acog.org/womens-health/faqs/when-sex-is-painful", "supports": "Infections and other causes can lead to more problems if they are not treated. Lubricants, and what not to use with condoms." },
       { "cite": "RAINN (US). National Sexual Assault Hotline.", "url": "https://rainn.org/help-and-healing/hotline/", "supports": "You do not have to give your name. If you are under 18 and share your name and location, the hotline has to report it." },
       { "cite": "Child Welfare Information Gateway (US). Mandatory reporting of child abuse and neglect.", "url": "https://www.childwelfare.gov/resources/mandatory-reporting-child-abuse-and-neglect/", "supports": "In the US, some professionals have to report child abuse, and the rules are different in each state." },
       { "cite": "Office on Women's Health (US). Sexual assault (updated 17 Nov 2026).", "url": "https://womenshealth.gov/relationships-and-safety/sexual-assault-and-rape/sexual-assault", "supports": "Go to an emergency room. They treat injuries and may give medicine to prevent HIV, other infections and pregnancy. The hotline can help find a hospital with trained staff. Do not wash or change clothes first, if you can." },
@@ -99,6 +106,10 @@ window.CONTENT = {
       { "cite": "Nemours KidsHealth. Virginity and tampons, for teens (reviewed Oct 2024).", "url": "https://www.nemours.org/kidshealth/teens/articles/virgin.html", "supports": "Using a tampon does not change whether you are a virgin." }
     ],
     "sti": [
+      { "cite": "Workowski KA et al. (2021). Sexually Transmitted Infections Treatment Guidelines, 2021. CDC, MMWR Recomm Rep.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/", "supports": "No sex for 7 days after a one-dose medicine or until the pills are finished, treating partners, and a new test 3 months later." },
+      { "cite": "Office on Women's Health (US). Chlamydia (updated 3 Dec 2026).", "url": "https://womenshealth.gov/a-z-topics/chlamydia", "supports": "Antibiotics cure it but cannot undo damage. 10 to 15% of women with untreated chlamydia get PID." },
+      { "cite": "World Health Organization. Sexually transmitted infections (fact sheet, 19 Nov 2026).", "url": "https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)", "supports": "Which STIs can be cured, and that medicine can control herpes and HIV." },
+      { "cite": "World Health Organization. Human papillomavirus and cancer (fact sheet, 5 Mar 2024).", "url": "https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer", "supports": "The body usually clears HPV within a year or two, and the vaccine is the best way to prevent it." },
       { "cite": "RAINN (US). National Sexual Assault Hotline.", "url": "https://rainn.org/help-and-healing/hotline/", "supports": "You do not have to give your name. If you are under 18 and share your name and location, the hotline has to report it." },
       { "cite": "Child Welfare Information Gateway (US). Mandatory reporting of child abuse and neglect.", "url": "https://www.childwelfare.gov/resources/mandatory-reporting-child-abuse-and-neglect/", "supports": "In the US, some professionals have to report child abuse, and the rules are different in each state." },
       { "cite": "CDC. Preventing HIV with PEP (2 Dec 2024).", "url": "https://www.cdc.gov/hiv/prevention/pep.html", "supports": "PEP has to start within 72 hours (3 days) of possible contact with HIV, also after a sexual assault. Talk to a doctor, urgent care or an emergency room right away." },
@@ -151,6 +162,19 @@ window.CONTENT = {
       { "cite": "MedlinePlus, US National Library of Medicine. Evaluating health information (26 Feb 2024).", "url": "https://medlineplus.gov/evaluatinghealthinformation.html", "supports": "Check who runs a site, who pays for it and whether it sells something." }
     ],
     "painPage": [
+      { "cite": "MedlinePlus, US National Library of Medicine. Neck pain.", "url": "https://medlineplus.gov/ency/article/003025.htm", "supports": "Do not fall asleep with a heating pad on, because it can hurt your skin." },
+      { "cite": "US label for aspirin (DailyMed, Apr 2024).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0058175f-3474-40c3-a046-6cfaec86d84b", "supports": "Children and teens with chickenpox or the flu should not take it, because of Reye's syndrome." },
+      { "cite": "NHS (UK). Aspirin for pain relief (reviewed 3 Jul 2026).", "url": "https://www.nhs.uk/medicines/aspirin-for-pain-relief/about-aspirin-for-pain-relief/", "supports": "Not under 16, because in rare cases it causes Reye's syndrome." },
+      { "cite": "Marjoribanks J et al. (2015). Nonsteroidal anti-inflammatory drugs for dysmenorrhoea. Cochrane Database Syst Rev.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6953236/", "supports": "About 45 to 53 in 100 women who took one had good pain relief, and about 18 in 100 with a dummy pill. No kind was better than the others." },
+      { "cite": "Schroll JB et al. (2023). Combined oral contraceptive pill for primary dysmenorrhoea. Cochrane Database Syst Rev.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10388393/", "supports": "37 to 60 in 100 women had less pain on the pill, and 28 in 100 without it. Bleeding between periods, headaches and nausea were more common." },
+      { "cite": "Armour M et al. (2019). Exercise for dysmenorrhoea. Cochrane Database Syst Rev.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6753056/", "supports": "45 to 60 minutes, 3 times a week, may lower the pain, with gentle or hard exercise. The studies were small." },
+      { "cite": "Han S et al. (2024). TENS for pain control in women with primary dysmenorrhoea. Cochrane Database Syst Rev.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11262556/", "supports": "TENS may lower the pain, but the studies were small and weak." },
+      { "cite": "Smith CA et al. (2016). Acupuncture for dysmenorrhoea. Cochrane Database Syst Rev.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8406933/", "supports": "The studies did not agree, so it is not clear if it helps." },
+      { "cite": "NHS (UK). TENS (reviewed 14 Feb 2025).", "url": "https://www.nhs.uk/tests-and-treatments/transcutaneous-electrical-nerve-stimulation-tens/", "supports": "How TENS may work, and who should not use it." },
+      { "cite": "American College of Obstetricians and Gynecologists. Dysmenorrhea: Painful Periods (FAQ, reviewed Jan 2022).", "url": "https://www.acog.org/womens-health/faqs/dysmenorrhea-painful-periods", "supports": "How prostaglandins cause cramps, how pain medicines, hormones, heat and exercise help, and taking medicine for 1 or 2 days." },
+      { "cite": "Boston Children's Hospital, Center for Young Women's Health. Endometriosis (updated 23 Nov 2022).", "url": "https://youngwomenshealth.org/guides/endometriosis/", "supports": "It takes about 2 to 3 months to see if a hormone medicine helps. Asking the school nurse for a place to lie down." },
+      { "cite": "Armour M et al. (2019). The Prevalence and Academic Impact of Dysmenorrhea in 21,573 Young Women. J Womens Health.", "url": "https://pubmed.ncbi.nlm.nih.gov/31170024/", "supports": "About 20 in 100 had missed school or college, and 41 in 100 found it harder to focus." },
+      { "cite": "Iacovides S et al. (2015). What we know about primary dysmenorrhea today. Hum Reprod Update.", "url": "https://pubmed.ncbi.nlm.nih.gov/26346058/", "supports": "Women with period pain are more sensitive to pain all month. It is not known if treating the pain changes that." },
       { "cite": "NHS (UK). Period pain (reviewed 18 March 2026).", "url": "https://www.nhs.uk/symptoms/period-pain/", "supports": "Use a heat pad or hot water bottle wrapped in a towel on your belly." },
       { "cite": "US label for ibuprofen, sold without a prescription (DailyMed, Apr 2026).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00653b7c-7099-487e-9a01-e89781c21323", "supports": "Stomach bleeding and allergic reactions, the signs to stop, who should not take it, who should ask a doctor first, and not taking two medicines of this kind together." },
       { "cite": "US label for acetaminophen, sold without a prescription (DailyMed, Jan 2026).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0005aafa-08f8-4990-a54d-cc097195708f", "supports": "It can be used for period cramps. Too much, or two medicines that both have it, can cause severe liver damage." },
@@ -180,6 +204,11 @@ window.CONTENT = {
       { "cite": "Islas-Preciado D et al. (2024). Unveiling the burden of premenstrual dysphoric disorder. Front Psychiatry.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790554/", "supports": "When PMDD symptoms come and go, how common it is, and tracking over two cycles." }
     ],
     "bc": [
+      { "cite": "Trussell J (2011). Contraceptive failure in the United States. Contraception.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3638209/", "supports": "With no birth control, about 85 in 100 get pregnant in a year." },
+      { "cite": "Curtis KM et al. (2024). US Selected Practice Recommendations for Contraceptive Use, 2024. CDC, MMWR Recomm Rep.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11340200/", "supports": "How progestin-only pills work, and using the pill, patch or ring with few or no weeks off." },
+      { "cite": "NHS. How to take the combined pill (reviewed 15 Feb 2024).", "url": "https://www.nhs.uk/contraception/methods-of-contraception/combined-pill/how-to-take-it/", "supports": "The same time every day, and shorter or no breaks." },
+      { "cite": "NHS. How to take the progestogen-only pill (reviewed 22 Feb 2024).", "url": "https://www.nhs.uk/contraception/methods-of-contraception/progestogen-only-pill/how-to-take-it/", "supports": "The same time every day, within 3 hours for some kinds." },
+      { "cite": "NHS. Hormonal coil, or IUS (reviewed 22 Feb 2024).", "url": "https://www.nhs.uk/contraception/methods-of-contraception/ius-hormonal-coil/what-is-it/", "supports": "It lasts 3 to 8 years, depending on the kind." },
       { "cite": "US label for the hormonal IUD Mirena (DailyMed, US National Library of Medicine, Oct 2025).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcbd6aa2-b3fa-479a-a676-56ea742962fc", "supports": "It can come out unnoticed. In a large US study it went through the wall of the uterus in 1.3 of 1,000 women who had not just had a baby. PID is most likely in the first month. Very bad pain or fever in the first days needs a call right away. When else to call." },
       { "cite": "US label for the copper IUD Paragard (DailyMed, Jun 2024).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c420b53-c95e-46af-aebd-73741be58391", "supports": "It went through the wall of the uterus in 0.2% of women. PID can follow when it is put in. Very bad pain or fever in the first days needs a call right away. When else to call." },
       { "cite": "Madden T et al. (2014). Association of age and parity with intrauterine device expulsion. Obstet Gynecol.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4172535/", "supports": "Within 3 years an IUD had come out in 18.8 of 100 women aged 14 to 19, and in 9.3 of 100 older women. It was about the same for both kinds." },
@@ -227,6 +256,10 @@ window.CONTENT = {
       { "cite": "Peña AS et al. (2022). Criteria for Diagnosis of Polycystic Ovary Syndrome during Adolescence. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9406411/", "supports": "What is usual for periods by years since the first one." }
     ],
     "fibroids": [
+      { "cite": "US label for Lupron Depot, a GnRH medicine (DailyMed, Sep 2025).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c486b0-bd7b-4898-834d-8c656e5e73cb", "supports": "Bone loss, low mood, and that it is not birth control." },
+      { "cite": "American College of Obstetricians and Gynecologists. Uterine Fibroids (FAQ, reviewed Dec 2025).", "url": "https://www.acog.org/womens-health/faqs/uterine-fibroids", "supports": "When fibroids need no treatment, what each medicine and operation does, and the risks." },
+      { "cite": "Wright KN, Laufer MR (2011). Leiomyomas in adolescents. Fertil Steril.", "url": "https://pubmed.ncbi.nlm.nih.gov/21392748/", "supports": "Taking out the fibroid and keeping the uterus is the operation of choice in teens. A fibroid can come back." },
+      { "cite": "NHS (UK). Fibroids (reviewed 17 March 2026).", "url": "https://www.nhs.uk/conditions/fibroids/", "supports": "Treatment is not always needed. Without it, heavy bleeding can cause anemia." },
       { "cite": "US label for tranexamic acid tablets (DailyMed, US National Library of Medicine, Dec 2026).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5a52dad-e328-48f2-9182-4df46f5572ef", "supports": "Not with the combined pill, patch or ring, and not for people who have had blood clots or have a high risk of them." },
       { "cite": "Diaz I et al. (2025). Medical treatment of fibroids: FIGO best practice guidance. Int J Gynaecol Obstet.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12553110/", "supports": "Most people with fibroids have no symptoms. About 30% do. Lists symptoms and medicines." },
       { "cite": "Huang D et al. (2023). Presence of Fibroids on Transvaginal Ultrasonography in a Diverse Cohort of 996 Participants. JAMA Netw Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10173016/", "supports": "Fibroids in 20% overall, aged 25 to 45: Black 35.7%, Asian-Chinese 21.8%, Hispanic 12.7%, White 10.7%." },
@@ -238,6 +271,11 @@ window.CONTENT = {
       { "cite": "Cleveland Clinic. Menorrhagia, heavy menstrual bleeding (1 Jul 2024).", "url": "https://my.clevelandclinic.org/health/diseases/17734-menorrhagia-heavy-menstrual-bleeding", "supports": "Soaking a pad or tampon every hour for more than 2 hours in a row is a sign of heavy bleeding. Soaking 2 or more an hour for 2 to 3 hours means see a doctor or go to the emergency room." }
     ],
     "adenoPage": [
+      { "cite": "US label for Lupron Depot, a GnRH medicine (DailyMed, Sep 2025).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c486b0-bd7b-4898-834d-8c656e5e73cb", "supports": "Bone loss, low mood, and that it is not birth control." },
+      { "cite": "NHS (UK). Adenomyosis (reviewed 14 Oct 2026).", "url": "https://www.nhs.uk/conditions/adenomyosis/", "supports": "A hormonal IUD and other hormones, pain medicines and tranexamic acid." },
+      { "cite": "Cleveland Clinic. Adenomyosis (30 Jan 2023).", "url": "https://my.clevelandclinic.org/health/diseases/14167-adenomyosis", "supports": "Heavy bleeding from adenomyosis can lead to anemia." },
+      { "cite": "US label for tranexamic acid tablets (DailyMed, US National Library of Medicine, Dec 2026).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5a52dad-e328-48f2-9182-4df46f5572ef", "supports": "Who should not take it, not with the combined pill, patch or ring, and for up to 5 days of a period." },
+      { "cite": "Boston Children's Hospital, Center for Young Women's Health. Endometriosis (updated 23 Nov 2022).", "url": "https://youngwomenshealth.org/guides/endometriosis/", "supports": "It takes about 2 to 3 months to see if a hormone medicine helps." },
       { "cite": "Centers for Disease Control and Prevention (US). About Heavy Menstrual Bleeding.", "url": "https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html", "supports": "Bleeding is too heavy if you need a new pad or tampon in less than 2 hours, pass clots the size of a quarter or larger, or bleed for more than 7 days." },
       { "cite": "Cleveland Clinic. Menorrhagia, heavy menstrual bleeding (1 Jul 2024).", "url": "https://my.clevelandclinic.org/health/diseases/17734-menorrhagia-heavy-menstrual-bleeding", "supports": "Soaking a pad or tampon every hour for more than 2 hours in a row is a sign of heavy bleeding that needs care." },
       { "cite": "Martire FG et al. (2024). Adenomyosis and Adolescence. Diagnostics.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11544982/", "supports": "Painful and heavy periods, no symptoms in about a third, and endo in about half of cases." },
@@ -284,6 +322,10 @@ window.CONTENT = {
       { "cite": "Nezhat C et al. (2024). Thoracic Endometriosis Syndrome: A Comprehensive Review. J Clin Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11678721/", "supports": "Chest symptoms, collapsed lung around a period, right side in about 9 in 10, and which tests are used." }
     ],
     "pmos": [
+      { "cite": "American Academy of Dermatology. Laser hair removal: FAQs.", "url": "https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs", "supports": "Laser can burn, scar or change skin color in hands without experience." },
+      { "cite": "Boston Children's Hospital, Center for Young Women's Health. PCOS: Insulin and Metformin (updated 8 Nov 2022).", "url": "https://youngwomenshealth.org/guides/metformin/", "supports": "When to stop metformin and call, alcohol, and that it can make pregnancy more likely." },
+      { "cite": "NHS (UK). Polyendocrine metabolic ovarian syndrome (PMOS) (reviewed 30 Jun 2026).", "url": "https://www.nhs.uk/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/", "supports": "There is no cure, and the treatments for periods, hair, acne and mood." },
+      { "cite": "Boston Children's Hospital, Center for Young Women's Health. Polycystic ovary syndrome (updated 8 Nov 2022).", "url": "https://youngwomenshealth.org/guides/polycystic-ovary-syndrome/", "supports": "Treatments for teens, and that hair can take 6 to 8 months to change." },
       { "cite": "Office on Women's Health (US). Polycystic ovary syndrome (updated 7 Dec 2026).", "url": "https://womenshealth.gov/a-z-topics/polycystic-ovary-syndrome", "supports": "Having PCOS does not mean you cannot get pregnant. Extra insulin can lead to type 2 diabetes over time. Treatments can protect the lining of the uterus." },
       { "cite": "Teede HJ et al. (2023). Recommendations from the 2023 International Evidence-based Guideline for polycystic ovary syndrome. J Clin Endocrinol Metab.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/", "supports": "A higher chance of type 2 diabetes, so blood sugar is checked. The lining can get too thick, most of all when periods stay away for a long time. This raises the chance of cancer there, which is still low, and medicine helps protect it." },
       {
@@ -313,6 +355,11 @@ window.CONTENT = {
       }
     ],
     "endoPics": [
+      { "cite": "Donnez J, Dolmans MM (2021). Endometriosis and Medical Therapy. J Clin Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7961981/", "supports": "The first hormone medicines work for about two thirds of women." },
+      { "cite": "Abbott J et al. (2004). Laparoscopic excision of endometriosis: a randomized, placebo-controlled trial. Fertil Steril.", "url": "https://pubmed.ncbi.nlm.nih.gov/15482763/", "supports": "39 women. 80% felt better after surgery, and 32% after only a look inside. Without treatment, endo grew in 45%, stayed the same in 33% and got better in 22%." },
+      { "cite": "Gaia-Oltean AI et al. (2026). Adolescent Endometriosis: an early recognition and prevention-oriented paradigm. Healthcare.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13664832/", "supports": "It is not known if hormone medicine stops endo from growing in teens. How pain affects school, sleep and sport." },
+      { "cite": "NHS (UK). Endometriosis (reviewed 27 August 2024).", "url": "https://www.nhs.uk/conditions/endometriosis/", "supports": "There is no cure yet, and the treatments that can help." },
+      { "cite": "Boston Children's Hospital, Center for Young Women's Health. Endometriosis (updated 23 Nov 2022).", "url": "https://youngwomenshealth.org/guides/endometriosis/", "supports": "2 to 3 months to see if a medicine helps, shots every month or every 3 months, and tips for school, sleep and friends." },
       { "cite": "US label for Lupron Depot, a GnRH medicine (DailyMed, Sep 2025).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c486b0-bd7b-4898-834d-8c656e5e73cb", "supports": "Hot flashes, headaches, low mood and mood swings. Some bone loss may not come back, so it is used for up to 12 months with extra hormone. It is not birth control." },
       { "cite": "NHS (UK). Laparoscopy (reviewed 20 Dec 2023).", "url": "https://www.nhs.uk/tests-and-treatments/laparoscopy/", "supports": "Keyhole surgery: you are asleep for it, it can take up to 6 to 8 weeks to recover, and the serious problems that can happen, which are rare." },
       {
@@ -359,6 +406,16 @@ window.CONTENT = {
       { "cite": "Burghaus S et al. (2026). Diagnosis and Therapy of Endometriosis: guideline of the German, Austrian and Swiss societies (DGGG, OEGGG, SGGG). Geburtshilfe Frauenheilkd.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12893799/", "supports": "For teens who may have endo, medicine comes first. Keyhole surgery is for pain that medicine does not help." }
     ],
     "born": [
+      { "cite": "American College of Obstetricians and Gynecologists (2018, reaffirmed 2026). Committee Opinion No. 728: Müllerian Agenesis.", "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/01/mullerian-agenesis-diagnosis-management-and-treatment", "supports": "Stretching comes before surgery and works for 90 to 96% of people who feel ready. Counseling and peer groups." },
+      { "cite": "American College of Obstetricians and Gynecologists (2019, reaffirmed 2025). Committee Opinion No. 779: Management of Acute Obstructive Uterovaginal Anomalies.", "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/06/management-of-acute-obstructive-uterovaginal-anomalies", "supports": "A planned operation at a center that knows these differences gives the best result." },
+      { "cite": "Isaacson EE et al. (2026). Success of Menstrual Suppression for Patients with Obstructive Müllerian Anomalies. J Pediatr Adolesc Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/41386366/", "supports": "Hormone medicine can stop periods and ease the pain before surgery." },
+      { "cite": "Dayan D et al. (2024). Endometriosis Coinciding with Uterus Didelphys and Renal Agenesis. J Clin Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11727832/", "supports": "When one side is blocked, taking out the wall through the vagina is usually enough." },
+      { "cite": "Selntigia A et al. (2024). Dysmorphic Uterus: More Questions than Answers. J Clin Med.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11312930/", "supports": "There is no strong evidence yet that an operation helps." },
+      { "cite": "Cleveland Clinic. Uterus didelphys (2 Jul 2026).", "url": "https://my.clevelandclinic.org/health/diseases/23301-uterus-didelphys", "supports": "Most people need no treatment." },
+      { "cite": "Cleveland Clinic. Unicornuate uterus (2 Jul 2026).", "url": "https://my.clevelandclinic.org/health/diseases/23302-unicornuate-uterus", "supports": "Usually no treatment. The small side can be taken out if it hurts." },
+      { "cite": "Cleveland Clinic. Septate uterus (27 Aug 2025).", "url": "https://my.clevelandclinic.org/health/diseases/22809-septate-uterus", "supports": "It does not always need treatment, and how the wall is taken out." },
+      { "cite": "Cleveland Clinic. Vaginal septum (9 Dec 2026).", "url": "https://my.clevelandclinic.org/health/diseases/24677-vaginal-septum", "supports": "Surgery takes out the wall. It may not be needed if it causes no trouble." },
+      { "cite": "Cleveland Clinic. Treatment for Müllerian anomalies.", "url": "https://my.clevelandclinic.org/services/mullerian-anomaly-treatment", "supports": "Doctors may just keep an eye on it when there are no symptoms." },
       { "cite": "Boston Children's Hospital, Center for Young Women's Health. Period products (updated 11 Aug 2022).", "url": "https://youngwomenshealth.org/guides/period-products/", "supports": "If a tampon will not go in after several tries, see a doctor or nurse. Feeling tense, the angle or a very small opening can be the reason." },
       { "cite": "CDC (2024). US Medical Eligibility Criteria for Contraceptive Use, summary table.", "url": "https://www.cdc.gov/contraception/hcp/usmec/summary-contraceptive.html", "supports": "An IUD should not be used when the space inside the uterus has a different shape." },
       {
@@ -957,36 +1014,42 @@ window.CONTENT = {
       ]
     },
     // What doctors can do. The lines are from the ESHRE 2022 teen recommendations, Sachedina and Todd 2020, and, for risks,
-    // the NHS and the US drug labels (see sources.endoPics). No doses. "cards" shows one small panel per treatment.
+    // the NHS and the US drug labels (see sources.endoPics). No doses. "cards" are the treatment cards (see "ways" above painPage).
     treat: {
       heading: "What doctors can do",
       lines: [
-        "Endo is a long-term condition, but treatment can ease the pain.",
+        "Endo is a long-term condition. There is no cure yet, but treatment can ease the pain.",
         "Treatment can start based on your symptoms. You do not need surgery first.",
-        "Pain medicines like ibuprofen can help.",
-        "Hormone medicines are the main treatment. They lighten or stop periods.",
-        "For teens, doctors start with the pill, patch or ring, or a progestin-only pill, shot or hormonal IUD. The shot can make bones thinner, so ask about that before you choose it.",
         "Support for your feelings and for school is part of treatment too."
       ],
       cards: [
-        { name: "Stronger hormone medicines", lines: [
-          "These are for when the first hormone medicines do not help. Doctors call them GnRH medicines. They bring estrogen down very low.",
-          "The European guideline says doctors can consider them for teens whose endo has been seen during surgery, after a talk with a specialist about the risks. Some experts say to wait until 16, because bones are still getting stronger before then.",
-          "They can cause hot flashes, headaches, low mood and mood swings.",
-          "They can also make bones thinner, and some of that bone may not come back. That is why teens use them for up to a year, with extra hormone to protect their bones.",
-          "If your mood drops, tell someone and call the doctor right away. If you feel hopeless or think about hurting yourself, call or text 988 in the US.",
-          "They are not birth control."
-        ] },
-        { name: "Keyhole surgery", lines: [
-          "It can remove endo. It is for pain that medicine does not help, and it should be done by a surgeon who knows endo well.",
-          "You are asleep for it. It can take up to 6 to 8 weeks to recover from the operation.",
-          "Serious problems are rare. They include damage to an organ like the bladder or to a blood vessel, blood clots, and a bad reaction to the medicine that puts you to sleep.",
-          "Endo on the ovary, and surgery for it, can lower the number of eggs you have. Ask about this before an operation on your ovary, even if you are not thinking about children yet.",
-          "Pain can come back after surgery, more often without hormone medicine afterwards."
-        ] }
+        { name: "Pain medicines", med: "Ibuprofen, naproxen", side: "pain:",
+          how: "They lower prostaglandins, which make the uterus squeeze and hurt.",
+          help: "They help some people, but studies have not shown yet how well they work for endo. Doctors often use them together with hormone medicines.",
+          watch: "They can upset your stomach or make it bleed. The Period pain page has the safety rules." },
+        { name: "Hormone medicines", med: "The pill, patch, ring, progestin-only pill, shot or hormonal IUD", side: "bc:",
+          how: "Endo needs estrogen to grow. Most of these medicines quiet the ovaries, so your periods get lighter or stop and the endo is less active.",
+          help: "They are the main treatment, and the one doctors start with in teens. In studies, they eased the pain for about 2 in 3 women.",
+          watch: ["Bleeding between periods is common at first.", "If your mood drops, tell someone and call the doctor.", "Kinds with estrogen can, in rare cases, cause a blood clot. Tell the doctor first if you have had one, if you smoke, or if you get migraines that change your sight. Other kinds have no estrogen.", "Get help right away for a swollen, painful leg, chest pain or trouble breathing.", "The shot can make bones thinner, so ask about that before you choose it."],
+          day: "It can take 2 to 3 months to work. Go back if it has not helped by then, or sooner if you feel worse. Pain can come back after you stop. In studies, that happened to about 3 in 10 women within a year." },
+        { name: "Stronger hormone medicines", med: "GnRH medicines",
+          how: "They bring estrogen down very low.",
+          help: ["They are for when the first hormone medicines do not help.", "The European guideline says doctors can consider them for teens whose endo has been seen during surgery, after a talk with a specialist about the risks. Some experts say to wait until at least 16, because teens are still building bone."],
+          watch: ["They can cause hot flashes, headaches, low mood and mood swings. With the shots, pain can get worse for a short time at first.", "They can also make bones thinner, and some of that bone may not come back. That is why teens use them for up to a year, with extra hormone to protect their bones.", "If your mood drops, tell someone and call the doctor right away. If you feel hopeless or think about hurting yourself, call or text 988 in the US.", "They are not birth control, and they could harm a growing baby. Ask what to use if you could get pregnant."],
+          day: "One common kind is a shot every month or every 3 months." },
+        { name: "Keyhole surgery", med: "Laparoscopy", side: "tests:",
+          how: "You are asleep. A surgeon looks inside your belly through small cuts and takes out the endo that can be seen.",
+          help: ["It is for pain that medicine does not help, and it should be done by a surgeon who knows endo well.", "In one small study, 8 in 10 women felt better 6 months after it, compared with 3 in 10 who had only a look inside."],
+          watch: ["Serious problems are rare. They include damage to an organ like the bladder or to a blood vessel, blood clots, and a bad reaction to the medicine that puts you to sleep.", "Endo on the ovary, and surgery for it, can lower the number of eggs you have. Ask about this before an operation on your ovary, even if you are not thinking about children yet.", "Pain can come back after surgery, more often without hormone medicine afterwards."],
+          day: "It can take up to 6 to 8 weeks to recover from the operation. Ask how much school and sport you will miss." },
+        { name: "Exercise, physical therapy and talking therapy", med: "Next to medicine, not in place of it",
+          how: "They can relax tight muscles, lower stress and help you cope with pain.",
+          help: "They help some people feel better. Doctors do not know yet how much they lower endo pain itself." }
       ],
       more: "More on these:"
     },
+    wait: { heading: "If you wait", lines: ["Endo does not always get worse. In a small study, some women had a look inside but no treatment. About 6 months later, the endo had grown in almost half of them, stayed the same in a third, and got better in the rest.", "Doctors do not know yet if early treatment stops endo from growing.", "They do know that pain can cost you school, sleep and sport, so you do not have to wait to ask for help."] },
+    life: { heading: "School, sport and friends", lines: ["Pick one adult at school you can go to, like the nurse or a teacher you trust.", "Make a plan for bad days: where you can lie down, and who will send you the homework.", "Tell close friends what endo is, so they understand when you have to cancel.", "Keep moving in ways you like, and try to sleep 8 to 9 hours. Both can help with pain."] },
     todo: {
       heading: "What you can do",
       items: [
@@ -1129,7 +1192,7 @@ window.CONTENT = {
     thisOne: "This one",
     listHeading: "See the types",
     listHint: "Tap one to see what it looks like and the ways it can vary.",
-    labels: { med: "Doctors call it", diff: "What is different", notice: "What you might notice", todo: "What you can do", variations: "The variations", blocked: "When it is blocked", common: "How common" },
+    labels: { med: "Doctors call it", diff: "What is different", notice: "What you might notice", treat: "How it is treated", todo: "What you can do", variations: "The variations", blocked: "When it is blocked", common: "How common" },
     varCount: { one: "1 kind", many: "kinds" },
     back: "All types",
     noImg: "No picture yet",
@@ -1145,7 +1208,7 @@ window.CONTENT = {
     tell: {
       heading: "Tell a doctor if...",
       items: [
-        "You are 15 and have not had a period, or it has been 3 years since your breasts started to grow",
+        "You are 15 and have not had a period, or it has been 3 years since your breasts started to grow and you still have no period",
         "Your belly hurts every month but no period comes",
         "Your period pain was very bad from the start",
         "The pain is mostly on one side",
@@ -1154,6 +1217,7 @@ window.CONTENT = {
       ],
       urgent: "If you cannot pee, or the pain is sudden and very bad, get help right away."
     },
+    wait: { heading: "If a blockage is not treated", lines: ["Blood that cannot leave can lead to infection, scars, endo and trouble having children later.", "When it is found and treated early, most girls do well."] },
     iud: { heading: "If you are offered an IUD", lines: ["An IUD is not right for some shapes, so tell the doctor about yours first.", "Pills, the patch, the implant and the shot do not go in the uterus or the vagina. The ring sits in the vagina, so ask if it fits you."] },
     endo: "Blocked periods and endo often go together. In one study of 50 teens treated for a blockage, almost half also had endo.",
     mix: "Some people have a mix of more than one type, and a few do not fit any name.",
@@ -1169,6 +1233,7 @@ window.CONTENT = {
       { id: "didelphys", name: "Two uteruses", med: "Uterus didelphys", common: "1 to 5 in every 1,000 women",
         diff: ["The two tubes never joined, so there are two uteruses.", "Each one has its own cervix.", "There is often a wall down the middle of the vagina too."],
         notice: ["If nothing is blocked, you may not notice anything.", "With a wall in the vagina, you may leak even with a tampon in.", "If one side is blocked, you can have bad pain soon after your periods start, even though you still bleed."],
+        treat: ["If nothing is blocked, most people need no treatment.", "If one side is blocked, an operation takes out the wall so blood can leave. It is usually done through the vagina."],
         todo: "Ask for a scan that looks at your uterus, vagina and kidneys. About 1 in 5 people with two uteruses are missing a kidney.",
         blockedImg: { img: "blocked-ohvira", alt: "Drawing of two uteruses with one side of the vagina blocked and full of blood, and the kidney on that side missing.", cap: "One side is blocked and fills with blood. The kidney on that side is missing. Doctors call this OHVIRA." },
         variations: [
@@ -1181,6 +1246,7 @@ window.CONTENT = {
       { id: "septate", name: "Wall inside the uterus", med: "Septate uterus", common: "About 2 in every 100 women. This is the most common type",
         diff: ["The two tubes joined, but the wall between them did not go away.", "From the outside the uterus looks typical."],
         notice: ["The problems doctors describe are mostly in pregnancy, so you may not notice anything as a teen.", "If one side is blocked, it can cause bad period pain."],
+        treat: ["It does not always need treatment. That depends on your symptoms, and on pregnancy later in life.", "If it does, a surgeon can take the wall out through the vagina, with no cuts on your belly."],
         todo: "If a scan shows this, ask the doctor how far down the wall goes and if anything is blocked.",
         variations: [
           { img: "septate-1", cap: "Septate" },
@@ -1193,6 +1259,7 @@ window.CONTENT = {
       { id: "bicornuate", name: "Heart-shaped uterus", med: "Bicornuate uterus", common: "1 to 6 in every 1,000 women",
         diff: ["The two tubes joined only part of the way.", "The top of the uterus has a dip, like a heart."],
         notice: ["Some people have pain on one side every month.", "Some people leak even with a tampon in.", "Some people do not notice anything."],
+        treat: ["If it causes no trouble, doctors usually just keep an eye on it.", "If you have pain every month, ask if one side is blocked."],
         todo: "Tell the doctor which side hurts and if it follows your period.",
         variations: [
           { img: "bicornuate-1", cap: "One cervix" },
@@ -1204,6 +1271,7 @@ window.CONTENT = {
       { id: "unicornuate", name: "One-sided uterus", med: "Unicornuate uterus", common: "About 3 in every 1,000 women",
         diff: ["One tube grew and the other did not, or only a small part of it did.", "The uterus is shaped a bit like a banana."],
         notice: ["Many people do not notice anything.", "If the small side has a lining but no way out, blood gets trapped and you can have pain on one side every month."],
+        treat: ["Usually no treatment is needed.", "If the small side has a lining and hurts, an operation can take that side out.", "Ask about the small side even if it does not hurt. A pregnancy there would be dangerous."],
         todo: "Ask if the small side has a lining, and ask for your kidneys to be checked. About 4 in 10 people with this have a kidney difference.",
         variations: [
           { img: "unicornuate-1", cap: "One side only" },
@@ -1215,6 +1283,7 @@ window.CONTENT = {
       { id: "dysmorphic", name: "T-shaped or small uterus", med: "Dysmorphic uterus", common: "",
         diff: ["There is one uterus, but the space inside is narrow or the body of the uterus is small.", "In these two drawings, white is the space inside."],
         notice: ["It is found on a scan."],
+        treat: ["Doctors do not know yet how well an operation works. It has been studied in adults who had trouble with pregnancy.", "If your periods have not started by 15, see a doctor. They can check your hormones too."],
         todo: "If a doctor says you have this, ask them to show you on the scan.",
         variations: [
           { img: "dysmorphic-1", cap: "T-shaped: thick side walls" },
@@ -1223,6 +1292,7 @@ window.CONTENT = {
       { id: "agenesis", name: "Missing or very small uterus", med: "Müllerian agenesis, or MRKH", common: "About 1 in every 4,500 women",
         diff: ["The uterus and the upper vagina did not form, or only small parts did.", "The ovaries are separate, so breasts and body hair usually grow as expected."],
         notice: ["Your period does not come.", "If a small part has a lining, you can have pain every month."],
+        treat: ["You never have to make your vagina longer. If you want to one day, you choose when.", "If you have pain every month, tell a doctor, because a small part may have a lining.", "Most people start with dilators. These are smooth tubes that slowly stretch the vagina. When people feel ready for it, they work for at least 9 in 10.", "Surgery is for when dilators have not worked.", "Talking with a counselor, or with others who have MRKH, helps too."],
         todo: "See a doctor who treats teens. They may also check your kidneys, heart, back and hearing. The MRKH guide under Trusted links is written for you.",
         variations: [
           { img: "agenesis-1", cap: "No uterus (dotted lines show where it would be)" },
@@ -1232,6 +1302,7 @@ window.CONTENT = {
       { id: "cervix", name: "Missing or closed cervix", med: "Cervical agenesis", common: "Very rare",
         diff: ["The cervix is the opening at the bottom of the uterus.", "Here it is missing or closed, so blood cannot leave the uterus."],
         notice: ["Your period does not come.", "You have pain, because blood builds up inside."],
+        treat: ["Hormone medicine can stop the bleeding and ease the pain while doctors make a plan. If the first one does not help, ask for another.", "The operation is hard to do, so it should be at a hospital that knows this well."],
         todo: "See a doctor soon. An MRI is the best way to see the cervix.",
         variations: [
           { img: "cervix-1", cap: "No cervix (dotted lines)" },
@@ -1241,6 +1312,7 @@ window.CONTENT = {
       { id: "transverse", name: "Wall across the vagina", med: "Transverse vaginal septum, or distal vaginal agenesis", common: "1 in 30,000 to 1 in 84,000 women for a wall across",
         diff: ["A wall goes across the vagina, or the lower part did not form.", "Blood cannot get past it, unless there is a tiny hole."],
         notice: ["Your period does not come, but your belly hurts every month.", "You may feel sick, be constipated, or have trouble peeing.", "It can be mistaken for appendicitis or a bladder infection."],
+        treat: ["An operation opens the way so blood can leave. It takes out the wall, or joins the upper part of the vagina to the opening.", "It is planned with care, at a hospital that knows this well. Hormone medicine can stop your periods and ease the pain until then. If the first one does not help, ask for another.", "Afterwards you may need a soft stent or a dilator for a while, so it stays open."],
         todo: "Tell the doctor that your period has not started and that the pain comes every month.",
         blockedImg: { img: "blocked-transverse", alt: "Drawing of a uterus and vagina with a wall across the vagina and red trapped blood above it.", cap: "Bright red is trapped period blood above the wall." },
         variations: [
@@ -1253,12 +1325,14 @@ window.CONTENT = {
       { id: "hymen", name: "Closed hymen", med: "Imperforate hymen", common: "1 in 1,000 to 1 in 2,000 girls",
         diff: ["The hymen is thin tissue at the opening of the vagina. It usually has an opening.", "Here it has none, so blood cannot come out."],
         notice: ["Your period does not come, but your belly hurts every month.", "Some girls have back pain or cannot pee."],
-        todo: "A doctor can often find this with a quick look at the outside. A small operation opens it, and girls usually do well afterwards.",
+        treat: ["A small operation opens it, and girls usually do well afterwards.", "About 7 in 100 have a problem later, like scar tissue, so go to your check-ups."],
+        todo: "A doctor can often find this with a quick look at the outside.",
         hero: { img: "blocked-hymen", alt: "Drawing of a uterus and vagina closed at the bottom, with the vagina full of red trapped blood.", cap: "This one. Bright red is trapped period blood" },
         variations: [ { img: "hymen-1", cap: "Imperforate hymen" } ] },
       { id: "longitudinal", name: "Wall down the vagina", med: "Longitudinal vaginal septum", common: "",
         diff: ["A wall runs down the vagina and makes two passages.", "It is often seen with two uteruses or a wall inside the uterus."],
         notice: ["Many people do not notice anything.", "A tampon may be hard to put in, or you may leak with one in.", "If one passage is blocked, you can have bad period pain."],
+        treat: ["If it does not bother you, it may not need treatment.", "If it hurts, makes tampons hard to use or blocks one side, an operation can take it out."],
         todo: "If tampons never work for you, tell a doctor and ask if there could be a wall.",
         variations: [
           { img: "longitudinal-1", cap: "The whole way down" },
@@ -1336,11 +1410,38 @@ window.CONTENT = {
       heading: "Good to know",
       lines: [
         "You can still get pregnant with PMOS, even if your periods are far apart, so it does not work as birth control.",
-        "Many people with PMOS can have children one day. Some need a doctor's help.",
-        "If your periods stop on their own for a long time, the lining of the uterus can get too thick. Over many years this can raise the chance of cancer there. The chance is still low, and medicine can protect you.",
-        "PMOS raises the chance of type 2 diabetes, so doctors check your blood sugar."
+        "Many people with PMOS can have children one day. Some need a doctor's help."
       ]
     },
+    treat: { heading: "What doctors can do", lines: ["There is no cure yet, but there are treatments for each sign. Say what bothers you most, and start there."],
+      cards: [
+        { name: "Combined pill, patch or ring", med: "Estrogen and progestin", side: "bc:",
+          how: "It lowers androgens and gives you regular bleeding.",
+          help: "It can ease acne, slow extra hair and protect the lining of your uterus. Hair changes slowly, so give it at least 6 months.",
+          watch: ["It can, in rare cases, cause a blood clot. Tell the doctor first if you have had one, if you smoke, or if you get migraines that change your sight.", "Get help right away for a swollen, painful leg, chest pain or trouble breathing.", "If your mood drops, tell someone and call the doctor."] },
+        { name: "Progestin only", med: "Pills or a hormonal IUD", side: "bc:",
+          how: "It keeps the lining of the uterus thin.",
+          help: "It protects the lining if your periods stay away for a long time. People who should not take estrogen can ask about it.",
+          watch: ["It can cause acne in some people.", "If your mood drops, tell someone and call the doctor."] },
+        { name: "Metformin", med: "A diabetes medicine",
+          how: "It helps your body use insulin, which can lower androgens too.",
+          help: "Periods may come more often after a few months. It does little for acne or extra hair.",
+          watch: ["It can upset your stomach at first, so doctors start with a low dose.", "If you get sick and throw up or have diarrhea, call your doctor and stop taking it until you are well. Drinking a lot of alcohol with it is dangerous.", "It can make it easier to get pregnant, so ask about birth control if you need it.", "Over time it can lower your vitamin B12.", "The FDA has approved it for diabetes, not for PMOS. Doctors often use it for PMOS too, so ask why it fits you."] },
+        { name: "Hair and skin care", med: "Shaving, waxing, creams, laser",
+          how: "These remove hair or treat acne without changing your hormones. You do not have to remove hair if it does not bother you.",
+          help: "Laser can lower the amount of hair on the face, and that can help how you feel. With PMOS it can take more sessions.",
+          watch: ["Laser does not work well on blond, gray or white hair.", "Laser can burn or mark your skin if it is done badly. See a skin doctor, and ask how often they treat skin like yours."] },
+        { name: "Medicines that block androgens", med: "Such as spironolactone",
+          how: "They block the effect of androgens on your skin and hair.",
+          help: "They can lower extra hair and acne. Hair can take 6 to 8 months to change.",
+          watch: ["They can harm a growing baby, so doctors give them together with birth control.", "The FDA has not approved them for PMOS, so ask why they fit you."] },
+        { name: "Food, movement and sleep", med: "For everyone with PMOS",
+          how: "Eating well and moving help your body use insulin.",
+          help: "They are good for you even if your weight does not change. Teens should aim for about 60 minutes of movement a day.",
+          watch: "No single diet has been shown to work best, so you do not need a strict one. If food or weight takes up a lot of your thoughts, tell a doctor, a counselor or an adult you trust." }
+      ] },
+    wait: { heading: "If you wait", lines: ["If your periods stop on their own for a long time, the lining of the uterus can get too thick. Over many years this can raise the chance of cancer there. The chance is still low, and medicine can protect you. Tell a doctor if you go more than 3 months without a period.", "PMOS raises the chance of type 2 diabetes, so doctors check your blood sugar."] },
+    life: { heading: "Your mood counts too", lines: ["Low mood and worry are more common with PMOS. Ask your doctor to check for them, because they can be treated.", "If you feel hopeless or think about hurting yourself, call or text 988 in the US."] },
     todo: {
       heading: "What you can do",
       items: [
@@ -1652,10 +1753,41 @@ window.CONTENT = {
     common: [{ place: "All women", n: "20 in 100" }, { place: "Black women", n: "36 in 100" }, { place: "Chinese women", n: "22 in 100" }, { place: "Hispanic women", n: "13 in 100" }, { place: "White women", n: "11 in 100" }],
     commonNote: "If fibroids run in your family, tell your doctor.",
     signs: { heading: "What you might notice", items: ["Heavy or long periods", "Feeling very tired, from losing blood (anemia)", "Pain or pressure in the belly or back", "Needing to pee often", "Constipation"], note: "Most people with fibroids notice nothing. About 3 in 10 have symptoms." },
-    why: { heading: "Why they grow", lines: ["Estrogen and progesterone both make fibroids grow.", "Doctors are still learning why some people get them."] },
+    why: { heading: "Why they grow", lines: ["Estrogen and progesterone both make fibroids grow. Some hormone medicines can still make the bleeding lighter.", "Doctors are still learning why some people get them."] },
     teen: { heading: "A teen with a fibroid", lines: ["A 13-year-old felt bloated. An ultrasound and an MRI found one large fibroid.", "Doctors took it out with keyhole surgery. Cases like this are extremely rare."],
       pics: [{ img: "uterus/fibroid-teen-us", label: "Ultrasound", alt: "Ultrasound of a large gray fibroid, about 10 centimeters wide." }, { img: "uterus/fibroid-teen-mri", label: "MRI", alt: "MRI from the side showing a very large round fibroid that fills the lower belly." }] },
-    treat: { heading: "What doctors can do", lines: ["Many fibroids only need to be watched.", "There are medicines for heavy bleeding and pain, and some that shrink fibroids.", "One medicine for heavy bleeding, tranexamic acid, has no hormones in it. It is not for people who have had blood clots or have a higher risk of them, and the US label says not to take it with the combined pill, patch or ring.", "There are also procedures and surgery. The choice depends on size, place, symptoms and what the person wants."] },
+    treat: { heading: "What doctors can do", lines: ["Many fibroids only need to be watched.", "The choice depends on size, place, symptoms and what the person wants.", "Fibroids are very rare in teens, so most of this comes from studies of adults."],
+      cards: [
+        { name: "Watching", med: "No treatment for now",
+          how: "The doctor checks from time to time if the fibroid is growing.",
+          help: "Small fibroids that cause no trouble often need no treatment.",
+          watch: ["Go back if you bleed more, hurt more, or your belly gets bigger.", "Get help right away for sudden, very bad pain."] },
+        { name: "Pain medicines", med: "Ibuprofen, naproxen", side: "pain:",
+          how: "They lower prostaglandins, which make the uterus squeeze and hurt.",
+          help: "They can ease the cramps.",
+          watch: "They can upset your stomach or make it bleed. If your periods are very heavy, check with a doctor first. The Period pain page has the safety rules." },
+        { name: "Tranexamic acid", med: "For heavy bleeding, no hormones in it",
+          how: "It keeps clots from breaking down too fast, so you bleed less.",
+          help: "In studies of heavy periods, it cut the bleeding by about 40 percent. It does not shrink fibroids.",
+          watch: ["It is not for people who have had blood clots or have a higher risk of them, and the US label says not to take it with the combined pill, patch or ring.", "Stop it and get help right away if your sight changes, if a leg swells and hurts, or if you have chest pain."],
+          day: "You take it only during your period, for up to 5 days." },
+        { name: "Hormone medicines", med: "Combined pill, progestin pills or a hormonal IUD", side: "bc:",
+          how: "They thin the lining of the uterus, so there is less to bleed.",
+          help: "They make periods lighter. In one study, women with a hormonal IUD bled about 90 percent less after 3 months. These medicines do not shrink fibroids much.",
+          watch: ["Bleeding between periods is common at first. An IUD may not fit if a fibroid changes the shape of the space inside the uterus.", "If your mood drops, tell someone and call the doctor.", "Kinds with estrogen can, in rare cases, cause a blood clot. Tell the doctor first if you have had one, if you smoke, or if you get migraines that change your sight. Other kinds have no estrogen.", "Get help right away for a swollen, painful leg, chest pain or trouble breathing."] },
+        { name: "Medicines that shrink fibroids", med: "GnRH medicines",
+          how: "They stop your periods and bring estrogen down very low.",
+          help: "They can shrink fibroids, often to make an operation easier. The fibroids usually grow back after you stop.",
+          watch: ["They can cause hot flashes and thin your bones, so they are not used for long.", "If your mood drops, tell someone and call the doctor right away. If you feel hopeless or think about hurting yourself, call or text 988 in the US.", "They are not birth control."] },
+        { name: "Taking out the fibroids", med: "Myomectomy",
+          how: "A surgeon takes out the fibroids and leaves the uterus.",
+          help: "It is the operation doctors choose for teens, because you keep your uterus and may still have children one day.",
+          watch: "Bleeding, infection, and scars inside that may affect pregnancy later. New fibroids can grow." },
+        { name: "Other procedures", med: "Mostly for adults",
+          how: ["Embolization blocks the blood flow to a fibroid, so it shrinks.", "Hysterectomy takes out the whole uterus. It is for when other treatments have not worked."],
+          watch: ["Doctors are not sure how embolization affects pregnancy later.", "You cannot get pregnant after a hysterectomy."] }
+      ] },
+    wait: { heading: "If you wait", lines: ["Small fibroids often cause no trouble, and many never need treatment.", "If they make your periods heavy, losing that much blood can cause anemia, which makes you tired."] },
     todo: { heading: "What you can do", items: ["Tell a doctor if you need a new pad or tampon more often than every 2 hours, pass clots the size of a quarter or bigger, or bleed for more than 7 days.", "If you soak one every hour for more than 2 hours in a row, or feel dizzy or faint, get help right away.", "Ask if you should be checked for anemia.", "Ask: \"Could it be fibroids, adenomyosis, or both?\""] },
     credit: "Typical uterus: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped. Fibroid drawing: Blausen Medical, CC BY-SA 4.0, cropped. MRI of the kinds: Donnez J and Dolmans MM (2016), Human Reproduction Update, CC BY 4.0, cropped. Teen scans: Morita N et al. (2019), Medicine, CC BY 4.0, cropped.",
     creditLinks: [
@@ -1683,7 +1815,32 @@ window.CONTENT = {
     diff: { heading: "Adenomyosis or a fibroid?", lines: ["A fibroid is a lump with a clear edge.", "Adenomyosis is mixed into the wall, so its edges are hard to see."],
       pics: [{ img: "explore/adeno-mri", label: "Adenomyosis: no clear edge", alt: "MRI from the side of a uterus with a thick, dark wall with blurry edges." }, { img: "uterus/fibroid-in", label: "Fibroid: clear edge", alt: "MRI from the side of a uterus with one dark, round fibroid with a clear edge." }] },
     tests: { heading: "How doctors look for it", lines: ["Ultrasound comes first.", "MRI helps when the ultrasound is not clear, or when endo or a difference you were born with might be there too."] },
-    treat: { heading: "What doctors can do", lines: ["There are pain medicines and hormone treatments. What helps is different for each person.", "Doctors try to avoid surgery on the uterus in teens."] },
+    treat: { heading: "What doctors can do", lines: ["What helps is different for each person.", "Most of what doctors know comes from adults, so they start with the gentler treatments in teens.", "Doctors try to avoid surgery on the uterus in teens."],
+      cards: [
+        { name: "Pain medicines", med: "Ibuprofen, naproxen", side: "pain:",
+          how: "They lower prostaglandins, which make the uterus squeeze and hurt.",
+          help: "They are often the first step for cramps.",
+          watch: "They can upset your stomach or make it bleed. If your periods are very heavy, check with a doctor first. The Period pain page has the safety rules." },
+        { name: "Hormone medicines", med: "Combined pill, patch or ring, progestin-only kinds, or a hormonal IUD", side: "bc:",
+          how: "They thin the lining of the uterus, so periods get lighter and less painful.",
+          help: "They are the usual treatment for teens with adenomyosis.",
+          watch: ["Bleeding between periods is common at first.", "If your mood drops, tell someone and call the doctor.", "Kinds with estrogen can, in rare cases, cause a blood clot. Tell the doctor first if you have had one, if you smoke, or if you get migraines that change your sight. Other kinds have no estrogen.", "Get help right away for a swollen, painful leg, chest pain or trouble breathing."],
+          day: "It can take 2 to 3 months to work. Go back if it has not helped by then, or sooner if you feel worse." },
+        { name: "Tranexamic acid", med: "For heavy bleeding, no hormones in it",
+          how: "It keeps clots from breaking down too fast, so you bleed less.",
+          help: "It makes heavy periods lighter.",
+          watch: ["It is not for people who have had blood clots or have a higher risk of them, and the US label says not to take it with the combined pill, patch or ring.", "Stop it and get help right away if your sight changes, if a leg swells and hurts, or if you have chest pain."],
+          day: "You take it only during your period, for up to 5 days." },
+        { name: "Stronger hormone medicines", med: "GnRH medicines", side: "endo:",
+          how: "They bring estrogen down very low.",
+          help: "They are only for teens who did not get better with the other medicines.",
+          watch: ["They can make bones thinner, so doctors add a little hormone to protect them.", "If your mood drops, tell someone and call the doctor right away. If you feel hopeless or think about hurting yourself, call or text 988 in the US.", "They are not birth control. The page What endo looks like explains the other risks."] },
+        { name: "Taking out one painful spot", med: "Surgery for a cyst or an adenomyoma",
+          how: "A surgeon takes out the spot and leaves the uterus.",
+          help: "This is rare in teens. It is for one clear spot that still hurts after medicine.",
+          watch: "The pain and the spots can come back. Scars inside may affect pregnancy later." }
+      ] },
+    wait: { heading: "If you wait", lines: ["Doctors do not know yet how adenomyosis changes over time in teens. In adults it tends to get worse, so go back if yours does.", "Heavy periods can use up your iron and lead to anemia, which makes you tired."] },
     todo: { heading: "What you can do", items: ["Tell a doctor about both the pain and the bleeding.", "Tell them if you need a new pad or tampon more often than every 2 hours, pass clots the size of a quarter or bigger, or bleed for more than 7 days.", "If you soak one every hour for more than 2 hours in a row, or feel dizzy or faint, get help right away.", "Ask: \"Could this be adenomyosis as well as endo?\"", "Ask to be checked for anemia if your periods are heavy."] },
     credit: "Typical uterus: Blausen.com staff (2014), Medical gallery of Blausen Medical, CC BY 3.0, cropped. Drawing: DBCLS Togo Picture Gallery, CC BY 4.0. Kinds: Yang S et al. (2026), Int J Med Sci, made in BioRender, CC BY 4.0, cropped. MRI: Agostinho L et al. (2017), Insights into Imaging, CC BY 4.0, and Donnez J and Dolmans MM (2016), Human Reproduction Update, CC BY 4.0.",
     creditLinks: [
@@ -1698,6 +1855,11 @@ window.CONTENT = {
   // Period pain, both age groups. Facts were
   // checked against sources.painPage on 30 Nov 2026. No doses on purpose.
   // "flag" on a pick: "cause" = can mean another cause, "life" = it gets in the way.
+  // Treatment cards. Every treatment has the same lines in the same order, so they are easy to compare. Added 28 Dec 2026 to
+  // fill the gaps the DISCERN check found: how each treatment works, how well, what can go wrong, and what happens if you wait.
+  // A line is left out when no good source says it. No doses. The sources are in each page's own list.
+  ways: { hint: "Tap a treatment to see how it works and what to watch for.", how: "How it works", help: "How it can help", watch: "What to watch for", day: "Day to day" },
+
   painPage: {
     link: "Period pain",
     heading: "Period pain",
@@ -1742,7 +1904,32 @@ window.CONTENT = {
     helps: {
       heading: "What can help",
       younger: ["Heat on your belly or back.", "Moving your body, if you can.", "Pain medicine. Ask an adult first, and never take it on your own.", "Telling someone, so you can rest when you need to."],
-      older: ["Heat. In two trials it worked about as well as ibuprofen.", "Regular movement, if you can do it.", "Pain medicines like ibuprofen. Studies have not found one of this kind that works better than another. They work best when started 1 to 2 days before a period you can predict.", "Hormone medicines. The Birth control page explains them.", "TENS (small pulses through pads on your skin) and acupuncture need more research."]
+      older: ["There is more than one way to ease cramps. If one does not help enough, another one may."],
+      cards: [
+        { name: "Heat", med: "A heating pad, hot water bottle or heat patch",
+          how: "Warmth brings more blood to the area, which can relax the cramps.",
+          help: "In two trials it worked about as well as ibuprofen. It can start to help the same day.",
+          watch: "Wrap a heating pad or hot water bottle in a towel, so it does not burn you. Do not fall asleep on it.",
+          day: "A warm bath or shower can help too. Stick-on heat patches fit under your clothes at school." },
+        { name: "Pain medicines", med: "Ibuprofen, naproxen. Doctors call them NSAIDs",
+          how: "Your body makes prostaglandins, which make the uterus squeeze. These medicines lower them.",
+          help: "In studies, about half of the women who took one got good relief, compared with about 2 in 10 who took a dummy pill. No kind has been shown to work better than the others.",
+          watch: "They can upset your stomach or make it bleed. First read \"Taking ibuprofen safely\" on this page.",
+          day: "They work best when you start 1 to 2 days before a period you can predict, or at the first sign of pain. Most people need them for only the first 1 or 2 days of a period." },
+        { name: "Hormone medicines", med: "The pill, patch, ring, shot, implant or hormonal IUD", side: "bc:",
+          how: "They keep the lining of the uterus thin. A thin lining makes fewer prostaglandins, so there is less cramping and less blood.",
+          help: "In studies, about 4 to 6 in 10 women had less pain on the combined pill, compared with about 3 in 10 without it.",
+          watch: ["Bleeding between periods is common at first. Some people get headaches or feel sick.", "If your mood drops, tell someone and call the doctor.", "Kinds with estrogen can, in rare cases, cause a blood clot. Tell the doctor first if you have had one, if you smoke, or if you get migraines that change your sight. Other kinds have no estrogen.", "Get help right away for a swollen, painful leg, chest pain or trouble breathing."],
+          day: "It can take 2 to 3 months to work. Go back if it has not helped by then, or sooner if you feel worse." },
+        { name: "Moving your body", med: "Walking, swimming, dancing, yoga",
+          how: "Exercise helps your body make natural chemicals that block pain.",
+          help: "In small studies, people who moved for 45 to 60 minutes, 3 times a week, all month long, had less pain. Gentle kinds like yoga helped too.",
+          watch: "Do what feels OK. You do not have to exercise through bad pain." },
+        { name: "TENS", med: "Small pulses through pads on your skin",
+          how: "The pulses may stop pain messages from reaching your brain.",
+          help: "It may ease cramps. The studies are small, and it does not work for everyone. Acupuncture is still being studied too.",
+          watch: "Do not use it if you have a pacemaker or epilepsy, or if you could be pregnant. Do not use it while you sleep or in the bath." }
+      ]
     },
     // Added 28 Dec 2026, from the US labels for ibuprofen and acetaminophen. No doses.
     safe: {
@@ -1752,6 +1939,7 @@ window.CONTENT = {
         "Do not take it if a pain medicine has ever given you a rash, hives, swelling or trouble breathing.",
         "Check with a doctor first if your periods are very heavy, or if you have asthma, high blood pressure, a bleeding problem, or heart, liver, kidney or stomach problems.",
         "Check first too if you could be pregnant or take other medicines.",
+        "Do not take aspirin if you are under 16, or if you have the flu or chickenpox, unless a doctor tells you to. In rare cases it can make teens very sick.",
         "Do not take two medicines of this kind together, like ibuprofen and naproxen. That makes bleeding in the stomach more likely.",
         "If you cannot take it, ask a doctor or pharmacist about acetaminophen (paracetamol). Never take more than the label says, because too much can badly hurt your liver. Some period medicines already have it in them, so check the label."
       ],
@@ -1762,6 +1950,8 @@ window.CONTENT = {
       younger: ["Go back to the doctor.", "If treatment has not helped after 3 months, they should try something else or look for another cause.", "You can say: \"It still hurts. What else could it be?\""],
       older: ["If treatment has not helped after 3 months, go back to your doctor. They should try something else or look for another cause.", "In teens, the cause they find most is endo.", "You usually do not need an exam inside your body to start treatment for cramps.", "You can say: \"I have tried this for 3 months and it still hurts. What else could it be?\"", "You can also ask to see a gynecologist who treats teens. The UK guideline for doctors says under-18s who may have endo should be sent to one, or to an endo center."]
     },
+    wait: { heading: "If you wait", lines: ["Bad pain that comes back month after month may make your nerves more sensitive to pain. Doctors are still studying this.", "If something like endo is the cause, waiting means it takes longer to find."] },
+    life: { heading: "School, sport and friends", lines: ["Period pain makes many teens miss school. In a large review of studies in young women, 4 in 10 also found it harder to focus in class.", "A treatment is working when you can go to school, sleep and do the things you enjoy.", "Ask the school nurse where you can lie down, and what the rules are for taking pain medicine at school."] },
     causes: {
       heading: "Where else it can come from",
       list: [
@@ -1891,16 +2081,16 @@ window.CONTENT = {
     ],
     kindsHeading: "The kinds, one by one",
     kindsHint: "Tap one to open it.",
-    rows: { has: "What is in it", help: "Can help", harm: "Can cause", not: "Usually not for you if", serious: "Serious, to know about", preg: "Pregnancies in a year" },
-    pregNote: "Pregnancies are for every 100 people who use it for a year, the way people really use it.",
+    rows: { has: "What is in it", how: "How it works", day: "Day to day", help: "Can help", harm: "Can cause", not: "Usually not for you if", serious: "Serious, to know about", preg: "Pregnancies in a year" },
+    pregNote: "Pregnancies are for every 100 people who use it for a year, the way people really use it. With no birth control, it is about 85 in 100. A new kind may not protect you right away, so ask if you need condoms for the first 7 days.",
     kinds: [
-      { name: "Combined pill, patch or ring", med: "Estrogen and progestin", img: "bc/pills", alt: "Drawing of an open round pill pack with numbered days.", cap: "One kind of pill pack. Packs look different.", has: "Estrogen and progestin.", help: "Cramps, endo pain, heavy bleeding, irregular bleeding, acne, extra hair and PMS.", harm: "Bleeding between periods is common in the first few months. Some people get nausea, headaches, sore breasts or mood changes. If your mood drops, tell someone and call the doctor.", not: ["You have had a blood clot or a meningioma", "You get migraine with aura", "For the patch: your BMI is 30 or more", "For pills with drospirenone: you have kidney or adrenal problems"], serious: ["Blood clots. In a year, about 1 in 10,000 teens gets one without it, and 3 to 4 in 10,000 with it.", "The clot risk is higher with some kinds. In a large UK study, pills with desogestrel added about twice as many clots as pills with levonorgestrel. It may also be higher with drospirenone pills and with the patch.", "Stroke. This is rare. In a large Danish study it happened to about 2 in 10,000 women a year who used no hormones, and about 4 in 10,000 who took combined pills. High blood pressure and smoking raise the risk.", "Meningioma, a tumor in the lining around the brain. It is usually not cancer. The ring and pills with desogestrel add a very small risk after more than a year of use, about 1 more case for every 67,300 women. Europe and the UK added this warning in 2026, so a US leaflet may not have it yet.", "Do not stop on your own. Ask your doctor first."], preg: "About 7 in 100" },
-      { name: "Progestin-only pill", med: "Progestin only", has: "Progestin.", help: "Cramps and endo pain. It can be used by people who should not take estrogen.", harm: "Bleeding that is lighter, irregular or stops. Some people get acne or mood changes. If your mood drops, tell someone and call the doctor.", serious: ["Stroke is rare, but a large Danish study in 2025 found a small added risk with this kind too.", "For pills with a progestin called desogestrel, there is a very small added risk of meningioma after more than a year of use. This is a tumor in the lining around the brain. It is usually not cancer.", "It is about 1 more case for every 67,300 women who use them. People who have had a meningioma should not use them.", "Progestin-only pills sold in the US use other progestins.", "If yours has desogestrel in it, do not stop on your own. Ask your doctor first."], preg: "About 7 in 100" },
-      { name: "Implant", med: "Progestin only", has: "A small rod under the skin of your arm that lets out progestin.", help: "Cramps and endo pain.", harm: "Bleeding at odd times, acne, and low mood in some people. If your mood drops, tell someone and call the doctor.", serious: ["If you cannot feel the rod under your skin, call the doctor right away and use condoms until they check. In rare cases it has moved, even to the lungs.", "Stroke is rare, but a large Danish study in 2025 found a small added risk with this kind too.", "There is a very small added risk of meningioma after more than a year of use. This is a tumor in the lining around the brain. It is usually not cancer.", "It is about 1 more case for every 67,300 women who use it. People who have had a meningioma should not use it.", "Drug agencies in Europe and the UK added this warning in 2026, so a US leaflet may not have it yet.", "If you use the implant, talk to your doctor before you have it taken out."], preg: "Fewer than 1 in 100" },
-      { name: "Shot", med: "Progestin only. Depo, DMPA", has: "Progestin, as a shot about every 3 months.", help: "Cramps, endo pain and heavy bleeding. Periods often stop: up to 68 in 100 people had none after 2 years.", harm: "Bleeding at odd times, weight gain in some teens, and low mood in some people. If your mood drops, tell someone and call the doctor. It can take longer to get pregnant after stopping, but you can also get pregnant soon after a late or missed shot.", serious: ["Bones can get thinner, more so the longer you use it. The US label warns about use for more than 2 years.", "In one small study of girls aged 12 to 18, bone came back after stopping in those who used it for 2 years or less. In those who used it longer, hip bone had still not fully come back years later.", "A UK study found more broken bones in women who used the shot, but could not say if the shot was the reason.", "A tumor called meningioma, which is usually not cancer, was also found more often in women who used it, most of all after 2 years or more. It is about 1 more case for every 3,300 women who use it. People who have had a meningioma should not use it.", "You can choose to stop. Talk to the doctor before you skip a shot, so you have another plan for pain or for pregnancy."], preg: "About 4 in 100" },
-      { name: "Hormonal IUD", med: "Progestin only. LNG-IUD", img: "bc/iud", alt: "Drawing of a uterus cut open with a small T-shaped IUD inside. Its strings hang down through the cervix into the vagina.", cap: "Where an IUD sits. Each brand looks a little different.", has: "A small T-shaped piece a doctor puts in the uterus. It lets out progestin.", help: "Cramps, endo pain and heavy bleeding.", harm: "Bleeding at odd times at first, belly pain, acne, headaches, sore breasts and mood changes. If your mood drops, tell someone and call the doctor. Ask about pain relief before it is put in.", serious: ["It can come out, sometimes without you noticing. Then it no longer prevents pregnancy. In a large US study this happened to about 19 in 100 teens and 9 in 100 older women within 3 years.", "It can go through the wall of the uterus, most often while it is being put in. This happens to about 1 in 1,000 women. Taking it out may need surgery.", "An infection (PID) can happen, most often in the first month. Call the doctor right away if you have very bad pain or a fever in the first days.", "Pregnancy with an IUD is very unlikely. If it happens, it may be outside the uterus, and that is an emergency. Call right away if you could be pregnant.", "Also call if you have belly pain, pain during sex, unusual discharge or very heavy bleeding. If you cannot feel the strings, use condoms until a doctor checks."], preg: "Fewer than 1 in 100" },
-      { name: "Copper IUD", med: "No hormones", img: "bc/iud", alt: "Drawing of a uterus cut open with a small T-shaped IUD inside. Its strings hang down through the cervix into the vagina.", cap: "Where an IUD sits. Each brand looks a little different.", has: "A small T-shaped piece with copper that a doctor puts in the uterus.", help: "It prevents pregnancy without hormones. It does not treat period problems.", harm: "Heavier bleeding and stronger cramps. Ask about pain relief before it is put in.", serious: ["It can come out, sometimes without you noticing. Then it no longer prevents pregnancy. In a large US study this happened to about 19 in 100 teens and 9 in 100 older women within 3 years.", "It can go through the wall of the uterus, most often while it is being put in. In studies this happened to about 2 in 1,000 women. Taking it out may need surgery.", "An infection (PID) can happen after it is put in. Call the doctor right away if you have very bad pain or a fever in the first days.", "Pregnancy with an IUD is very unlikely. If it happens, it may be outside the uterus, and that is an emergency. Call right away if you could be pregnant.", "Also call if you have belly pain, pain during sex, unusual discharge or very heavy bleeding. If you cannot feel the strings, use condoms until a doctor checks."], preg: "Fewer than 1 in 100" },
-      { name: "Condoms", med: "No hormones", has: "A thin cover used during sex.", help: "They help prevent HIV and other infections. Most other kinds do not.", harm: "They do not treat pain or bleeding.", preg: "About 13 in 100" }
+      { name: "Combined pill, patch or ring", med: "Estrogen and progestin", img: "bc/pills", alt: "Drawing of an open round pill pack with numbered days.", cap: "One kind of pill pack. Packs look different.", has: "Estrogen and progestin.", how: "It stops your ovaries from letting out an egg. It also keeps the lining of the uterus thin, so periods are lighter and hurt less.", day: "A pill at the same time every day, a patch you change once a week, or a ring that stays in the vagina for 3 weeks. Most people then have a week off and bleed. You can ask about skipping that week.", help: "Cramps, endo pain, heavy bleeding, irregular bleeding, acne, extra hair and PMS.", harm: "Bleeding between periods is common in the first few months. Some people get nausea, headaches, sore breasts or mood changes. If your mood drops, tell someone and call the doctor.", not: ["You have had a blood clot or a meningioma", "You get migraine with aura", "For the patch: your BMI is 30 or more", "For pills with drospirenone: you have kidney or adrenal problems"], serious: ["Blood clots. In a year, about 1 in 10,000 teens gets one without it, and 3 to 4 in 10,000 with it.", "The clot risk is higher with some kinds. In a large UK study, pills with desogestrel added about twice as many clots as pills with levonorgestrel. It may also be higher with drospirenone pills and with the patch.", "Stroke. This is rare. In a large Danish study it happened to about 2 in 10,000 women a year who used no hormones, and about 4 in 10,000 who took combined pills. High blood pressure and smoking raise the risk.", "Meningioma, a tumor in the lining around the brain. It is usually not cancer. The ring and pills with desogestrel add a very small risk after more than a year of use, about 1 more case for every 67,300 women. Europe and the UK added this warning in 2026, so a US leaflet may not have it yet.", "Do not stop on your own. Ask your doctor first."], preg: "About 7 in 100" },
+      { name: "Progestin-only pill", med: "Progestin only", has: "Progestin.", how: "It makes the mucus in the cervix hard for sperm to get through. Some kinds also stop your ovaries from letting out an egg.", day: "A pill at the same time every day, with no week off. Some kinds only work if you take them within 3 hours of your usual time.", help: "Cramps and endo pain. It can be used by people who should not take estrogen.", harm: "Bleeding that is lighter, irregular or stops. Some people get acne or mood changes. If your mood drops, tell someone and call the doctor.", serious: ["Stroke is rare, but a large Danish study in 2025 found a small added risk with this kind too.", "For pills with a progestin called desogestrel, there is a very small added risk of meningioma after more than a year of use. This is a tumor in the lining around the brain. It is usually not cancer.", "It is about 1 more case for every 67,300 women who use them. People who have had a meningioma should not use them.", "Progestin-only pills sold in the US use other progestins.", "If yours has desogestrel in it, do not stop on your own. Ask your doctor first."], preg: "About 7 in 100" },
+      { name: "Implant", med: "Progestin only", has: "A small rod under the skin of your arm that lets out progestin.", how: "It stops your ovaries from letting out an egg.", day: "A doctor puts it in and takes it out. It lasts up to 5 years.", help: "Cramps and endo pain.", harm: "Bleeding at odd times, acne, and low mood in some people. If your mood drops, tell someone and call the doctor.", serious: ["If you cannot feel the rod under your skin, call the doctor right away and use condoms until they check. In rare cases it has moved, even to the lungs.", "Stroke is rare, but a large Danish study in 2025 found a small added risk with this kind too.", "There is a very small added risk of meningioma after more than a year of use. This is a tumor in the lining around the brain. It is usually not cancer.", "It is about 1 more case for every 67,300 women who use it. People who have had a meningioma should not use it.", "Drug agencies in Europe and the UK added this warning in 2026, so a US leaflet may not have it yet.", "If you use the implant, talk to your doctor before you have it taken out."], preg: "Fewer than 1 in 100" },
+      { name: "Shot", med: "Progestin only. Depo, DMPA", has: "Progestin, as a shot about every 3 months.", how: "It stops your ovaries from letting out an egg.", day: "You need the next shot about every 3 months. Set a reminder, because a late one may not keep you from getting pregnant.", help: "Cramps, endo pain and heavy bleeding. Periods often stop: up to 68 in 100 people had none after 2 years.", harm: "Bleeding at odd times, weight gain in some teens, and low mood in some people. If your mood drops, tell someone and call the doctor. It can take longer to get pregnant after stopping, but you can also get pregnant soon after a late or missed shot.", serious: ["Bones can get thinner, more so the longer you use it. The US label warns about use for more than 2 years.", "In one small study of girls aged 12 to 18, bone came back after stopping in those who used it for 2 years or less. In those who used it longer, hip bone had still not fully come back years later.", "A UK study found more broken bones in women who used the shot, but could not say if the shot was the reason.", "A tumor called meningioma, which is usually not cancer, was also found more often in women who used it, most of all after 2 years or more. It is about 1 more case for every 3,300 women who use it. People who have had a meningioma should not use it.", "You can choose to stop. Talk to the doctor before you skip a shot, so you have another plan for pain or for pregnancy."], preg: "About 4 in 100" },
+      { name: "Hormonal IUD", med: "Progestin only. LNG-IUD", img: "bc/iud", alt: "Drawing of a uterus cut open with a small T-shaped IUD inside. Its strings hang down through the cervix into the vagina.", cap: "Where an IUD sits. Each brand looks a little different.", has: "A small T-shaped piece a doctor puts in the uterus. It lets out progestin.", how: "It thickens the mucus in the cervix, so sperm cannot get through. It also thins the lining of the uterus, so periods are lighter.", day: "A doctor puts it in. It lasts 3 to 8 years, depending on the kind.", help: "Cramps, endo pain and heavy bleeding.", harm: "Bleeding at odd times at first, belly pain, acne, headaches, sore breasts and mood changes. If your mood drops, tell someone and call the doctor. Ask about pain relief before it is put in.", serious: ["It can come out, sometimes without you noticing. Then it no longer prevents pregnancy. In a large US study this happened to about 19 in 100 teens and 9 in 100 older women within 3 years.", "It can go through the wall of the uterus, most often while it is being put in. This happens to about 1 in 1,000 women. Taking it out may need surgery.", "An infection (PID) can happen, most often in the first month. Call the doctor right away if you have very bad pain or a fever in the first days.", "Pregnancy with an IUD is very unlikely. If it happens, it may be outside the uterus, and that is an emergency. Call right away if you could be pregnant.", "Also call if you have belly pain, pain during sex, unusual discharge or very heavy bleeding. If you cannot feel the strings, use condoms until a doctor checks."], preg: "Fewer than 1 in 100" },
+      { name: "Copper IUD", med: "No hormones", img: "bc/iud", alt: "Drawing of a uterus cut open with a small T-shaped IUD inside. Its strings hang down through the cervix into the vagina.", cap: "Where an IUD sits. Each brand looks a little different.", has: "A small T-shaped piece with copper that a doctor puts in the uterus.", how: "Copper stops sperm from reaching the egg.", day: "A doctor puts it in. It lasts up to 10 years.", help: "It prevents pregnancy without hormones. It does not treat period problems.", harm: "Heavier bleeding and stronger cramps. Ask about pain relief before it is put in.", serious: ["It can come out, sometimes without you noticing. Then it no longer prevents pregnancy. In a large US study this happened to about 19 in 100 teens and 9 in 100 older women within 3 years.", "It can go through the wall of the uterus, most often while it is being put in. In studies this happened to about 2 in 1,000 women. Taking it out may need surgery.", "An infection (PID) can happen after it is put in. Call the doctor right away if you have very bad pain or a fever in the first days.", "Pregnancy with an IUD is very unlikely. If it happens, it may be outside the uterus, and that is an emergency. Call right away if you could be pregnant.", "Also call if you have belly pain, pain during sex, unusual discharge or very heavy bleeding. If you cannot feel the strings, use condoms until a doctor checks."], preg: "Fewer than 1 in 100" },
+      { name: "Condoms", med: "No hormones", has: "A thin cover used during sex.", how: "It blocks sperm and lowers the chance of an STI. Some STIs, like herpes, can spread from skin it does not cover.", day: "Use a new one every time.", help: "They help prevent HIV and other infections. None of the other kinds here do.", harm: "They do not treat pain or bleeding.", preg: "About 13 in 100" }
     ],
     ec: "There is also emergency birth control. It works best as soon as possible, and can be used up to 3 to 5 days after sex, depending on the kind. In the US, one kind is sold at pharmacies without a prescription. A pharmacist can explain it.",
     clot: { heading: "When to get help right away", lines: ["Pain and swelling in one leg", "Chest pain or trouble breathing", "A sudden, very bad headache", "Sudden trouble seeing or speaking, a drooping face, or weakness or numbness on one side. These can be signs of a stroke", "Very bad belly pain, or belly pain with a fever, if you have an IUD", "Feeling hopeless, or thinking about hurting yourself. In the US you can also call or text 988"], urgent: "Call 911 in the US, or your local emergency number. Tell them which birth control you use." },
@@ -2030,8 +2220,7 @@ window.CONTENT = {
         "Changes in hormones may play a part. For some people, the pain started with a hormone change, like starting birth control pills, having a baby, or menopause.",
         "Most studies looked at combined pills, which have estrogen and progestin. Less is known about other kinds.",
         "One idea: combined pills lower the testosterone your body can use, and glands at the opening of the vagina rely on it.",
-        "Some studies found vulva pain was more common in people who took the pill, more so if they started before age 16.",
-        "One study found the risk looked higher with pills lower in estrogen and stronger in progestin.",
+        "One study from 2002 found vulva pain was more common in people who took the pill, more so if they started before age 16. The risk looked higher with pills lower in estrogen and stronger in progestin.",
         "But a study that followed more than 900 women found no link.",
         "So doctors are still studying this. No pill has been proven to be the \"wrong\" one.",
         "In a small study of 50 women whose pain began on the combined pill, stopping it and using a hormone cream on the area lowered the pain. More research is needed."
@@ -2040,16 +2229,34 @@ window.CONTENT = {
     },
     helps: {
       heading: "What can help",
-      lines: [
-        "Gentle care: loose cotton underwear, mild soap or just water, and no perfumed products on the vulva",
-        "Pads instead of tampons during your period",
-        "Physical therapy for the pelvic floor muscles",
-        "A talking therapy called CBT, which lowered pain in studies",
-        "A numbing cream, or medicines for nerve pain",
-        "Ordinary pain pills like ibuprofen have not been shown to help.",
-        "What works is different for each person. It can take a few tries."
+      lines: ["What works is different for each person. It can take a few tries and a few months.", "Ordinary pain pills like ibuprofen have not been shown to help."],
+      cards: [
+        { name: "Gentle care", med: "Things you can start today",
+          how: "It takes away things that can make sore skin worse.",
+          help: "Loose cotton underwear, just water or mild soap, no perfumed products on the vulva, and pads instead of tampons during your period.",
+          day: "Loose pants and breaks from sitting can make school days easier." },
+        { name: "Physical therapy", med: "For the pelvic floor muscles",
+          how: "A therapist helps tight muscles around the vagina relax.",
+          help: "In one trial of women with pain at the opening of the vagina, about 8 in 10 felt much better after it, compared with about 4 in 10 who used a numbing cream.",
+          watch: "The therapist may ask to check the muscles inside. You can say no, and you can stop at any time." },
+        { name: "Talking therapy", med: "Cognitive behavioral therapy, or CBT",
+          how: "It teaches you ways to handle pain and worry. It does not mean the pain is in your head.",
+          help: "It lowered pain in studies." },
+        { name: "Numbing cream", med: "Lidocaine",
+          how: "It numbs the skin for a while.",
+          help: "It helps some people. In one trial it did no better than a cream with no medicine in it.",
+          watch: "Use it the way your doctor shows you." },
+        { name: "Medicines for nerve pain", med: "Such as amitriptyline or gabapentin",
+          how: "They quiet nerves that send too many pain messages.",
+          help: "They help some people, but there are few good studies. In one trial, gabapentin pills did no better than dummy pills.",
+          watch: ["They can make you sleepy or dizzy.", "The US labels warn that both can bring on thoughts of suicide. If your mood drops, tell someone and call the doctor right away. If you feel hopeless or think about hurting yourself, call or text 988 in the US.", "Do not stop them suddenly. Ask your doctor how."] },
+        { name: "Surgery", med: "Only when nothing else has helped",
+          how: "A surgeon takes out a small piece of the painful skin.",
+          help: "It is only for pain in one place, at the opening of the vagina. In studies it helped 60 to 90 in 100 women.",
+          watch: "Healing takes time, and it does not help everyone. Ask about the risks before you decide." }
       ]
     },
+    wait: { heading: "If you wait", lines: ["It often gets better. In a study of 239 women who had it, about half got better and stayed better. About 4 in 10 got better and then it came back. About 1 in 10 had it during the whole study.", "You do not have to wait and see. You can ask for treatment now."] },
     todo: {
       heading: "What you can do",
       items: [
@@ -2127,7 +2334,7 @@ window.CONTENT = {
       lines: [
         "The vagina tightens up on its own when something goes in, like a tampon.",
         "Things linked to it include worry or fear about sex, a painful or frightening experience before (including abuse), and a painful condition like thrush (a yeast infection).",
-        "It can be treated. Options include relaxation, pelvic floor exercises, talking therapy, and small tampon-shaped trainers used a little at a time."
+        "It can be treated. Options include relaxation, pelvic floor exercises, talking therapy, and small tampon-shaped trainers used a little at a time. A trained therapist usually shows you how to start, and then you practice at home."
       ]
     },
     endo: {
@@ -2139,6 +2346,15 @@ window.CONTENT = {
         "Pain with sex can affect how you feel and your relationships. That is worth telling a doctor too."
       ]
     },
+    treat: { heading: "How it is treated", lines: ["It depends on the cause, so finding the cause comes first."],
+      list: [
+        { name: "An infection", line: "Medicine can clear up most of them. Your partner may need treatment too." },
+        { name: "Endo", line: "Treating the endo can help. Hormone medicines are the usual first step." },
+        { name: "Vulva pain", line: "Gentle care, physical therapy and other treatments. The Vulva pain page explains them." },
+        { name: "Tight muscles", line: "Therapy and exercises. In a review of studies, about 8 in 10 people got better." },
+        { name: "Dryness", line: "A water-based lubricant can help. Oil and petroleum jelly can make a condom break." }
+      ] },
+    wait: { heading: "If you wait", lines: ["Some causes, like an infection, can do harm if they are not treated.", "You do not have to put up with the pain to see if it goes away."] },
     todo: {
       heading: "What you can do",
       items: [
@@ -2192,6 +2408,14 @@ window.CONTENT = {
       ]
     },
     // Added 28 Dec 2026. PEP: CDC. Emergency birth control: ACOG.
+    treat: { heading: "How STIs are treated",
+      list: [
+        { name: "Chlamydia and gonorrhea", line: "Antibiotics can cure them. Finish all of the medicine, even if you feel better." },
+        { name: "After treatment for chlamydia or gonorrhea", line: "Your partner needs treatment too. After a one-dose medicine, wait 7 days before you have sex. With pills, wait until you have both finished them and any signs are gone. Get tested again about 3 months later, because it is easy to catch it again." },
+        { name: "Herpes and HIV", line: "Medicine cannot cure them, but it can keep them under control." },
+        { name: "HPV", line: "Your body usually clears it within a year or two. The vaccine helps prevent it." }
+      ] },
+    wait: { heading: "If an STI is not treated", lines: ["Chlamydia can spread and turn into PID. That happens to about 10 to 15 in 100 women who do not get treated.", "You can pass an STI on without knowing you have it."] },
     fast: {
       heading: "If a condom broke or was not used",
       lines: [
