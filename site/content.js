@@ -151,6 +151,7 @@ window.CONTENT = {
       { "cite": "MedlinePlus, US National Library of Medicine. Evaluating health information (26 Feb 2024).", "url": "https://medlineplus.gov/evaluatinghealthinformation.html", "supports": "Check who runs a site, who pays for it and whether it sells something." }
     ],
     "painPage": [
+      { "cite": "NHS (UK). Period pain (reviewed 18 March 2026).", "url": "https://www.nhs.uk/symptoms/period-pain/", "supports": "Use a heat pad or hot water bottle wrapped in a towel on your belly." },
       { "cite": "US label for ibuprofen, sold without a prescription (DailyMed, Apr 2026).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00653b7c-7099-487e-9a01-e89781c21323", "supports": "Stomach bleeding and allergic reactions, the signs to stop, who should not take it, who should ask a doctor first, and not taking two medicines of this kind together." },
       { "cite": "US label for acetaminophen, sold without a prescription (DailyMed, Jan 2026).", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0005aafa-08f8-4990-a54d-cc097195708f", "supports": "It can be used for period cramps. Too much, or two medicines that both have it, can cause severe liver damage." },
       { "cite": "American College of Obstetricians and Gynecologists (2019). Committee Opinion No. 783: Adnexal Torsion in Adolescents. Obstet Gynecol.", "url": "https://pubmed.ncbi.nlm.nih.gov/31348225/", "supports": "A twisted ovary causes sudden belly pain that can come and go, with nausea and vomiting." },
@@ -252,13 +253,15 @@ window.CONTENT = {
       { "cite": "NHS (UK). MRI scan (reviewed 11 Sep 2025).", "url": "https://www.nhs.uk/tests-and-treatments/mri-scan/", "supports": "It takes 15 minutes to 1 hour and it is loud. Tell them about metal, or if small spaces scare you." },
       { "cite": "NHS (UK). CT scan (reviewed 8 Nov 2023).", "url": "https://www.nhs.uk/tests-and-treatments/ct-scan/", "supports": "A large ring moves around you and uses X-rays. It takes 10 to 20 minutes." },
       { "cite": "NHS (UK). X-ray (reviewed 4 Feb 2026).", "url": "https://www.nhs.uk/tests-and-treatments/x-ray/", "supports": "You keep still for a few seconds while the picture is taken." },
-      { "cite": "NHS (UK). Laparoscopy (reviewed 20 Dec 2023).", "url": "https://www.nhs.uk/tests-and-treatments/laparoscopy/", "supports": "You are asleep. The first cut is near the belly button. If it is only to look, it takes 30 to 60 minutes and up to 10 days to recover. Your shoulder can hurt after." },
+      { "cite": "NHS (UK). Laparoscopy (reviewed 20 Dec 2023).", "url": "https://www.nhs.uk/tests-and-treatments/laparoscopy/", "supports": "You are asleep. The first cut is near the belly button. If it is only to look, it takes 30 to 60 minutes and up to 10 days to recover. Your shoulder can hurt after. It also lists the signs that mean get help after the surgery." },
       { "cite": "NHS (UK). Hysteroscopy (reviewed 18 Jan 2024).", "url": "https://www.nhs.uk/tests-and-treatments/hysteroscopy/", "supports": "A camera goes through the vagina and cervix. It takes 10 to 15 minutes, it can hurt, and you can ask to stop." },
       { "cite": "NHS (UK). Colonoscopy (reviewed 29 Sep 2026).", "url": "https://www.nhs.uk/tests-and-treatments/colonoscopy/", "supports": "You take laxatives first. It takes 30 to 45 minutes, and you can have medicine to relax." },
       { "cite": "NHS (UK). Gastroscopy (reviewed 13 Aug 2026).", "url": "https://www.nhs.uk/tests-and-treatments/gastroscopy/", "supports": "A camera goes in through the mouth. You can have a numbing spray or medicine to relax." },
       { "cite": "NHS (UK). Cystoscopy: how it is done (reviewed 29 Jan 2024).", "url": "https://www.nhs.uk/tests-and-treatments/cystoscopy/how-its-done/", "supports": "A camera goes in through the opening you pee from, with numbing gel or while you are asleep." },
       { "cite": "Policriti MA et al. (2026). Ultrasound modalities and age-specific normative findings in pediatric and adolescent gynecology (2026). Front Reprod Health.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13682351/", "supports": "Ultrasound over the belly comes first at every age. Internal ultrasound in teens is only for some, and only with their agreement." },
-      { "cite": "Becker CM et al. (2022). ESHRE guideline: endometriosis. Hum Reprod Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/", "supports": "Use ultrasound or MRI, a normal scan does not rule out endo, no blood test finds endo, and laparoscopy is for when scans are normal or treatment has not worked." },
+      { "cite": "Becker CM et al. (2022). ESHRE guideline: endometriosis. Hum Reprod Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/", "supports": "Use ultrasound or MRI, a normal scan does not rule out endo, do not use a blood test to find endo, and laparoscopy is for when scans are normal or treatment has not worked." },
+      { "cite": "American College of Obstetricians and Gynecologists (2026). Clinical Practice Guideline No. 11: Diagnosis of Endometriosis.", "url": "https://www.acog.org/clinical/guidance/clinical-practice-guideline/2026/03/diagnosis-of-endometriosis/", "supports": "The US guideline. It says not to use blood or other lab markers to find endo." },
+      { "cite": "University of Cincinnati (30 Sep 2026). Do endometriosis tests really work?", "url": "https://www.uc.edu/news/articles/2026/09/do-endometriosis-tests-really-work.html", "supports": "Companies sell tests for endo that need no surgery. The FDA has not approved any of them, and the studies so far are small." },
       { "cite": "As-Sanie S et al. (2025). Endometriosis: A Review. JAMA.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13498397/", "supports": "Ultrasound finds endometriomas well, deep endo less well, and surface endo poorly." },
       { "cite": "Condous G et al. (2024). Non-invasive imaging techniques for diagnosis of pelvic deep endometriosis. Hum Reprod Open.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11134890/", "supports": "Ultrasound and MRI are the main scans for deep endo. CT is used less." },
       { "cite": "Dixit R et al. (2025). Mullerian anomalies: revisiting imaging and classification. Insights Imaging.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11832971/", "supports": "MRI is the best scan for differences you are born with." },
@@ -356,6 +359,7 @@ window.CONTENT = {
       { "cite": "Burghaus S et al. (2026). Diagnosis and Therapy of Endometriosis: guideline of the German, Austrian and Swiss societies (DGGG, OEGGG, SGGG). Geburtshilfe Frauenheilkd.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12893799/", "supports": "For teens who may have endo, medicine comes first. Keyhole surgery is for pain that medicine does not help." }
     ],
     "born": [
+      { "cite": "Boston Children's Hospital, Center for Young Women's Health. Period products (updated 11 Aug 2022).", "url": "https://youngwomenshealth.org/guides/period-products/", "supports": "If a tampon will not go in after several tries, see a doctor or nurse. Feeling tense, the angle or a very small opening can be the reason." },
       { "cite": "CDC (2024). US Medical Eligibility Criteria for Contraceptive Use, summary table.", "url": "https://www.cdc.gov/contraception/hcp/usmec/summary-contraceptive.html", "supports": "An IUD should not be used when the space inside the uterus has a different shape." },
       {
         "cite": "Dixit R et al. (2025). Mullerian anomalies: revisiting imaging and classification. Insights Imaging.",
@@ -1369,7 +1373,7 @@ window.CONTENT = {
     pickAsk: "Tap one. Nothing you tap is saved.",
     pickLabels: { first: "Often first", next: "Sometimes next", miss: "Good to know" },
     conditions: [
-      { id: "endo", label: "Endo", first: "Talking about your symptoms, then an ultrasound.", next: "MRI if deep endo is possible or the ultrasound is not clear. Laparoscopy if scans are normal or treatment has not worked.", miss: "Scans often miss surface endo. No blood test can find endo." },
+      { id: "endo", label: "Endo", first: "Talking about your symptoms, then an ultrasound.", next: "MRI if deep endo is possible or the ultrasound is not clear. Laparoscopy if scans are normal or treatment has not worked.", miss: "Scans often miss surface endo. Some companies sell blood tests for endo, but they can be wrong." },
       { id: "adeno", label: "Adenomyosis", first: "Ultrasound.", next: "MRI.", miss: "It can be there along with endo." },
       { id: "fibroids", label: "Fibroids", first: "Ultrasound.", next: "MRI is the most accurate scan. Hysteroscopy for ones inside the uterus.", miss: "Fibroids are growths of muscle in the uterus." },
       { id: "pmos", label: "PMOS (PCOS)", first: "Your period dates, a look at skin and hair, and blood tests.", next: "More blood tests to rule out other causes.", miss: "Ultrasound is not recommended for finding PMOS until 8 years after your first period." },
@@ -1397,7 +1401,7 @@ window.CONTENT = {
         { name: "Colposcopy", med: "A closer look at the cervix", how: "A speculum gently opens the vagina, like in a Pap test. The doctor then looks at the cervix through a magnifier that stays outside the body. It takes 15 to 20 minutes.", feel: "Like a Pap test, and a bit longer.", xray: "No", asleep: "No", good: "Checking the cervix after an abnormal screening test.", miss: "Endo. It is not a test for period pain." }
       ]},
       { heading: "Other tests", intro: "", items: [
-        { name: "Blood tests", how: "A small sample from your arm.", feel: "A quick pinch.", xray: "No", asleep: "No", good: "Anemia, bleeding disorders, hormones, thyroid.", miss: "Endo. No blood test can find it." },
+        { name: "Blood tests", how: "A small sample from your arm.", feel: "A quick pinch.", xray: "No", asleep: "No", good: "Anemia, bleeding disorders, hormones, thyroid.", miss: "Endo. Some companies sell a blood test for it, but it can be wrong. Doctors' groups in the US and Europe say not to use one to find endo." },
         { name: "Urine test", how: "You pee in a cup.", feel: "Nothing hurts.", xray: "No", asleep: "No", good: "Infection, pregnancy.", miss: "Endo." },
         { name: "Pelvic exam", how: "A doctor looks at and may feel inside the vagina.", feel: "You can say no, ask for a woman doctor, or bring someone. Many teens do not need one.", xray: "No", asleep: "No", good: "Sometimes finds tender spots or lumps.", miss: "A normal exam does not rule out endo." },
         { name: "Biopsy", how: "A tiny piece of tissue is looked at under a microscope.", feel: "Usually done during another procedure.", xray: "No", asleep: "Depends", good: "Saying for sure what a spot is.", miss: "Places that were not sampled." }
@@ -2332,7 +2336,7 @@ window.CONTENT = {
         "For cramps, heat and pain medicines like ibuprofen have been tested and can help."
       ]
     },
-    sexMore: "Myths about sex are at the end of these two pages. They open after a short note.",
+    sexMore: "There are more myths about sex in the practice cards on these two pages. The pages open after a short note.",
     credit: "Old ad: trade card for Lydia E. Pinkham's Vegetable Compound, about 1870 to 1900. Boston Public Library, public domain, cropped.",
     creditLinks: [
       { label: "Old ad", url: "https://commons.wikimedia.org/wiki/File:Lydia_E._Pinkhams_cures_and_claims.jpg" }
@@ -2520,107 +2524,213 @@ window.CONTENT = {
     stories: []
   },
 
-  // Myth or fact questions at the end of each topic page. Each answer repeats
-  // a line that is already on that page, so it rests on the same sources. Three
-  // do not, and their sources are in that page's list: the exam and the tampon
-  // question on sexpain:, and washing after sex on sti:.
-  // "is" must be exactly "Fact" or "Myth".
-  check: {
-    heading: "Check what you learned",
-    intro: "Myth or fact? Tap one. Nothing you tap is saved.",
-    fact: "Fact",
-    myth: "Myth",
-    right: "Yes.",
-    wrong: "Not quite.",
-    itIs: { Fact: "This is a fact.", Myth: "This is a myth." },
-    score: "right so far",
+  // Practice rounds, five cards for each topic, added 28 Dec 2026. They took the place of "Check what you learned".
+  // Every fact here is also on the site, most of them on that topic's own page, where its sources are listed. Change both
+  // together. A few are not in a page's text, and their sources are in that page's list: a towel around a heating pad on
+  // pain (NHS), why a tampon will not go in on born (Boston Children's), when to call after keyhole surgery on tests (NHS,
+  // Laparoscopy), the exam and the tampon card on sexpain, washing after sex on sti, and hidden medicines on myths (FDA).
+  // Every "fine" card says when to tell a doctor (tell), and every "check" card says when to go right away (go).
+  // kind: "sort" (is: fine, check or now), "fact" (is: Fact or Myth) or "story" (a made-up person; best: the right choice, counted from 0).
+  // soft: a short note for one wrong pick. note: the same for a story's choices. line: words to use with a doctor.
+  learn: {
+    link: "Practice",
+    title: "Practice:",
+    panel: { heading: "Try 5 quick cards", lines: ["Can you tell what is fine and what needs a check? Every card tells you why.", "Nothing you tap is saved."], start: "Start" },
+    tags: { sort: "Fine, check, or now?", story: "Made-up story", fact: "Myth or fact?" },
+    sort: [{ id: "fine", label: "Usually fine" }, { id: "check", label: "Get it checked", sub: "Make a doctor's appointment" }, { id: "now", label: "Get help right away", sub: "Emergency room or urgent care" }],
+    fact: [{ id: "Myth", label: "Myth" }, { id: "Fact", label: "Fact" }],
+    heads: { fine: "This is usually fine.", check: "This is worth getting checked.", now: "Get help right away.", Fact: "It is a fact.", Myth: "It is a myth." },
+    soft: { "fine:now": "You do not need an emergency room for this one.", "check:now": "You can make an appointment for this one.", "now:check": "Do not wait for an appointment with this one." },
+    tell: "Tell a doctor if", go: "Get help right away if",
+    yes: ["Yes.", "That is right.", "You got it."],
+    ok: "It is always OK to ask.",
+    no: "Not quite.",
+    picked: "You picked this",
+    of: "of",
+    finish: "See how it went",
+    redo: "One more look",
+    redoDone: "That is all of them.",
+    done: "You finished",
+    knew: "You knew",
+    knewAll: "You knew all",
+    firstTry: "on the first try.",
+    keep: "To remember",
+    over: "Go over the",
+    missed: "you missed",
+    over1: "Go over the one you missed",
+    nextTopic: "Next:",
+    again: "Start again",
+    back: "Back to",
     topics: {
-      pain: [
-        { say: "Bad period pain is just part of having periods.", is: "Myth", why: "Some cramping is common. Pain that keeps you from school, sleep or things you enjoy should be checked." },
-        { say: "Heat can work about as well as ibuprofen for cramps.", is: "Fact", why: "In two trials, heat worked about as well as ibuprofen." },
-        { say: "If treatment has not helped after 3 months, it is time to go back to the doctor.", is: "Fact", why: "They should try something else or look for another cause. In teens, the cause they find most is endo." }
-      ],
-      periods: [
-        { say: "Gaps between periods are common in the first year.", is: "Fact", why: "In the first year, gaps are common. Tell a doctor if you go more than 3 months without one." },
-        { say: "Periods only stop from stress or sport if you have an eating disorder.", is: "Myth", why: "It can happen even if you look healthy. You do not have to have an eating disorder." },
-        { say: "No period by 15 is a reason to see a doctor.", is: "Fact", why: "See a doctor if you are 15, or if it has been 3 years since your breasts started to grow." }
-      ],
-      endo: [
-        { say: "The more endo someone has, the more pain they have.", is: "Myth", why: "The amount of endo does not tell you how much pain someone has." },
-        { say: "A normal scan means you do not have endo.", is: "Myth", why: "A scan can look normal even when you have endo." },
-        { say: "Endo can cause adhesions even if you have never had surgery.", is: "Fact", why: "Adhesions are bands that join parts that should move freely. Endo can cause them." }
-      ],
-      gut: [
-        { say: "If a colonoscopy looks normal, there is no endo on the bowel.", is: "Myth", why: "Bowel endo usually starts on the outside of the bowel, so a colonoscopy can look normal." },
-        { say: "You can have IBS and endo at the same time.", is: "Fact", why: "People with endo are about 3 times more likely to have IBS, and you can have both." },
-        { say: "Shoulder pain around your period can come from endo on the diaphragm.", is: "Fact", why: "The nerve of the diaphragm connects to the shoulder, so pain can show up there. Endo on the diaphragm is rare." }
-      ],
-      born: [
-        { say: "Every uterus forms the same way.", is: "Myth", why: "About 5 or 6 in every 100 women have a uterus or vagina that formed differently." },
-        { say: "Belly pain every month with no period can mean period blood is blocked.", is: "Fact", why: "A wall across the vagina or a closed hymen can trap the blood. Tell a doctor." },
-        { say: "If tampons never work for you, it is worth telling a doctor.", is: "Fact", why: "A wall down the vagina can make a tampon hard to put in, or let you leak with one in." }
-      ],
-      pmos: [
-        { say: "PMOS means your ovaries are full of cysts.", is: "Myth", why: "The small round spaces are follicles, where eggs grow. Every ovary has them." },
-        { say: "In teens, an ultrasound is the way to find PMOS.", is: "Myth", why: "An ultrasound is not recommended for finding PMOS until 8 years after your first period." },
-        { say: "PMOS runs in families.", is: "Fact", why: "Tell a doctor if your mother or sister has it." }
-      ],
-      fibroids: [
-        { say: "Fibroids are cancer.", is: "Myth", why: "Fibroids are growths of muscle in the uterus. They are not cancer." },
-        { say: "Most people with fibroids notice nothing.", is: "Fact", why: "About 3 in 10 have symptoms." },
-        { say: "Fibroids are common in teens.", is: "Myth", why: "They are very rare in teens, and common in adult women." }
-      ],
-      adeno: [
-        { say: "Only older women get adenomyosis.", is: "Myth", why: "Doctors used to think so. Scans now show it in some teens too." },
-        { say: "You can have adenomyosis and endo at the same time.", is: "Fact", why: "About half of people with adenomyosis also have endo." },
-        { say: "Adenomyosis always causes symptoms.", is: "Myth", why: "About a third of people with it notice nothing." }
-      ],
-      hormones: [
-        { say: "A hormone blood test can show if you have endo.", is: "Myth", why: "A hormone blood test cannot show endo. Doctors use your story, a scan, and sometimes keyhole surgery." },
-        { say: "\"It's hormonal\" can mean many different things.", is: "Fact", why: "Different problems come from different hormones, so ask which one." },
-        { say: "It is fine to buy a hormone test or cream online before you ask a doctor.", is: "Myth", why: "Ask a doctor before you buy a hormone test, cream or supplement." }
-      ],
-      bc: [
-        { say: "Birth control is only for people who are having sex.", is: "Myth", why: "Doctors also use it for pain, heavy bleeding, acne and more." },
-        { say: "If one kind did not help, none will.", is: "Myth", why: "If one kind did not help or made you feel worse, others can be different." },
-        { say: "Condoms help prevent infections, and most other kinds do not.", is: "Fact", why: "Condoms help prevent HIV and other infections. Most other kinds do not." }
-      ],
-      tests: [
-        { say: "A blood test can find endo.", is: "Myth", why: "No blood test can find endo." },
-        { say: "A normal test result means the pain is not real.", is: "Myth", why: "No single test finds everything, and a normal result does not mean your pain is not real." },
-        { say: "You can say no to an exam inside your body.", is: "Fact", why: "You can say no, ask for a woman doctor, or bring someone. Many teens do not need one." }
-      ],
-      body: [
-        { say: "Pee and period blood come out of the same opening.", is: "Myth", why: "Period blood leaves through the vagina. Pee has its own small opening." },
-        { say: "A healthy cycle is always 28 days.", is: "Myth", why: "It can be shorter or longer. From 1 to 3 years after your first period, 21 to 45 days is usual." },
-        { say: "If there is no pregnancy, the lining of the uterus comes away as your period.", is: "Fact", why: "The lining gets thicker during the month. Then your hormones fall, and it comes away." }
-      ],
-      tss: [
-        { say: "Only tampons can cause TSS.", is: "Myth", why: "It has also happened with menstrual cups." },
-        { say: "It is fine to leave a tampon in for 10 hours while you sleep.", is: "Myth", why: "That is too long. The US limit is 8 hours, and France's health safety agency says 6. At night, use a pad." },
-        { say: "A sudden high fever while you have a tampon in means get help right away.", is: "Fact", why: "Take out the tampon or cup and get medical help. TSS is rare, but it is an emergency." }
-      ],
-      vulva: [
-        { say: "Pain in the vulva always means an infection.", is: "Myth", why: "The tests can be negative and the pain is still real. It can be vulvodynia." },
-        { say: "Perfumed products help a sore vulva.", is: "Myth", why: "Do not use perfumed products there. Use mild soap or just water." },
-        { say: "Vulvodynia can start in your teens.", is: "Fact", why: "It can start at any age. For some, it starts the first time they try a tampon." }
-      ],
-      sexpain: [
-        { say: "Pain during sex is something you just have to live with.", is: "Myth", why: "It often has a cause that can be treated. Tell a doctor where it hurts." },
-        { say: "A doctor can tell from an exam whether you have had sex.", is: "Myth", why: "No exam can show that. The World Health Organization says \"virginity tests\" have no science behind them." },
-        { say: "Using a tampon means you are not a virgin.", is: "Myth", why: "A tampon does not change that. Being a virgin means you have not had sex." },
-        { say: "Bad pain the first time you try a tampon can be a clue.", is: "Fact", why: "In one study, girls who had it were 4 times as likely to have long-lasting pain with sex. Tell a doctor." }
-      ],
-      sti: [
-        { say: "You would always notice if you had an STI.", is: "Myth", why: "Often there are no signs at all. A test is how you find out." },
-        { say: "Chlamydia can be cured.", is: "Fact", why: "The right medicine can cure it. That is one reason to get tested." },
-        { say: "Washing inside the vagina after sex stops STIs.", is: "Myth", why: "It does not, and it can raise your chance of getting one." }
-      ],
-      myths: [
-        { say: "If a product is \"all natural,\" it is safe.", is: "Myth", why: "Natural things can hurt you too. The FDA has found strong medicines hidden in some \"all natural\" products." },
-        { say: "\"One pill fixes endo, PMOS and bloating in 30 days\" has two warning signs in it.", is: "Fact", why: "It says one product fixes many problems, and it promises fast results." },
-        { say: "If a supplement is sold in a US store, the FDA has checked that it works.", is: "Myth", why: "Supplements can be sold in the US without the FDA approving them first." }
-      ]
+      body: { cards: [
+        { kind: "fact", say: "Pee and period blood come out of the same opening.", is: "Myth", why: ["Period blood leaves through the vagina. Pee has its own small opening."] },
+        { kind: "sort", say: "Your periods started 2 years ago. This time, 40 days went by before the next one.", is: "fine", why: ["From 1 to 3 years after your first period, 21 to 45 days is usual."], tell: "you go more than 3 months without a period." },
+        { kind: "story", story: ["Jada is 14. It hurts low in her belly every month, and she does not know the right words."], say: "What could help Jada at the doctor?", best: 1, head: "Jada can point to the place on a drawing.",
+          opts: [{ t: "Wait until she knows every word", note: "She does not need perfect words to get help." }, { t: "Point to the place on a drawing" }, { t: "Say it is nothing", note: "Pain that bothers her is worth talking about." }],
+          why: ["She can show a doctor one of the drawings on this site and point to where it hurts."], line: ["Jada can say", "\"It hurts here, and it comes every month.\""] },
+        { kind: "fact", say: "Cramps come from the uterus squeezing to push the lining out.", is: "Fact", why: ["The uterus is a hollow muscle, about as big as your fist."] },
+        { kind: "sort", say: "Every month, cramps keep you out of school and sports.", is: "check", why: ["Some cramping is common. Pain that keeps you from school, sleep or things you enjoy should be checked."], go: "the pain is sudden and very bad, or you have a fever or feel faint." }
+      ], keep: ["Day 1 is the first day of your period.", "In the first years, 21 to 45 days from one period to the next is usual.", "Pain that keeps you from doing things should be checked."] },
+
+      periods: { cards: [
+        { kind: "sort", say: "You got your first period 8 months ago. Sometimes 5 weeks go by before the next one, and sometimes 7.", is: "fine", why: ["In the first year, gaps are common."], tell: "you go more than 3 months without one." },
+        { kind: "fact", say: "Stress or a lot of sport can stop your periods, even if you look healthy.", is: "Fact", why: ["You do not have to have an eating disorder. Tell a doctor if they stop for more than 3 months."] },
+        { kind: "sort", say: "You are 15 and have never had a period.", is: "check", why: ["No period by 15 is a reason to see a doctor. So is no period 3 years after your breasts started to grow."], go: "you cannot pee, or you get sudden, very bad belly pain." },
+        { kind: "story", story: ["Lena is 16. She trains every day, and her periods stopped 4 months ago."], say: "What should Lena do?", best: 2, head: "Lena should tell a doctor.",
+          opts: [{ t: "Enjoy the break", note: "A long time without periods can weaken her bones." }, { t: "Wait a year and see", note: "More than 3 months without a period is long enough to tell a doctor." }, { t: "Tell a doctor about the training and the missed periods" }],
+          why: ["Stress, a lot of exercise or not eating enough is a common reason periods stop. A doctor can look for the cause, and will check for pregnancy too."], line: ["Lena can say", "\"My periods stopped 4 months ago, and I train every day.\""] },
+        { kind: "sort", say: "You are 13 with no period yet. Your breasts started to grow last year, and nothing hurts.", is: "fine", why: ["The middle age for a first period is between 12 and 13, and later can still be healthy."], tell: "you turn 15 with no period, your belly hurts every month, or it has been 3 years since your breasts started to grow." }
+      ], keep: ["Gaps are common in the first year.", "See a doctor if you are 15 with no period, or if you go more than 3 months without one.", "Stress, a lot of sport, not eating enough or pregnancy can stop periods. If you could be pregnant, do not wait. Take a test."] },
+
+      hormones: { cards: [
+        { kind: "sort", say: "Your cycle was 26 days last time and 31 days this time.", is: "fine", why: ["In adults, healthy cycles are about 3 to 5 weeks long. In your first years they can change even more."], tell: "you go more than 3 months without a period." },
+        { kind: "fact", say: "A hormone blood test can show if you have endo.", is: "Myth", why: ["No hormone test can show it. Doctors use your story, a scan, and sometimes keyhole surgery."] },
+        { kind: "story", story: ["Chloe is 16. An ad says her cramps come from \"estrogen dominance\" and sells a cream to fix it."], say: "What should Chloe do?", best: 1, head: "Chloe should ask a doctor first.",
+          opts: [{ t: "Buy the cream and see", note: "Ask a doctor before you buy a hormone test, cream or supplement." }, { t: "Ask a doctor what is causing her cramps" }, { t: "Order a hormone test online", note: "One blood test may not show it, because estrogen goes up and down all month." }],
+          why: ["The words \"estrogen dominance\" do not say why something is happening. Different problems come from different hormones."], line: ["Chloe can say", "\"What is causing my cramps, and how can we check?\""] },
+        { kind: "sort", say: "Before every period you feel very low and angry. It gets better a few days after your period starts.", is: "check", why: ["It can be PMDD. Write down your mood every day until you see the doctor."], go: "you feel hopeless. In the US, call or text 988." },
+        { kind: "fact", say: "\"It's hormonal\" can mean many different things.", is: "Fact", why: ["Different problems come from different hormones, so ask which one and how it can be checked."] }
+      ], keep: ["Ask which hormone it could be, and how to check it.", "No hormone test can show endo.", "Tell a doctor if you feel very low before each period. If you feel hopeless, call or text 988 in the US."] },
+
+      pain: { cards: [
+        { kind: "sort", say: "You have cramps on the first day of your period. A heating pad helps, and you can still do your normal day.", is: "fine", head: "Cramps like these are usually fine.", why: ["Some cramping is common. It is often worst in the first day or two."], tell: "it gets worse, or keeps you from school, sleep or things you enjoy." },
+        { kind: "sort", say: "Your cramps make you miss school almost every month.", is: "check", why: ["Pain that keeps you from school, sleep or things you enjoy should be checked.", "It happens to a lot of teens, and doctors should not brush it off."], go: "the pain is sudden and very bad, or you have a fever or feel faint." },
+        { kind: "fact", say: "Heat can work about as well as ibuprofen for cramps.", is: "Fact", why: ["In two trials, heat worked about as well as ibuprofen. Wrap a heating pad or hot water bottle in a towel, and put it on your belly."] },
+        { kind: "story", story: ["Sam is 16. Her doctor said to try heat and ibuprofen.", "After 3 months, her cramps still keep her in bed."], say: "What should Sam do next?", best: 1, head: "Sam should go back to the doctor.",
+          opts: [{ t: "Take more ibuprofen than the label says", note: "Taking more than the label says is not safe. It can make her stomach bleed." }, { t: "Go back to the doctor and say it still hurts" }, { t: "Wait until next year and see", note: "Three months is long enough to wait." }],
+          why: ["If treatment has not helped after 3 months, the doctor should try something else or look for another cause."], line: ["Sam can say", "\"I have tried this for 3 months and it still hurts. What else could it be?\""] },
+        { kind: "sort", say: "A sudden, strong pain starts low in your belly, and you throw up. It does not feel like your usual cramps.", is: "now", why: ["It can be a twisted ovary, and that needs care fast. Tell an adult and go to an emergency room, even if the pain comes and goes."] }
+      ], keep: ["Some cramping is common.", "Pain that keeps you from doing things should be checked.", "Sudden, strong pain that is not like your usual cramps needs help right away."] },
+
+      endo: { cards: [
+        { kind: "fact", say: "You can have endo even when your scan looks normal.", is: "Fact", why: ["Scans often miss the small spots on the surface."] },
+        { kind: "sort", say: "You often get bad belly pain between periods too.", is: "check", why: ["Pain like this can have another cause, like endo.", "Write down when it comes and what it stopped you doing, and show a doctor."], go: "the pain is sudden and very bad, or you have a fever or feel faint." },
+        { kind: "story", story: ["Maya is 16. Her scan was normal, but she still has bad pain every month."], say: "What should Maya do?", best: 0, head: "Maya should go back and say it still hurts.",
+          opts: [{ t: "Go back and say it still hurts" }, { t: "Believe that nothing is wrong", note: "A normal scan does not rule out endo." }, { t: "Take medicine a friend got for endo", note: "A medicine that is safe for a friend may not be safe for her." }],
+          why: ["Treatment can start based on her symptoms. She does not need surgery first."], line: ["Maya can say", "\"My scan was normal, and I still hurt every month. What can we try?\""] },
+        { kind: "fact", say: "The more endo someone has, the more pain they have.", is: "Myth", why: ["The amount of endo does not tell you how much pain someone has."] },
+        { kind: "sort", say: "You started a new hormone medicine, and now you feel hopeless.", is: "now", why: ["Some hormone medicines can lower your mood. Tell someone now, and call the doctor.", "In the US, you can call or text 988."] }
+      ], keep: ["A normal scan does not rule out endo.", "The amount of endo does not tell you how much it hurts.", "If your mood drops on a medicine, tell someone and call the doctor right away."] },
+
+      gut: { cards: [
+        { kind: "fact", say: "You can have IBS and endo at the same time.", is: "Fact", why: ["People with endo are about 3 times more likely to have IBS."] },
+        { kind: "sort", say: "You see blood in your poop around your period.", is: "check", why: ["Blood in your poop always needs a doctor. Write down when it happens."], go: "there is a lot of blood, you feel faint, or you have been taking ibuprofen." },
+        { kind: "story", story: ["Aisha is 17. Treatment for IBS has not helped, and her belly gets worse around every period."], say: "What should Aisha tell her doctor?", best: 1, head: "Aisha should say that it follows her cycle.",
+          opts: [{ t: "Nothing, because it is only IBS", note: "IBS treatment that does not help is a clue in itself." }, { t: "That it follows her cycle" }, { t: "That she will just live with it", note: "She does not have to live with it. A doctor can look for the cause." }],
+          why: ["Clues that point to endo: it follows your period, your periods hurt a lot, or IBS treatment does not help."], line: ["Aisha can say", "\"It follows my cycle, and the IBS treatment is not helping.\""] },
+        { kind: "fact", say: "If a camera look inside your bowel is normal, you cannot have bowel endo.", is: "Myth", why: ["Bowel endo usually starts on the outside of the bowel. So this test, called a colonoscopy, can look normal."] },
+        { kind: "sort", say: "You get sudden chest pain, and it is hard to breathe.", is: "now", why: ["This is an emergency. Call 911 in the US, or your local emergency number."] }
+      ], keep: ["Blood in your poop always needs a doctor.", "Write down gut, chest and shoulder symptoms next to the dates of your period.", "Sudden chest pain or trouble breathing is an emergency."] },
+
+      born: { cards: [
+        { kind: "fact", say: "Every uterus forms the same way.", is: "Myth", why: ["About 5 or 6 in every 100 women have a uterus or vagina that formed differently."] },
+        { kind: "sort", say: "Your belly hurts every month, but your period has never come.", is: "check", why: ["Period blood can be blocked inside, for example by a closed hymen. Tell a doctor soon."], go: "you cannot pee, or the pain is sudden and very bad." },
+        { kind: "story", story: ["Zoe is 15. Tampons will not go in, and she feels embarrassed."], say: "What should Zoe do?", best: 2, head: "Zoe can ask a doctor or nurse why.",
+          opts: [{ t: "Push harder", note: "Pushing harder can hurt, and it does not tell her the reason." }, { t: "Decide something is wrong with her", note: "It is not her fault, and a doctor or nurse can help." }, { t: "Ask a doctor or nurse why" }],
+          why: ["There can be many reasons, like feeling tense, a very small opening, or a wall inside the vagina that she was born with."], line: ["Zoe can say", "\"Tampons never go in. Could there be a wall, or is it something else?\""] },
+        { kind: "sort", say: "You have belly pain every month and no period. Today you cannot pee.", is: "now", why: ["Trapped blood can be the reason. Tell an adult and go to an emergency room."] },
+        { kind: "fact", say: "You can say stop during a scan or an exam.", is: "Fact", why: ["You can also ask the doctor to explain each step first."] }
+      ], keep: ["Bodies can form in different ways before birth. It is not your fault.", "Pain every month with no period needs a doctor.", "If you cannot pee, get help right away."] },
+
+      pmos: { cards: [
+        { kind: "fact", say: "PMOS means your ovaries are full of cysts.", is: "Myth", why: ["The small round spaces are follicles, where eggs grow. Every ovary has them."] },
+        { kind: "sort", say: "You got your first period 3 years ago. Now 4 months have gone by without one.", is: "check", why: ["Tell a doctor if you go more than 3 months without a period, unless you take hormones that stop them.", "If you could be pregnant, do not wait. Take a test."], go: "you could be pregnant and have bad belly pain or bleeding." },
+        { kind: "sort", say: "You have a few pimples and some hair on your legs. Your period comes every month.", is: "fine", why: ["Some hair and some acne are part of growing up."], tell: "your periods get far apart, or you get thick, dark hair on your face, chest, belly or back." },
+        { kind: "story", story: ["Priya is 16. Her periods come every 3 or 4 months, and she has thick, dark hair on her chin.", "Her mother has PMOS."], say: "What should Priya tell the doctor?", best: 1, head: "Priya should tell the doctor all three things.",
+          opts: [{ t: "Only about the hair", note: "The doctor needs all the clues together." }, { t: "All three things" }, { t: "Nothing, because it is just her age", note: "Long gaps together with extra hair are worth a check." }],
+          why: ["Doctors look for irregular periods together with signs of extra androgens, hormones that can cause extra hair or acne.", "PMOS also runs in families."], line: ["Priya can say", "\"Could this be PMOS? What else could it be?\""] },
+        { kind: "fact", say: "You can still get pregnant with PMOS.", is: "Fact", why: ["You can, even if your periods are far apart. It does not work as birth control.", "Many people with PMOS can have children one day."] }
+      ], keep: ["Tell a doctor if you go more than 3 months without a period.", "Some hair and some acne are part of growing up.", "There are treatments for periods, skin and hair."] },
+
+      adeno: { cards: [
+        { kind: "fact", say: "Only older women get adenomyosis.", is: "Myth", why: ["Doctors used to think so. Scans now show it in some teens too."] },
+        { kind: "sort", say: "Your periods hurt a lot, and you pass clots as big as a quarter.", is: "check", why: ["Very painful, heavy periods can be a sign of adenomyosis. Tell a doctor about both the pain and the bleeding."], go: "you soak a pad every hour for more than 2 hours in a row, or feel dizzy or faint." },
+        { kind: "fact", say: "You can have adenomyosis and endo at the same time.", is: "Fact", why: ["About half of people with adenomyosis also have endo."] },
+        { kind: "story", story: ["Sara is 18 and has endo. She told her doctor about the pain, but not about her heavy bleeding."], say: "What should Sara do next?", best: 2, head: "Sara should tell the doctor about both.",
+          opts: [{ t: "Wait for the doctor to ask", note: "The doctor may not know there is something to ask about." }, { t: "Keep quiet, because it is embarrassing", note: "Doctors talk about bleeding every day." }, { t: "Tell the doctor about the bleeding too" }],
+          why: ["Adenomyosis can cause both, so both are clues."], line: ["Sara can say", "\"Could this be adenomyosis as well as endo?\""] },
+        { kind: "sort", say: "You have soaked a pad every hour since this morning, and you feel faint.", is: "now", why: ["That is too much blood to lose. Tell an adult and go to an emergency room."] }
+      ], keep: ["Tell the doctor about the pain and the bleeding.", "You can have adenomyosis and endo together.", "If you soak a pad every hour for more than 2 hours in a row, get help right away."] },
+
+      fibroids: { cards: [
+        { kind: "fact", say: "Fibroids are cancer.", is: "Myth", why: ["Fibroids are growths of muscle in the uterus. They are not cancer."] },
+        { kind: "sort", say: "Your period lasts 9 days every month.", is: "check", why: ["Bleeding for more than 7 days is a reason to see a doctor. So are clots as big as a quarter."], go: "you soak a pad every hour for more than 2 hours in a row, or feel dizzy or faint." },
+        { kind: "story", story: ["Nina is 17. Her periods are long and heavy, and she is tired all the time."], say: "What should Nina ask for?", best: 0, head: "Nina should ask to be checked.",
+          opts: [{ t: "A check for anemia, and for the cause" }, { t: "Nothing. She just needs more sleep", note: "Rest is good, but it does not find the reason." }, { t: "Her aunt's fibroid medicine", note: "A medicine that is safe for her aunt may not be safe for her." }],
+          why: ["Losing a lot of blood can make you very tired. Doctors call it anemia, and a blood test can show it."], line: ["Nina can say", "\"My periods are heavy and I am always tired. Can you check me for anemia?\""] },
+        { kind: "fact", say: "Most people with fibroids notice nothing.", is: "Fact", why: ["About 3 in 10 have symptoms."] },
+        { kind: "sort", say: "You have soaked a pad every hour for 3 hours, and you feel dizzy.", is: "now", why: ["Soaking a pad every hour for more than 2 hours in a row is too much. So is bleeding that makes you dizzy. Tell an adult and go to an emergency room."] }
+      ], keep: ["Fibroids are not cancer, and they are very rare in teens.", "Bleeding for more than 7 days needs a check.", "If you soak a pad every hour for more than 2 hours in a row, get help right away."] },
+
+      bc: { cards: [
+        { kind: "fact", say: "Birth control is only for people who are having sex.", is: "Myth", why: ["Doctors also use it for pain, heavy bleeding, acne and more."] },
+        { kind: "sort", say: "You started a new pill last month, and you bleed a little between periods.", is: "fine", why: ["Bleeding between periods is common in the first few months."], tell: "it is heavy, goes on for more than 3 months, or comes after sex." },
+        { kind: "story", story: ["Emma is 17. She sees zigzag lines before her headaches, and she wants the pill for her cramps."], say: "What should Emma tell the doctor?", best: 0, head: "Emma should talk about the zigzag lines.",
+          opts: [{ t: "About the zigzag lines" }, { t: "Nothing, because headaches do not matter here", note: "Headaches do matter here. The kind of headache changes which birth control is safe." }, { t: "That she wants the pill her friend takes", note: "The pill that suits a friend may not be safe for her." }],
+          why: ["That can be migraine with aura. People who get it should not use kinds with estrogen, and there are other kinds."], line: ["Emma can say", "\"I see zigzag lines before a headache. Which kinds are safe for me?\""] },
+        { kind: "fact", say: "If one kind of birth control did not help, another kind still might.", is: "Fact", why: ["If one kind did not help or made you feel worse, others can be different."] },
+        { kind: "sort", say: "You take the combined pill. One leg is swollen and hurts.", is: "now", why: ["It can be a blood clot. Tell an adult, go to an emergency room, and say which birth control you use."] }
+      ], keep: ["Doctors use birth control for pain and bleeding too.", "Tell the doctor about migraines, blood clots and every medicine you take.", "Pain and swelling in one leg, chest pain, or a sudden, very bad headache needs help right away."] },
+
+      tests: { cards: [
+        { kind: "fact", say: "A blood test can tell for sure if you have endo.", is: "Myth", why: ["Some companies sell one, but it can be wrong, and doctors' groups say not to use it.", "Doctors start by talking about your symptoms. Then they often do an ultrasound."] },
+        { kind: "sort", say: "Your ultrasound was normal, but bad pain still comes every month.", is: "check", why: ["No single test finds everything. Your pain is real, even when a test is normal."], go: "the pain is sudden and very bad, or you have a fever or feel faint.", line: ["You can ask", "\"What happens if it is normal and I still have pain?\""] },
+        { kind: "fact", say: "An MRI uses X-rays.", is: "Myth", why: ["It uses a strong magnet and radio waves. It is loud, and you get ear protection."] },
+        { kind: "story", story: ["Hana is 14. The doctor says she may need an exam inside her body, and she is scared."], say: "What can Hana do?", best: 2, head: "Hana can ask if she really needs it.",
+          opts: [{ t: "Say yes, because she has to", note: "She does not have to say yes." }, { t: "Leave and never go back", note: "She can still get help without the exam." }, { t: "Ask if she really needs it" }],
+          why: ["Many teens do not need one. She can say no, ask for a woman doctor, or bring someone."], line: ["Hana can say", "\"What are you looking for? Is there another way to check?\""] },
+        { kind: "sort", say: "You had keyhole surgery yesterday, and your shoulder aches a little.", is: "fine", why: ["Your shoulder can hurt after keyhole surgery."], tell: "you get a fever, or your belly pain gets worse.", go: "you have chest pain, trouble breathing, or a swollen, painful leg." }
+      ], keep: ["No single test finds everything.", "You can say no to an exam inside your body.", "Ask what a test can miss."] },
+
+      tss: { cards: [
+        { kind: "sort", say: "You change your tampon every 5 hours, and you use a pad at night.", is: "fine", head: "That is a good way to do it.", why: ["The advice is every 4 to 6 hours, never more than 8, and a pad at night."] },
+        { kind: "fact", say: "TSS can happen with a menstrual cup too.", is: "Fact", why: ["It is rare, and it can happen with tampons or cups. Do not leave either in longer than its instructions say."] },
+        { kind: "story", story: ["Mia is 15. She forgot her tampon for 9 hours. She feels fine."], say: "What should Mia do?", best: 1, head: "Mia should take it out now.",
+          opts: [{ t: "Leave it in until it is full", note: "The risk goes up the longer one stays in." }, { t: "Take it out now, and know the signs of TSS" }, { t: "Go to the emergency room now", note: "She feels fine, and TSS is rare." }],
+          why: ["If she gets a sudden high fever, throws up, has diarrhea, feels dizzy, or gets a rash like a sunburn, she needs help right away."] },
+        { kind: "fact", say: "It is fine to leave a tampon in for 10 hours while you sleep.", is: "Myth", why: ["That is too long. The US limit is 8 hours, and France's health safety agency says 6. At night, use a pad."] },
+        { kind: "sort", say: "You have a tampon in. You suddenly get a high fever, throw up and feel dizzy.", is: "now", why: ["Take the tampon out and go to an emergency room. Do not drive yourself. Tell them you were using a tampon."] }
+      ], keep: ["Change a tampon every 4 to 6 hours. Never leave one in for more than 8 hours.", "Use a pad at night.", "If you get a sudden high fever during your period or soon after, get help right away."] },
+
+      vulva: { cards: [
+        { kind: "fact", say: "Your vulva can hurt even when every infection test is negative.", is: "Fact", why: ["The pain is still real. It can be vulvodynia."] },
+        { kind: "sort", say: "Your vulva has burned for 4 months, and the infection tests are negative.", is: "check", why: ["Pain there for 3 months or more, with no other cause, can be vulvodynia."], line: ["You can ask", "\"Could this be vulvodynia?\""] },
+        { kind: "fact", say: "Perfumed products help a sore vulva.", is: "Myth", why: ["Do not use perfumed products there. Use mild soap or just water."] },
+        { kind: "story", story: ["Ines is 17. Her vulva pain started two months after a new pill for endo."], say: "What should Ines do?", best: 2, head: "Ines should tell the doctor when it started.",
+          opts: [{ t: "Stop the pill today", note: "Endo pain can come back after stopping, so ask the doctor first." }, { t: "Put up with it", note: "She does not have to put up with pain in her vulva." }, { t: "Tell the doctor when it started" }],
+          why: ["Doctors are still studying if pills can play a part. The doctor can talk about other options."], line: ["Ines can say", "\"The pain began after I started this pill. What other options are there?\""] },
+        { kind: "fact", say: "Vulvodynia can start in your teens.", is: "Fact", why: ["It can start at any age. For some, it starts the first time they try a tampon."] }
+      ], keep: ["You do not have to put up with it.", "Use mild soap or just water, and nothing perfumed.", "Tell the doctor where it hurts, what it feels like and when it started."] },
+
+      sexpain: { cards: [
+        { kind: "fact", say: "Pain during sex is something you just have to live with.", is: "Myth", why: ["It often has a cause that can be treated. Tell a doctor where it hurts."] },
+        { kind: "story", story: ["Ana is 17. Sex hurts, and her boyfriend tells her to keep going."], say: "What can Ana do?", best: 0, head: "Ana can stop, and tell a doctor.",
+          opts: [{ t: "Stop, and tell a doctor where it hurts" }, { t: "Keep going, so he does not get upset", note: "She never owes anyone sex." }, { t: "Decide that sex always hurts", note: "Pain often has a cause that can be treated." }],
+          why: ["She can always say no, and when she says it hurts, he should stop too. Pushing her is not OK, and it is not her fault.", "She can tell an adult she trusts, or text LOVEIS to 22522 in the US."], line: ["Ana can tell the doctor", "\"It hurts deep inside. It started a few months ago.\""] },
+        { kind: "fact", say: "No exam can show whether you have had sex.", is: "Fact", why: ["The World Health Organization says \"virginity tests\" have no science behind them.", "If someone did something you did not want, a hospital can still help you."] },
+        { kind: "sort", say: "Deep pain during sex keeps coming back.", is: "check", why: ["Deep pain can come from endo or from an infection called PID. Both can be treated, so see a doctor soon."], go: "pain low in your belly is very bad or getting worse, or you have a high fever or feel faint." },
+        { kind: "fact", say: "Using a tampon means you are not a virgin.", is: "Myth", why: ["Using a tampon is not sex, so it does not change that."] }
+      ], keep: ["Stop if it hurts. You never owe anyone sex.", "Pain often has a cause that can be treated.", "Tell the doctor if it hurts at the opening or deep inside."] },
+
+      sti: { cards: [
+        { kind: "fact", say: "You would always notice if you had an STI.", is: "Myth", why: ["Often there are no signs at all. A test is how you find out."] },
+        { kind: "story", story: ["Kai and Jo had sex last night, and the condom broke."], say: "What should they do?", best: 1, head: "They should talk to a doctor or clinic today.",
+          opts: [{ t: "Wait a week to see if anything feels wrong", note: "Some medicine only works if it starts in the first days." }, { t: "Talk to a doctor or clinic today" }, { t: "Wash inside the vagina", note: "Washing inside does not stop STIs, and it can raise the chance of getting one." }],
+          why: ["PEP, a medicine that can prevent HIV, has to start within 3 days. Emergency birth control works best as soon as possible.", "If the clinic is closed, go to urgent care or an emergency room."], line: ["They can ask", "\"The condom broke last night. What do we need, and how fast?\""] },
+        { kind: "sort", say: "You have sex and feel fine, and you have never been tested.", is: "check", why: ["If you are having sex and are under 25, get tested for chlamydia and gonorrhea every year."], go: "you get bad pain low in your belly, a high fever, or feel faint." },
+        { kind: "fact", say: "Chlamydia can be cured.", is: "Fact", why: ["The right medicine can cure it. That is one reason to get tested."] },
+        { kind: "sort", say: "You are on day 4 of antibiotics for PID. You still have a fever, and the pain is worse.", is: "now", why: ["You should start to feel better within 3 days. If you do not, go back right away. Some people need care in a hospital."] }
+      ], keep: ["Often there are no signs, so testing matters.", "If a condom breaks, get help the same day if you can.", "If PID medicine has not helped within 3 days, go back right away."] },
+
+      myths: { cards: [
+        { kind: "fact", say: "If a product is \"all natural,\" it is safe.", is: "Myth", why: ["Natural things can hurt you too. The FDA has found strong medicines hidden in some \"all natural\" products."] },
+        { kind: "story", story: ["Tia is 15. A video says one tea fixes cramps, bloating and acne in a week.", "The offer ends tonight."], say: "What should Tia do?", best: 2, head: "Tia should wait and ask.",
+          opts: [{ t: "Buy it before the offer ends", note: "Rushing you is a warning sign." }, { t: "Buy it, because the reviews are good", note: "Reviews can be fake." }, { t: "Wait, and ask a doctor or pharmacist" }],
+          why: ["There are three warning signs: one product for many problems, fast results, and a rush to buy."], line: ["Tia can ask", "\"Is there proof that this works, and is it safe for me?\""] },
+        { kind: "fact", say: "A tampon cannot get lost inside you.", is: "Fact", why: ["It stays in your vagina. If you cannot get it out, see a doctor or nurse the same day."] },
+        { kind: "fact", say: "If a supplement is sold in a US store, the FDA has checked that it works.", is: "Myth", why: ["Supplements can be sold in the US without the FDA approving them first."] },
+        { kind: "sort", say: "You tried a product from an ad, and now it is stuck inside your vagina.", is: "now", why: ["A doctor or nurse can take it out. It is not your fault, and you can bring the box or a photo of it."] }
+      ], keep: ["One product for many problems is a warning sign.", "Wait a day before you buy anything.", "Ask if there is proof, and if it is safe for you."] }
     }
   },
 

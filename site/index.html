@@ -93,8 +93,6 @@ p{margin:0 0 14px}
 .qfrom{background:var(--accent-soft);border-radius:14px;padding:12px 14px;margin:0 0 14px;font-size:15px}
 .qfrom p{margin:0 0 2px}
 .study .ttl{font-style:italic;margin:4px 0}
-.check .chk{border-top:1px solid var(--line);padding:14px 0 4px;margin-top:12px}
-.check .words{margin:0 0 10px}
 .card h2{font-size:14px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:14px 0 4px}
 .dots{display:flex;gap:6px;justify-content:center;margin:14px 0 4px;flex-wrap:wrap}
 .dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
@@ -271,7 +269,7 @@ h1.h2{font-size:22px;margin:0 0 12px}
 .btn{border-radius:16px;font-weight:750}
 .btn-primary{box-shadow:0 4px 0 color-mix(in srgb,var(--accent) 70%,#000)}
 .btn-primary:active{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--accent) 70%,#000)}
-body.stepping nav.foot{position:sticky;bottom:calc(72px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 26%);padding:22px 0 10px;z-index:2}
+body.stepping nav.foot,body.learning nav.foot{position:sticky;bottom:calc(72px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 26%);padding:22px 0 10px;z-index:2}
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:3;background:var(--surface);border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px 6px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(60,20,40,.06)}
 .tabs button{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:12px;font-weight:700;flex:1;max-width:112px;min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border-radius:14px;cursor:pointer}
 .tabs svg{width:24px;height:24px}
@@ -310,9 +308,6 @@ body.home nav.foot{bottom:calc(66px + env(safe-area-inset-bottom));padding-botto
 main.enter>*{animation:rise .28s ease both}
 .answer:not(.hidden){animation:rise .25s ease both}
 .chip[aria-pressed="true"],.opt[aria-pressed="true"] .box{animation:pop .25s ease}
-.check .answer.ok{background:var(--ok-soft);border-left:5px solid var(--ok)}
-.check .answer.no{background:var(--warn-bg);border-left:5px solid var(--sun)}
-.check .answer.ok b{color:var(--ok)}
 .onpage{position:sticky;top:0;z-index:2;display:flex;gap:8px;overflow-x:auto;padding:10px 0;margin:10px -16px 0;padding-left:16px;padding-right:16px;background:var(--bg);scrollbar-width:none;border-bottom:1px solid var(--line)}
 .onpage::-webkit-scrollbar{display:none}
 .onpage button{flex:none;appearance:none;border:0;background:var(--accent-soft);color:var(--ink);font:inherit;font-size:14px;font-weight:700;border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer;white-space:nowrap}
@@ -337,6 +332,43 @@ main.enter>*{animation:rise .28s ease both}
   .panel{border:1px solid #999}
   .sym input{border:1px solid #999}
 }
+/* Practice rounds */
+body.learning .prog{display:none}
+body.learning nav.foot:not(:has(#next:not(.hidden))){display:none}
+.learnbox p{margin:0 0 6px}.learnbox .btn{margin-top:10px;min-width:160px}
+.ltop{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.ltop h1{margin:2px 0 10px}.ltop span{white-space:nowrap;font-variant-numeric:tabular-nums}
+.segs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;margin-bottom:16px}
+.segs i{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.segs i.here{background:var(--accent-soft);box-shadow:inset 0 0 0 2px var(--accent)}
+.segs i::after{content:"";display:block;height:100%;border-radius:99px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.segs i.done::after{transform:scaleX(1)}
+.learn .card h2.lq{font-size:22px;line-height:1.3;margin:0 0 18px;text-transform:none;letter-spacing:0;color:var(--ink);text-wrap:balance;outline:none}
+.learn .card h3{font-size:16px;margin:20px 0 0}
+.ltale{font-size:19px;margin-bottom:14px}.ltale p{margin:0 0 6px}
+.lopts{display:grid;gap:10px}
+.lopt{appearance:none;width:100%;display:flex;align-items:center;gap:14px;text-align:left;font:inherit;font-weight:650;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:13px 16px;min-height:62px;cursor:pointer;transition:transform .14s,border-color .2s,background .25s,opacity .25s}
+.lopt:hover:not([aria-disabled=true]){border-color:var(--accent)}
+.lopt:active:not([aria-disabled=true]){transform:scale(.975)}
+.lopt:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.lopt svg{flex:none;width:32px;height:32px;padding:6px;border-radius:50%;background:var(--accent-soft);color:var(--accent);stroke:currentColor;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.lopt.fine svg{background:var(--ok-soft);color:var(--ok)}.lopt.check svg{background:var(--warn-bg);color:var(--warn-ink)}.lopt.now svg{background:var(--urgent-soft);color:var(--urgent)}
+.lopt em{font-style:normal;font-weight:500;font-size:14px;color:var(--muted);display:block}
+.lopt[aria-disabled=true]{cursor:default}.lopt.dim{opacity:.5}
+.lopt.best{border-color:var(--ok);background:var(--ok-soft)}.lopt.best svg{background:var(--ok);color:var(--bg)}
+.lopt.mine:not(.best){border-color:var(--sun)}
+.lwhy{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .32s cubic-bezier(.2,.8,.2,1),opacity .3s .06s}
+.lwhy.open{grid-template-rows:1fr;opacity:1}.lwhy>div{overflow:hidden;min-height:0}
+.lbox{margin-top:16px;border-radius:18px;padding:16px 18px;background:var(--ok-soft);border-left:6px solid var(--ok)}
+.lbox.soft{background:var(--warn-bg);border-left-color:var(--sun)}
+.lbox p{margin:0 0 10px}.lbox p:last-child{margin:0}.lbox .lhead{font-weight:750;font-size:19px;line-height:1.4;letter-spacing:normal;margin-bottom:6px}
+.lsay{font-weight:650}.lsay small{display:block;font-weight:600;font-size:14px;color:var(--muted)}
+.lmid{text-align:center}.learn p.lmid{margin:12px 0 0}
+.tick{width:76px;height:76px;display:block;margin:4px auto 14px}.tick circle{fill:var(--ok-soft)}
+.tick path{fill:none;stroke:var(--ok);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;animation:tick .6s .15s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes tick{to{stroke-dashoffset:0}}
+.lkeep{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}.lkeep li{background:var(--accent-soft);border-radius:14px;padding:12px 14px}
+.lstack{display:grid;gap:10px;margin-top:20px}
+@media (prefers-reduced-motion:reduce){.segs i::after,.lwhy,.lopt{transition:none}.tick path{animation:none;stroke-dashoffset:0}}
 </style>
 </head>
 <body>
@@ -368,14 +400,14 @@ main.enter>*{animation:rise .28s ease both}
   <button id="aboutBtn" type="button" data-tab="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span></span></button>
 </nav>
 <dialog id="zoom" aria-label="Bigger picture"><button class="btn btn-primary" id="zoomClose" type="button"></button><div class="zoomwrap"><img id="zoomImg" alt=""></div></dialog>
-<script src="content.js?v=2026-12-28"></script>
+<script src="content.js?v=2026-12-28b"></script>
 <script>
 (function(){
   const C = window.CONTENT;
   // State lives only in memory. Nothing is stored or sent anywhere.
   // 6 Dec 2026: the age choice was removed. Everyone gets the 14 to 18 version.
   // The 11 to 13 text is still in content.js (the "younger" fields) but is not shown.
-  const S = { age:"older", q:0, ans:{}, checked:new Set(), places:new Set(), card:0, days:"", pain:0, topic:null, side:null, cycle:null, pick:null, cond:null, exMode:"find", exFind:"typical", exType:"us", exOpen:new Set(), say:{}, horm:null, bc:null, chk:{}, sexOk:false };
+  const S = { age:"older", q:0, ans:{}, checked:new Set(), places:new Set(), card:0, days:"", pain:0, topic:null, side:null, cycle:null, pick:null, cond:null, exMode:"find", exFind:"typical", exType:"us", exOpen:new Set(), say:{}, horm:null, bc:null, sexOk:false };
   const $ = id => document.getElementById(id);
   const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const research = (key) => {
@@ -624,7 +656,7 @@ main.enter>*{animation:rise .28s ease both}
         <button class="btn btn-primary" type="button" data-side="topics:">${esc(C.end.topics)}</button>
         <button class="btn btn-ghost" type="button" id="restart">${esc(C.end.restart)}</button></div>`;
     }, bind(el){
-      el.querySelector("#restart").onclick=()=>{S.age="older";S.q=0;S.ans={};S.checked.clear();S.places.clear();S.card=0;S.days="";S.pain=0;S.topic=null;S.side=null;S.cycle=null;S.cond=null;S.pick=null;S.exMode="find";S.exFind="typical";S.exType="us";S.exOpen.clear();S.say={};S.horm=null;S.bc=null;S.chk={};S.sexOk=false;idx=0;go(0);};
+      el.querySelector("#restart").onclick=()=>{S.age="older";S.q=0;S.ans={};S.checked.clear();S.places.clear();S.card=0;S.days="";S.pain=0;S.topic=null;S.side=null;S.cycle=null;S.cond=null;S.pick=null;S.exMode="find";S.exFind="typical";S.exType="us";S.exOpen.clear();S.say={};S.horm=null;S.bc=null;S.sexOk=false;idx=0;go(0);};
     }}
   ].filter(s=>s.id!=="voices" || (C.voices.stories||[]).length);
 
@@ -994,39 +1026,107 @@ main.enter>*{animation:rise .28s ease both}
           <span class="org">${e.n} ${esc(e.n===1?Q.one:Q.many)}</span>
           <a class="btn btn-ghost" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(Q.open)} <span class="muted">${esc(new URL(e.url).hostname.replace(/^www\./,""))} ↗</span></a></div>`; }).join("")}</div></section></div>`;
   }
-  // Myth or fact questions at the end of a topic page. Answers live in memory only.
-  function checkOne(page,i){
-    const K=C.check, q=K.topics[page][i], a=(S.chk[page]||{})[i];
-    return `<p class="words">${esc(q.say)}</p>
-      <div class="chips" role="group" aria-label="${esc(q.say)}">${["Fact","Myth"].map(v=>`<button class="chip" type="button" data-chk="${i}:${v}" aria-pressed="${a===v}">${esc(v==="Fact"?K.fact:K.myth)}</button>`).join("")}</div>
-      <div class="answer${a?(a===q.is?' ok':' no'):' hidden'}" aria-live="polite">${a?`<p><b>${esc(a===q.is?K.right:K.wrong)} ${esc(K.itIs[q.is])}</b></p><p>${esc(q.why)}</p>`:""}</div>`;
+  // Practice rounds: five cards for each topic, shown one at a time on their own page, like #learn-pain.
+  // Answers live in memory only. The words are in content.js, under learn.
+  let LR = null;
+  const calm = matchMedia("(prefers-reduced-motion:reduce)");
+  const LICON = { fine:'<path d="M5 12.5l4.5 4.5L19 7.5"/>', check:'<rect x="5" y="4" width="14" height="17" rx="3"/><path d="M9 4V3h6v1M9 11h6M9 15h4"/>', now:'<path d="M12 5v9M12 18.6v.1"/>', go:'<path d="M9 6l6 6-6 6"/>' };
+  const learnOpen = id => !(["sexpain","sti"].includes(id) && !S.sexOk);
+  function learnPage(id){
+    const L=C.learn, T=L.topics[id]; if(!T) return topicsPage();
+    const name=sidePages[id].label(); if(!learnOpen(id)) return sexGate(name);
+    return `<div class="learn" data-learn="${esc(id)}"><button class="lnk" type="button" data-side="${esc(id)}:">‹ ${esc(name)}</button>
+      <div class="ltop"><h1 class="h2">${esc(L.title)} ${esc(name)}</h1><span class="muted" id="lCount"></span></div>
+      <div class="segs" id="segs" aria-hidden="true">${T.cards.map(()=>"<i></i>").join("")}</div><div id="stage"></div></div>`;
   }
-  function checkBlock(page){
-    const K=C.check, list=K.topics[page]; if(!list) return "";
-    const a=S.chk[page]||{}, done=Object.keys(a).length, ok=list.filter((q,i)=>a[i]===q.is).length;
-    return `<section class="panel check" id="check"><h2>${esc(K.heading)}</h2><p class="muted">${esc(K.intro)}</p>
-      ${list.map((q,i)=>`<div class="chk" data-q="${i}">${checkOne(page,i)}</div>`).join("")}
-      <p class="muted" id="chkScore" aria-live="polite" style="margin:12px 0 0">${done?`${ok} / ${list.length} ${esc(K.score)}`:""}</p></section>`;
-  }
-  function addCheck(el){
-    const page=S.side.page; if(S.side.id || !C.check.topics[page]) return;
-    // On pages behind the sex note, the questions wait until the note has been tapped.
+  // The box at the end of a topic page that opens its practice round.
+  function addLearn(el){
+    const page=S.side.page, L=C.learn; if(S.side.id || !L.topics[page]) return;
+    // On pages behind the sex note, it waits until the note has been tapped.
     const host=el.querySelector(".born"); if(!host || host.querySelector("[data-sexok]")) return;
-    const t=host.querySelector(":scope > p > [data-res]"), at=t?t.parentNode:(host.querySelector(":scope > .research")||host.querySelector(":scope > .credit"));
-    const box=document.createElement("div"); box.innerHTML=checkBlock(page);
+    const r=host.querySelector(":scope > p > [data-res]"), at=r?r.parentNode:(host.querySelector(":scope > .research")||host.querySelector(":scope > .credit"));
+    const box=document.createElement("div"); box.innerHTML=`<section class="panel learnbox"><h2>${esc(L.panel.heading)}</h2>${lines(L.panel.lines)}<button class="btn btn-primary" type="button" data-side="learn:${esc(page)}">${esc(L.panel.start)}</button></section>`;
     at ? host.insertBefore(box.firstElementChild, at) : host.appendChild(box.firstElementChild);
-    const bind=()=>host.querySelectorAll("[data-chk]").forEach(b=>b.onclick=()=>{
-      const [i,v]=b.dataset.chk.split(":"); (S.chk[page]=S.chk[page]||{})[i]=v;
-      b.closest(".chk").innerHTML=checkOne(page,+i);
-      const list=C.check.topics[page], a=S.chk[page];
-      $("chkScore").textContent=`${list.filter((q,k)=>a[k]===q.is).length} / ${list.length} ${C.check.score}`;
-      bind();
-    });
-    bind();
+  }
+  function learnStart(el){
+    const box=el.querySelector("[data-learn]"); LR=null; if(!box) return;
+    const id=box.dataset.learn, cards=C.learn.topics[id].cards;
+    LR={ id, cards, queue:cards.map((c,i)=>i), at:-1, first:{}, second:false, busy:false };
+    $("back").classList.add("hidden"); learnNext();
+  }
+  async function learnSwap(html, then){
+    const run=LR, stage=$("stage"), old=stage.firstElementChild;
+    if (old && !calm.matches) await old.animate([{opacity:1,transform:"none"},{opacity:0,transform:"translateX(-22px)"}],{duration:150,easing:"ease-in",fill:"forwards"}).finished;
+    if (run!==LR) return;   // the reader left the page
+    stage.innerHTML=html; window.scrollTo(0,0);
+    if (!calm.matches) stage.firstElementChild.animate([{opacity:0,transform:"translateX(26px) scale(.985)"},{opacity:1,transform:"none"}],{duration:300,easing:"cubic-bezier(.2,.8,.2,1)"});
+    then(stage);
+  }
+  const learnOpts = c => c.kind==="story" ? c.opts.map((o,i)=>({id:String(i),label:o.t})) : C.learn[c.kind];
+  const learnRight = c => c.kind==="story" ? String(c.best) : c.is;
+  // On a story card, screen readers hear the story and then the question.
+  function learnNext(){
+    const R=LR, L=C.learn; if(!R || R.busy) return; R.busy=true; R.at++;
+    $("next").classList.add("hidden");
+    if (R.at>=R.queue.length){ R.busy=false; return learnEnd(); }
+    const c=R.cards[R.queue[R.at]];
+    if (!R.second) [...$("segs").children].forEach((s,i)=>s.classList.toggle("here",i===R.at));
+    $("lCount").textContent = R.second ? L.redo : `${R.at+1} ${L.of} ${R.queue.length}`;
+    learnSwap(`<section class="card"><span class="tag">${esc(L.tags[c.kind])}</span>${c.story?`<div class="ltale" id="ltale">${lines(c.story)}</div>`:""}
+      <h2 class="lq" id="lq" tabindex="-1"${c.story?' aria-labelledby="ltale lq"':""}>${esc(c.say)}</h2>
+      <div class="lopts" role="group" aria-labelledby="lq">${learnOpts(c).map(o=>`<button class="lopt ${c.kind==="sort"?esc(o.id):""}" type="button" data-lpick="${esc(o.id)}"><svg viewBox="0 0 24 24" aria-hidden="true">${LICON[c.kind==="sort"?o.id:"go"]}</svg><span>${esc(o.label)}${o.sub?`<em>${esc(o.sub)}</em>`:""}</span></button>`).join("")}</div>
+      <div class="lwhy" id="lwhy"><div role="status" id="lout"></div></div></section>`, stage=>{
+        stage.querySelectorAll("[data-lpick]").forEach(b=>b.onclick=()=>learnPick(c,b.dataset.lpick));
+        stage.querySelector("#lq").focus({preventScroll:true}); R.busy=false;
+      });
+  }
+  function learnPick(c,v){
+    const R=LR, L=C.learn, all=[...document.querySelectorAll("[data-lpick]")]; if(!R || all[0].getAttribute("aria-disabled")) return;
+    const right=learnRight(c), ok=v===right, i=R.queue[R.at]; if(!R.second) R.first[i]=ok;
+    all.forEach(b=>{ const id=b.dataset.lpick; b.setAttribute("aria-disabled","true");
+      b.classList.toggle("best",id===right); b.classList.toggle("mine",id===v); b.classList.toggle("dim",id!==right&&id!==v);
+      if(id===v&&!ok) b.querySelector("span").insertAdjacentHTML("beforeend",`<em>${esc(L.picked)}</em>`);
+      if(id===right) b.querySelector("svg").innerHTML=LICON.fine; });
+    if (!calm.matches) document.querySelector(".lopt.best").animate([{transform:"scale(1)"},{transform:"scale(1.03)"},{transform:"scale(1)"}],{duration:320,easing:"ease-out"});
+    // Someone who is more careful than needed hears that it is always OK to ask.
+    const careful=c.kind==="sort" && (right+":"+v==="fine:check" || right+":"+v==="check:now");
+    const lead=ok?L.yes[R.at%L.yes.length]:careful?L.ok:L.no, head=c.head||L.heads[c.is];
+    const note=ok?"":c.kind==="story"?c.opts[+v].note:c.kind==="sort"?((c.soft||{})[v]||L.soft[right+":"+v]):"";
+    $("lout").innerHTML=`<div class="lbox${ok?"":" soft"}"><p class="lhead">${esc(lead)} ${esc(head)}</p>${lines((note?[note]:[]).concat(c.why))}${[[L.tell,c.tell],[L.go,c.go]].filter(x=>x[1]).map(x=>`<p><b>${esc(x[0])}</b> ${esc(x[1])}</p>`).join("")}${c.line?`<p class="lsay"><small>${esc(c.line[0])}</small>${esc(c.line[1])}</p>`:""}</div>`;
+    $("lwhy").classList.add("open"); if(!R.second) $("segs").children[i].classList.add("done");
+    const n=$("next"); n.textContent=R.at===R.queue.length-1?L.finish:C.meta.next; n.disabled=false; n.style.opacity=1; n.classList.remove("hidden");
+    if (!calm.matches) n.animate([{transform:"translateY(16px)",opacity:0},{transform:"none",opacity:1}],{duration:280,easing:"cubic-bezier(.2,.8,.2,1)"});
+    setTimeout(()=>{ const w=$("lwhy"); if(!w) return; const r=w.getBoundingClientRect(), room=$("nav").getBoundingClientRect().top-6; if(r.bottom>room) window.scrollBy({top:Math.min(r.bottom-room,Math.max(0,r.top-12)),behavior:calm.matches?"auto":"smooth"}); },calm.matches?0:340);
+  }
+  function learnEnd(){
+    const R=LR, L=C.learn, T=L.topics[R.id], n=R.cards.length, miss=R.cards.map((c,i)=>i).filter(i=>R.first[i]===false), redo=R.second, name=sidePages[R.id].label();
+    const list=Object.keys(L.topics).filter(k=>!["sexpain","sti"].includes(k) && !(k==="bc"&&C.bc.off)), at=list.indexOf(R.id), more=at<0?null:list[(at+1)%list.length], over=miss.length&&!redo;
+    [...$("segs").children].forEach(s=>s.classList.remove("here")); $("lCount").textContent="";
+    learnSwap(`<section class="card"><div class="lmid"><svg class="tick" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38"/><path d="M24 41l11 11 21-23"/></svg>
+      <h2 class="lq" id="lq" tabindex="-1">${esc(redo?L.redoDone:L.done+" "+name+".")}</h2>${redo?"":`<p>${esc(miss.length?`${L.knew} ${n-miss.length} ${L.of} ${n} ${L.firstTry}`:`${L.knewAll} ${n} ${L.firstTry}`)}</p>`}</div>
+      <h3>${esc(L.keep)}</h3><ul class="lkeep">${T.keep.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>
+      <div class="lstack">${over?`<button class="btn btn-primary" type="button" id="lOver">${esc(miss.length===1?L.over1:`${L.over} ${miss.length} ${L.missed}`)}</button>`:""}
+        ${more?`<button class="btn ${over?"btn-ghost":"btn-primary"}" type="button" data-side="learn:${esc(more)}">${esc(L.nextTopic)} ${esc(sidePages[more].label())}</button>`:""}
+        <button class="btn btn-ghost" type="button" id="lAgain">${esc(L.again)}</button></div>
+      <p class="lmid"><button class="lnk" type="button" data-side="${esc(R.id)}:">${esc(L.back)} ${esc(name)}</button></p></section>`, stage=>{
+        stage.querySelector("#lq").focus({preventScroll:true});
+        stage.querySelectorAll("[data-side]").forEach(b=>b.onclick=()=>openSide(b.dataset.side));
+        stage.querySelector("#lAgain").onclick=()=>openSide("learn:"+R.id);
+        const o=stage.querySelector("#lOver"); if(o) o.onclick=()=>{ R.second=true; R.queue=miss; R.at=-1; learnNext(); };
+        if(!redo) learnBurst(stage.querySelector(".tick"));
+      });
+  }
+  // A short burst of color at the end of a round. Nothing moves for people who ask for less motion.
+  function learnBurst(from){
+    if (calm.matches) return; const r=from.getBoundingClientRect(), x=r.left+r.width/2, y=r.top+r.height/2, css=getComputedStyle(document.documentElement);
+    for (let i=0;i<18;i++){ const d=document.createElement("i"), a=i/18*Math.PI*2, far=70+(i%3)*26, big=7+(i%3)*3;
+      d.style.cssText=`position:fixed;left:${x-big/2}px;top:${y-big/2}px;width:${big}px;height:${big}px;border-radius:50%;pointer-events:none;background:${css.getPropertyValue(["--accent","--sun","--ok"][i%3])}`;
+      d.setAttribute("aria-hidden","true"); document.body.appendChild(d);
+      d.animate([{transform:"scale(.2)",opacity:0},{opacity:1,offset:.25},{transform:`translate(${Math.cos(a)*far}px,${Math.sin(a)*far}px) scale(1)`,opacity:0}],{duration:850,delay:180,easing:"cubic-bezier(.15,.7,.3,1)",fill:"backwards"}).finished.then(()=>d.remove(),()=>d.remove()); }
   }
   // Topic pages end with the date the text was last updated. The About page has its own.
   function addDate(el){
-    const host=el.querySelector(".born"); if(!host || ["about","topics","quotes"].includes(S.side.page)) return;
+    const host=el.querySelector(".born"); if(!host || ["about","topics","quotes","learn"].includes(S.side.page)) return;
     host.insertAdjacentHTML("beforeend",`<p class="credit">${esc(C.about.updatedLabel)} ${esc(C.meta.updated)}</p>`);
   }
   // Long topic pages get a row of jump buttons made from their own section headings.
@@ -1043,7 +1143,7 @@ main.enter>*{animation:rise .28s ease both}
   function addTerms(el){
     const G=C.glossary; if(!G) return;
     const left=new Map(G.terms.map(t=>[t.word.toLowerCase(),t]));
-    const skip="button,a,summary,select,label,h1,h2,h3,h4,dt,blockquote,figcaption,.check,.urgent,.term";
+    const skip="button,a,summary,select,label,h1,h2,h3,h4,dt,blockquote,figcaption,.learn,.learnbox,.urgent,.term";
     const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT), nodes=[]; while(w.nextNode()) nodes.push(w.currentNode);
     for (let node of nodes){
       if (!node.parentElement || node.parentElement.closest(skip)) continue;
@@ -1076,7 +1176,8 @@ main.enter>*{animation:rise .28s ease both}
     vulva: { label:()=>C.vulva.link, render:()=>vulvaPage() },
     sexpain: { label:()=>C.sexpain.link, render:()=>sexpainPage() },
     sti: { label:()=>C.sti.link, render:()=>stiPage() },
-    myths: { label:()=>C.myths.link, render:()=>mythsPage() }
+    myths: { label:()=>C.myths.link, render:()=>mythsPage() },
+    learn: { label:()=>C.learn.link, render:id=>learnPage(id) }
   };
   // "page:id" opens a side page, for example "born:didelphys" or "endo:".
   function openSide(key){
@@ -1086,7 +1187,7 @@ main.enter>*{animation:rise .28s ease both}
   }
   function bindLinks(el){
     el.querySelectorAll("[data-side]").forEach(b=>b.onclick=()=>openSide(b.dataset.side));
-    el.querySelectorAll("[data-sexok]").forEach(b=>b.onclick=()=>{ S.sexOk=true; openSide(S.side.page+":"); });
+    el.querySelectorAll("[data-sexok]").forEach(b=>b.onclick=()=>{ S.sexOk=true; openSide(S.side.page+":"+(S.side.id||"")); });
     el.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{ S.exMode=b.dataset.mode; if(S.exMode==="type"&&S.exType==="cam"&&S.age!=="older") S.exType="us"; go(0); $("exPick").focus(); });
     const pk=el.querySelector("#exPick"); if(pk) pk.onchange=()=>{ if(S.exMode==="type") S.exType=pk.value; else S.exFind=pk.value; go(0); $("exPick").focus(); };
     el.querySelectorAll("[data-tell]").forEach(b=>b.onclick=()=>{
@@ -1165,6 +1266,7 @@ main.enter>*{animation:rise .28s ease both}
     document.querySelectorAll("#tabs button").forEach(b=> b.dataset.tab===id ? b.setAttribute("aria-current","page") : b.removeAttribute("aria-current"));
     document.body.classList.toggle("stepping", !S.side);
     document.body.classList.toggle("home", !S.side && idx===0);
+    document.body.classList.toggle("learning", !!S.side && S.side.page==="learn");
     $("def").classList.add("hidden");
   }
   function go(delta){
@@ -1172,7 +1274,7 @@ main.enter>*{animation:rise .28s ease both}
     if (S.side){
       const P = sidePages[S.side.page];
       el.innerHTML = P.render(S.side.id);
-      addCheck(el);
+      addLearn(el);
       addDate(el);
       addMenu(el);
       bindLinks(el);
@@ -1181,9 +1283,10 @@ main.enter>*{animation:rise .28s ease both}
       $("bar").parentNode.classList.add("hidden");
       $("back").classList.remove("hidden"); $("next").classList.add("hidden");
       after(el);
+      learnStart(el);
       return;
     }
-    $("bar").parentNode.classList.remove("hidden");
+    LR = null; $("bar").parentNode.classList.remove("hidden");
     idx = Math.max(0, Math.min(screens.length-1, idx+delta));
     const sc = screens[idx];
     el.innerHTML = sc.render();
@@ -1205,7 +1308,7 @@ main.enter>*{animation:rise .28s ease both}
   const onAddr = () => { if ((location.hash||"")===route()) return; popping=true; readHash(false); go(0); popping=false; window.scrollTo(0,0); };
   window.addEventListener("popstate", onAddr);
   window.addEventListener("hashchange", onAddr);
-  $("next").onclick=()=>go(1);
+  $("next").onclick=()=>LR?learnNext():go(1);
   $("back").onclick=()=>{
     if (!S.side) return go(-1);
     S.side=null; go(0); window.scrollTo(0,0); $("screen").focus({preventScroll:true});

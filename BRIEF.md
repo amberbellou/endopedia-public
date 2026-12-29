@@ -224,7 +224,7 @@ Three choices to keep:
 - Each product has a label: "Can hurt you", "No proof it works" or "Ask a doctor first". Weak evidence is not called harm
 - Nobody is blamed for having tried something, and family traditions like steaming are spoken of with respect. The page names no company
 
-Myth or fact questions now sit at the end of every topic page except Look inside, which has its own picture questions. The newest ones are on How your body works, toxic shock, vulva pain, pain during sex, and STIs and PID. The ones about sex show only after the note.
+Until 28 Dec 2026, myth or fact questions sat at the end of the topic pages. The practice cards in 6r took their place.
 
 **For the medical advisor to check in 6q:**
 
@@ -250,6 +250,26 @@ Myth or fact questions now sit at the end of every topic page except Look inside
 - The hormone charts: they are drawings of adult cycles. We left out parts B and C of the paper's figure 1, where the color bars carry each other's labels, and part D of figure 2, where one cycle ends on a different day than in part B
 - The IUD drawing looks like the copper kind and is used for both IUDs
 - Stroke and clot signs, and "an IUD needs an exam"
+
+## 6r. Practice cards
+
+Built 28 Dec 2026. Every topic page except Look inside ends with a box that opens five cards on their own screen, one card at a time. Look inside has its own picture questions. There are 85 cards for 17 topics, of three kinds:
+
+- **Fine, check, or now?** A teen reads what is happening and picks usually fine, get it checked, or get help right away.
+- **Myth or fact?** About half are facts, so "myth" is not a safe guess.
+- **Made-up story.** A teen with a problem, three things to do, and a sentence to say to a doctor. The people are not real, and the card says so.
+
+Choices to keep:
+
+- The reason shows after every answer, right or wrong. A wrong pick also gets a line about that pick.
+- There are no points, no timer and no streaks. Missed cards come back once at the end, and the last screen has three things to remember.
+- Someone who picks more care than needed is told "It is always OK to ask." Nobody is told off for being careful.
+- A "usually fine" card also says when to tell a doctor, and a "get it checked" card says when to get help right away. Everyone sees those lines, whatever they pick.
+- Every fact on a card is also on its topic page, where its sources are, apart from the few named in the comment above `learn` in content.js. Change both together.
+- The cards on Pain during sex and on STIs and PID open only after the note, even from a direct link.
+- Nothing a reader taps is saved.
+
+**For the medical advisor to check in 6r:** every card marked usually fine or get help right away. `tools/make_review_pdf.js` lists them at the top of its short PDF.
 
 ## 7. The "Is this normal?" checklist
 
