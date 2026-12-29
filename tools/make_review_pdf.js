@@ -9,6 +9,9 @@
 // Add --since <commit> to also make review/Endopedia_new_lines.pdf, which has
 // only the lines that are new or changed since that commit:
 //   node tools/make_review_pdf.js --since f0f84ab
+// Add --name <file> to give that list its own file name, so an earlier list a
+// doctor is reading keeps its numbers:
+//   node tools/make_review_pdf.js --since d726e98 --name Endopedia_safety_lines
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const root = path.join(__dirname, "..");
 global.window = {};
@@ -120,7 +123,9 @@ if (fs.existsSync(chrome)) print(htmlPath, pdfPath);
 // The short version: only lines that are new or changed since a commit.
 const si = process.argv.indexOf("--since");
 if (si > 0) {
-  const ref = process.argv[si + 1], os = require("os");
+  const ref = process.argv[si + 1], os = require("os"), ni = process.argv.indexOf("--name");
+  const name = ni > 0 ? process.argv[ni + 1].replace(/[^\w-]/g, "") : "Endopedia_new_lines";
+  const when = execFileSync("git", ["show", "-s", "--format=%cd", "--date=format:%d %b %Y", ref], { cwd: root }).toString().trim().replace(/^0/, "");
   const oldFile = path.join(os.tmpdir(), "endopedia-content-" + ref + ".js");
   fs.writeFileSync(oldFile, execFileSync("git", ["show", ref + ":site/content.js"], { cwd: root, maxBuffer: 1e8 }));
   global.window = {}; require(oldFile); const O = window.CONTENT;
@@ -135,9 +140,10 @@ if (si > 0) {
     const had = new Set(list(O).map(s => s.url)), src = list(C).filter(s => !had.has(s.url));
     if (!fresh.length && !gone.length && !src.length) return;
     // Pair each new line with the old line it replaces: same place, or most words in common.
+    // Very short lines, like headings, share words with too many others, so they are not paired.
     const rows = fresh.map(r => {
       const near = gone.filter(g => !g.used).map(g => ({ g, s: alike(g.text, r.text) + (g.where === r.where ? .3 : 0) })).sort((a, b) => b.s - a.s)[0];
-      if (near && near.s >= .55) { near.g.used = true; return { ...r, before: near.g.text }; }
+      if (near && near.s >= .55 && words(r.text).size > 5) { near.g.used = true; return { ...r, before: near.g.text }; }
       return r;
     });
     out += `<section><h2>${esc(name)}</h2>`;
@@ -151,10 +157,10 @@ if (si > 0) {
 table.new th:nth-child(1){width:6%} table.new th:nth-child(2){width:15%} table.new th:nth-child(3){width:36%} table.new th:nth-child(4){width:25%} table.new th:nth-child(5){width:18%} td.old{color:#6b5f70}
 </style></head><body><h1>Endopedia: new and changed lines</h1>
 <p>Text as of ${esc(C.meta.updated)}. ${count} lines.</p>
-<div class="box"><p><b>What this is.</b> Only the lines that were added or changed since the medical review. The tool is written for ages 14 to 18.</p>
+<div class="box"><p><b>What this is.</b> Only the lines that were added or changed after ${esc(when)}. The tool is written for ages 14 to 18.</p>
 <p><b>How to answer.</b> Write in the notes column, or reply with the number and your note, for example "5: change to ...".</p></div>
 ${out}</body></html>`;
-  const tmp = path.join(os.tmpdir(), "endopedia-new-lines.html"), to = path.join(outDir, "Endopedia_new_lines.pdf");
+  const tmp = path.join(os.tmpdir(), "endopedia-new-lines.html"), to = path.join(outDir, name + ".pdf");
   fs.writeFileSync(tmp, short); console.log(count + " new or changed lines since " + ref);
   if (fs.existsSync(chrome)) print(tmp, to);
   fs.rmSync(tmp); fs.rmSync(oldFile);
